@@ -97,7 +97,7 @@ export function TodayView({
                   cy="50"
                   r={r}
                   fill="none"
-                  stroke="rgba(148, 163, 184, 0.16)"
+                  stroke="var(--svg-track)"
                   strokeWidth="7"
                 />
                 <circle
@@ -105,7 +105,7 @@ export function TodayView({
                   cy="50"
                   r={r}
                   fill="none"
-                  stroke={doneToday ? '#34d399' : '#f5b841'}
+                  stroke={doneToday ? 'var(--svg-nasal)' : 'var(--svg-primary)'}
                   strokeWidth="7"
                   strokeLinecap="round"
                   strokeDasharray={circ}
@@ -370,7 +370,7 @@ export function TodayView({
       </div>
 
       {/* 右侧：8 轴耳朵摸底雷达卡片 */}
-      <aside className="space-y-4 rounded-3xl border border-slate-800/90 bg-[#0f1420]/95 p-5">
+      <aside className="theme-panel space-y-4 rounded-3xl border border-slate-800/90 p-5">
         <div className="flex items-center justify-between gap-2">
           <div>
             <h2 className="flex items-center gap-1.5 text-sm font-bold text-slate-100">

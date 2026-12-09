@@ -37,13 +37,13 @@ function masteryClasses(
   isCompare: boolean,
 ): string {
   if (isSelected) {
-    return 'border-amber-400 bg-amber-400/20 text-amber-100 shadow-[0_0_24px_rgba(245,184,65,0.35)] ring-1 ring-amber-300/60';
+    return 'theme-glow-accent-md border-amber-400 bg-amber-400/20 text-amber-100 ring-1 ring-amber-300/60';
   }
   if (isCompare) {
-    return 'border-sky-400 bg-sky-400/20 text-sky-100 shadow-[0_0_20px_rgba(56,189,248,0.35)] ring-1 ring-sky-300/60';
+    return 'theme-glow-sky border-sky-400 bg-sky-400/20 text-sky-100 ring-1 ring-sky-300/60';
   }
   if (level === 'mastered') {
-    return 'border-amber-400/70 bg-amber-500/15 text-amber-200 shadow-[0_0_16px_rgba(245,184,65,0.2)] hover:border-amber-300';
+    return 'theme-glow-accent-sm border-amber-400/70 bg-amber-500/15 text-amber-200 hover:border-amber-300';
   }
   if (level === 'familiar') {
     return 'border-emerald-400/50 bg-emerald-500/10 text-emerald-200 hover:border-emerald-300';
@@ -238,8 +238,8 @@ export function SoundMap({
             >
               <polygon
                 points="8,10 92,10 92,90 30,90"
-                fill="rgba(15, 23, 42, 0.35)"
-                stroke="rgba(148, 163, 184, 0.16)"
+                fill="var(--svg-trapezoid-fill)"
+                stroke="var(--svg-trapezoid-stroke)"
                 strokeWidth="0.4"
               />
               <line
@@ -247,7 +247,7 @@ export function SoundMap({
                 y1="38"
                 x2="92"
                 y2="38"
-                stroke="rgba(148, 163, 184, 0.1)"
+                stroke="var(--svg-trapezoid-dash)"
                 strokeWidth="0.3"
                 strokeDasharray="1.5 1.5"
               />
@@ -256,7 +256,7 @@ export function SoundMap({
                 y1="65"
                 x2="92"
                 y2="65"
-                stroke="rgba(148, 163, 184, 0.1)"
+                stroke="var(--svg-trapezoid-dash)"
                 strokeWidth="0.3"
                 strokeDasharray="1.5 1.5"
               />
@@ -277,7 +277,7 @@ export function SoundMap({
                     y1={a.y}
                     x2={b.x}
                     y2={b.y}
-                    stroke={active ? 'rgba(245, 184, 65, 0.72)' : 'rgba(245, 184, 65, 0.22)'}
+                    stroke={active ? 'var(--svg-link-active)' : 'var(--svg-link)'}
                     strokeWidth={active ? '0.65' : '0.38'}
                     strokeDasharray="1.6 1.2"
                   />

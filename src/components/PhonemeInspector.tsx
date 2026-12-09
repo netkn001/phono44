@@ -65,7 +65,7 @@ export function PhonemeInspector({
   return (
     <aside
       aria-label="音素详情与口腔剖面检视器"
-      className="space-y-4 rounded-2xl border border-slate-800/90 bg-[#0f1420]/95 p-4 sm:p-5"
+      className="theme-panel space-y-4 rounded-2xl border border-slate-800/90 p-4 sm:p-5"
     >
       {/* 顶部标题区 */}
       <div className="flex items-start justify-between gap-3">
@@ -103,17 +103,19 @@ export function PhonemeInspector({
       <div className="flex flex-wrap items-center gap-2">
         <button
           type="button"
-          onClick={() => void soundEngine.playPhoneme(phoneme.id, slowMode ? 0.78 : 1.0)}
+          onClick={() =>
+            void soundEngine.playPhoneme(phoneme.id, slowMode ? 0.78 : 1.0, true, accent)
+          }
           className="inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-semibold text-slate-950 transition-colors hover:bg-amber-300"
         >
           <Volume2 className="h-4 w-4" aria-hidden="true" />
-          纯音素 <span className="font-ipa">{phoneme.ipa}</span>
+          纯音素 <span className="font-ipa">{displayIpa}</span>
         </button>
 
         <button
           type="button"
           onClick={() =>
-            void soundEngine.playWord(phoneme.anchorWord, slowMode ? 0.75 : 1.0)
+            void soundEngine.playWord(phoneme.anchorWord, slowMode ? 0.75 : 1.0, accent)
           }
           className="inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-medium text-slate-200 transition-colors hover:border-slate-500"
         >
@@ -285,7 +287,9 @@ export function PhonemeInspector({
                     key={ex}
                     type="button"
                     lang="en-US"
-                    onClick={() => void soundEngine.playWord(ex, slowMode ? 0.78 : 1.0)}
+                    onClick={() =>
+                      void soundEngine.playWord(ex, slowMode ? 0.78 : 1.0, accent)
+                    }
                     className="rounded-md bg-slate-800/90 px-2 py-0.5 text-slate-200 transition-colors hover:bg-slate-700 hover:text-amber-200"
                   >
                     {ex}

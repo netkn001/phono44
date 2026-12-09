@@ -8,6 +8,7 @@ class SoundEngine {
   private ctx: AudioContext | null = null;
   private bufferCache = new Map<string, AudioBuffer | null>();
   private activeSource: AudioBufferSourceNode | null = null;
+  private playSeq = 0;
   private sfxEnabled = true;
   private accent: Accent = 'us';
 
@@ -88,8 +89,18 @@ class SoundEngine {
   ): Promise<boolean> {
     const ctx = this.ensureContext();
     if (!ctx) return false;
+    const seq = interrupt ? ++this.playSeq : this.playSeq;
     const buf = await this.loadBuffer(url);
     if (!buf) return false;
+    if (interrupt && seq !== this.playSeq) return true;
+    if (ctx.state === 'suspended') {
+      try {
+        await ctx.resume();
+      } catch {
+        // ignore autoplay policy error
+      }
+    }
+    if (interrupt && seq !== this.playSeq) return true;
 
     if (interrupt) this.stopActive();
     const src = ctx.createBufferSource();

@@ -273,7 +273,7 @@ export function NonsenseLab({ onSolveNonsense }: NonsenseLabProps) {
               if (answered) {
                 if (isTarget) {
                   style =
-                    'border-emerald-400 bg-emerald-500/18 text-emerald-200 shadow-[0_0_20px_rgba(52,211,153,0.2)]';
+                    'theme-glow-emerald border-emerald-400 bg-emerald-500/18 text-emerald-200';
                 } else if (isChosen) {
                   style = 'border-rose-500 bg-rose-500/18 text-rose-200';
                 } else {

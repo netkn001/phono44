@@ -61,7 +61,7 @@ export function RadarChart({
   const weakAxes = axes.filter((a) => a.measured && a.score < 70);
 
   return (
-    <figure className="rounded-2xl border border-slate-800/80 bg-[#0b101b] p-3.5">
+    <figure className="theme-well rounded-2xl border border-slate-800/80 p-3.5">
       <svg
         role="img"
         viewBox="0 0 320 296"
@@ -86,7 +86,7 @@ export function RadarChart({
               key={r}
               points={pts}
               fill="none"
-              stroke="rgba(148, 163, 184, 0.16)"
+              stroke="var(--svg-track)"
               strokeWidth="1"
             />
           );
@@ -102,7 +102,7 @@ export function RadarChart({
               y1={cy}
               x2={end.x}
               y2={end.y}
-              stroke="rgba(148, 163, 184, 0.16)"
+              stroke="var(--svg-track)"
               strokeWidth="1"
             />
           );
@@ -111,8 +111,8 @@ export function RadarChart({
         {/* 数据多边形 */}
         <polygon
           points={dataPoints}
-          fill="rgba(245, 184, 65, 0.22)"
-          stroke="#f5b841"
+          fill="var(--svg-primary-fill)"
+          stroke="var(--svg-primary)"
           strokeWidth="2.2"
           strokeLinejoin="round"
         />
@@ -128,7 +128,13 @@ export function RadarChart({
                 cx={dot.x}
                 cy={dot.y}
                 r={isWeak ? 4.5 : 3.5}
-                fill={isWeak ? '#fb7185' : ax.measured ? '#f5b841' : '#64748b'}
+                fill={
+                  isWeak
+                    ? 'var(--svg-voiced)'
+                    : ax.measured
+                      ? 'var(--svg-primary)'
+                      : 'var(--svg-unmeasured)'
+                }
               />
               <text
                 x={label.x}
@@ -136,7 +142,7 @@ export function RadarChart({
                 textAnchor="middle"
                 fontSize="10.5"
                 fontWeight="600"
-                fill={isWeak ? '#fda4af' : '#cbd5e1'}
+                fill={isWeak ? 'var(--svg-voiced-label)' : 'var(--svg-label-strong)'}
                 className={onSelectGroup ? 'font-ipa cursor-pointer hover:fill-amber-300' : 'font-ipa'}
                 onClick={() => onSelectGroup?.(ax.groupId)}
               >

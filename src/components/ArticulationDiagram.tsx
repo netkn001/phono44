@@ -98,7 +98,7 @@ export function ArticulationDiagram({
     : `${primary.ipa} (${primary.anchorWord}) 的口腔发声剖面示意图`;
 
   return (
-    <figure className="relative rounded-2xl border border-slate-800/90 bg-[#0c111b] p-3.5">
+    <figure className="theme-well relative rounded-2xl border border-slate-800/90 p-3.5">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-xs">
         <div className="flex items-center gap-3">
           <span className="inline-flex items-center gap-1.5 font-medium text-amber-300">
@@ -152,17 +152,17 @@ export function ArticulationDiagram({
         <title>{titleText}</title>
         <defs>
           <linearGradient id="tongue-primary" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#f5b841" stopOpacity="0.62" />
-            <stop offset="100%" stopColor="#f97316" stopOpacity="0.28" />
+            <stop offset="0%" style={{ stopColor: 'var(--svg-primary)' }} stopOpacity="0.62" />
+            <stop offset="100%" style={{ stopColor: 'var(--svg-primary-end)' }} stopOpacity="0.28" />
           </linearGradient>
           <linearGradient id="tongue-compare" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#0ea5e9" stopOpacity="0.16" />
+            <stop offset="0%" style={{ stopColor: 'var(--svg-compare)' }} stopOpacity="0.45" />
+            <stop offset="100%" style={{ stopColor: 'var(--svg-compare-end)' }} stopOpacity="0.16" />
           </linearGradient>
         </defs>
 
         {/* 背景声学参考栅格 */}
-        <g stroke="#1e293b" strokeWidth="0.7" opacity="0.65">
+        <g stroke="var(--svg-grid)" strokeWidth="0.7" opacity="0.65">
           <line x1="20" y1="60" x2="340" y2="60" />
           <line x1="20" y1="120" x2="340" y2="120" />
           <line x1="20" y1="180" x2="340" y2="180" />
@@ -175,7 +175,7 @@ export function ArticulationDiagram({
         <path
           d="M 100 18 C 82 34, 72 58, 52 84 C 46 92, 52 100, 66 102 L 70 116"
           fill="none"
-          stroke="#475569"
+          stroke="var(--svg-outline)"
           strokeWidth="2.2"
           strokeLinecap="round"
         />
@@ -184,7 +184,7 @@ export function ArticulationDiagram({
         <path
           d="M 68 88 C 98 62, 160 44, 212 66 C 234 76, 250 94, 256 120"
           fill="none"
-          stroke={primary.pose.velumOpen ? '#34d399' : '#334155'}
+          stroke={primary.pose.velumOpen ? 'var(--svg-nasal)' : 'var(--svg-nasal-idle)'}
           strokeWidth={primary.pose.velumOpen ? '2.5' : '1.6'}
           strokeDasharray={primary.pose.velumOpen ? undefined : '4 4'}
         />
@@ -195,7 +195,7 @@ export function ArticulationDiagram({
             primary.pose.velumOpen ? '220 112, 224 124, 220 132' : '228 102, 240 108, 252 112'
           }`}
           fill="none"
-          stroke="#94a3b8"
+          stroke="var(--svg-palate)"
           strokeWidth="2.4"
           strokeLinecap="round"
         />
@@ -203,7 +203,7 @@ export function ArticulationDiagram({
         <path
           d="M 262 112 L 266 236 M 228 214 L 228 236"
           fill="none"
-          stroke="#475569"
+          stroke="var(--svg-outline)"
           strokeWidth="2"
           strokeLinecap="round"
         />
@@ -211,16 +211,16 @@ export function ArticulationDiagram({
         {/* 上唇 & 上门牙 */}
         <path
           d={`M 70 116 C ${lipsA.upperLipX - 6} 122, ${lipsA.upperLipX} 134, 76 132`}
-          fill="#1e293b"
-          stroke="#cbd5e1"
+          fill="var(--svg-lip-fill)"
+          stroke="var(--svg-lip-stroke)"
           strokeWidth="2"
           className="transition-all duration-300"
         />
         <path
           d="M 76 117 L 74 134 L 83 133 L 84 117 Z"
-          fill="#e2e8f0"
-          fillOpacity="0.9"
-          stroke="#94a3b8"
+          fill="var(--svg-tooth-fill)"
+          fillOpacity="0.92"
+          stroke="var(--svg-tooth-stroke)"
           strokeWidth="1"
         />
 
@@ -228,16 +228,16 @@ export function ArticulationDiagram({
         <path
           d={`M ${lipsA.lowerLipX} ${lipsA.lowerLipY} C ${lipsA.lowerLipX - 10} ${lipsA.lowerLipY + 12}, 62 ${lipsA.lowerLipY + 34}, 88 ${lipsA.lowerLipY + 46} C 122 ${lipsA.lowerLipY + 56}, 168 232, 216 234`}
           fill="none"
-          stroke="#64748b"
+          stroke="var(--svg-outline)"
           strokeWidth="2"
           strokeLinecap="round"
           className="transition-all duration-300"
         />
         <path
           d={`M 78 ${lipsA.lowerLipY + 2} L 78 ${lipsA.lowerLipY - 12} L 86 ${lipsA.lowerLipY - 11} L 86 ${lipsA.lowerLipY + 3} Z`}
-          fill="#cbd5e1"
-          fillOpacity="0.85"
-          stroke="#94a3b8"
+          fill="var(--svg-tooth-fill)"
+          fillOpacity="0.9"
+          stroke="var(--svg-tooth-stroke)"
           strokeWidth="1"
           className="transition-all duration-300"
         />
@@ -248,7 +248,7 @@ export function ArticulationDiagram({
             <path
               d={tongueB}
               fill="url(#tongue-compare)"
-              stroke="#38bdf8"
+              stroke="var(--svg-compare)"
               strokeWidth="2.2"
               strokeDasharray="6 4"
             />
@@ -256,7 +256,7 @@ export function ArticulationDiagram({
               cx={lipsB.lowerLipX}
               cy={lipsB.lowerLipY}
               r="3.5"
-              fill="#38bdf8"
+              fill="var(--svg-compare)"
               opacity="0.85"
             />
           </g>
@@ -266,7 +266,7 @@ export function ArticulationDiagram({
         <path
           d={tongueA}
           fill="url(#tongue-primary)"
-          stroke="#f5b841"
+          stroke="var(--svg-primary)"
           strokeWidth="2.5"
           strokeLinejoin="round"
           className="transition-all duration-300"
@@ -278,10 +278,10 @@ export function ArticulationDiagram({
           fill="none"
           stroke={
             primary.pose.velumOpen
-              ? '#34d399'
+              ? 'var(--svg-nasal)'
               : primary.pose.voiced
-                ? '#fb7185'
-                : '#38bdf8'
+                ? 'var(--svg-voiced)'
+                : 'var(--svg-compare)'
           }
           strokeWidth={primary.pose.airflow === 'plosive' ? '2.6' : '2'}
           strokeDasharray={
@@ -299,7 +299,7 @@ export function ArticulationDiagram({
             cy="135"
             r="9"
             fill="none"
-            stroke="#f5b841"
+            stroke="var(--svg-primary)"
             strokeWidth="1.8"
             strokeDasharray="3 3"
           />
@@ -310,7 +310,7 @@ export function ArticulationDiagram({
             cy="137"
             r="9"
             fill="none"
-            stroke="#fb7185"
+            stroke="var(--svg-voiced)"
             strokeWidth="1.8"
             strokeDasharray="3 3"
           />
@@ -324,15 +324,15 @@ export function ArticulationDiagram({
             width="30"
             height="18"
             rx="6"
-            fill={primary.pose.voiced ? 'rgba(251, 113, 133, 0.2)' : 'rgba(51, 65, 85, 0.45)'}
-            stroke={primary.pose.voiced ? '#fb7185' : '#64748b'}
+            fill={primary.pose.voiced ? 'var(--svg-voiced-fill)' : 'var(--svg-unvoiced-fill)'}
+            stroke={primary.pose.voiced ? 'var(--svg-voiced)' : 'var(--svg-unvoiced-stroke)'}
             strokeWidth="1.2"
           />
           {primary.pose.voiced ? (
             <path
               d="M 5 9 Q 9 3, 13 9 T 21 9 T 26 9"
               fill="none"
-              stroke="#fb7185"
+              stroke="var(--svg-voiced)"
               strokeWidth="2"
               strokeLinecap="round"
               className={vocalClass}
@@ -343,7 +343,7 @@ export function ArticulationDiagram({
               y1="9"
               x2="24"
               y2="9"
-              stroke="#94a3b8"
+              stroke="var(--svg-palate)"
               strokeWidth="1.6"
               strokeDasharray="3 3"
             />
@@ -351,15 +351,15 @@ export function ArticulationDiagram({
         </g>
 
         {/* 精简部位标注 */}
-        <g fill="#64748b" fontSize="9.5">
+        <g fill="var(--svg-label)" fontSize="9.5">
           <text x="140" y="45">鼻腔</text>
           <text x="98" y="84">齿龈</text>
           <text x="152" y="76">硬腭</text>
           <text x="218" y="86">软腭</text>
-          <text x="274" y="226" fill={primary.pose.voiced ? '#fda4af' : '#94a3b8'}>
+          <text x="274" y="226" fill={primary.pose.voiced ? 'var(--svg-voiced-label)' : 'var(--svg-label)'}>
             {primary.pose.voiced ? '声带震动' : '声带静止'}
           </text>
-          <text x="18" y="138" fill="#94a3b8">唇齿</text>
+          <text x="18" y="138" fill="var(--svg-label)">唇齿</text>
         </g>
       </svg>
 

@@ -317,7 +317,7 @@ export function SoundBoxes({ onSolveWord }: SoundBoxesProps) {
           <button
             type="button"
             onClick={() => void soundEngine.playWord(currentWord.word, slowMode ? 0.75 : 1.0)}
-            className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-emerald-400/80 bg-emerald-400/15 text-emerald-300 shadow-[0_0_28px_rgba(52,211,153,0.2)] transition-colors hover:bg-emerald-400 hover:text-slate-950"
+            className="theme-glow-emerald flex h-16 w-16 items-center justify-center rounded-full border-2 border-emerald-400/80 bg-emerald-400/15 text-emerald-300 transition-colors hover:bg-emerald-400 hover:text-slate-950"
             aria-label="播放当前单词音频"
           >
             <Volume2 className="h-7 w-7" aria-hidden="true" />

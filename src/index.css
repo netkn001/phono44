@@ -1,21 +1,981 @@
 @import "tailwindcss";
 
+/*
+ * Phono44 三主题设计令牌系统：
+ * 1. Dark（深色星空）—— 默认暗色，保留经典夜空金光配色
+ * 2. Light（标准浅色）—— 清爽日光纸感（参考 anterm Light #fafaf9 / #ffffff / #f3f3f1）
+ * 3. Verdant Light（森语浅绿）—— 还原 anterm Verdant Light（#fffef7 → #eefbf2 / #24362a / #269e4a / #d5f2de）
+ *
+ * 遵循 modern-web-guidance:
+ * - :root 基础声明保持 color-scheme: light dark（无 JS 亦可跟随系统偏好）
+ * - 通过 :has(> head > meta[name="color-scheme"]) 映射用户显式覆盖
+ * - 使用 light-dark() 驱动标准浅/深色，并提供 @media (prefers-color-scheme) 回退
+ * - 显式声明 [data-theme="verdant"] 覆写森语浅绿令牌
+ */
+
 :root {
-  color-scheme: dark;
-  --bg-canvas: #090c12;
-  --bg-surface: #111622;
-  --bg-elevated: #171e2e;
-  --border-subtle: rgba(148, 163, 184, 0.16);
-  --border-strong: rgba(245, 184, 65, 0.42);
-  --text-primary: #f1f5f9;
-  --text-secondary: #94a3b8;
-  --accent-gold: #f5b841;
-  --accent-cyan: #38bdf8;
-  --accent-coral: #fb7185;
-  --accent-emerald: #34d399;
-  --scrollbar-thumb: #334155;
-  --scrollbar-track: #0b0f18;
+  /* ── 1. 原始主题色板：标准浅色 (Light) ─────────────────────────────── */
+  --light-bg-canvas: #fafaf9;
+  --light-bg-header: rgba(250, 250, 249, 0.9);
+  --light-bg-footer: #f3f3f1;
+  --light-bg-surface: #ffffff;
+  --light-bg-elevated: #ffffff;
+  --light-bg-panel: rgba(255, 255, 255, 0.96);
+  --light-bg-dialog: #ffffff;
+  --light-bg-well: #f4f4f1;
+  --light-bg-info: #eff6ff;
+  --light-bg-ai: #f5f3ff;
+  --light-backdrop: rgba(15, 23, 42, 0.42);
+
+  --light-border-subtle: rgba(31, 35, 40, 0.12);
+  --light-border-strong: rgba(180, 83, 9, 0.45);
+  --light-text-primary: #1f2328;
+  --light-text-secondary: #505964;
+  --light-accent-primary: #b45309;
+  --light-accent-cyan: #1d5bbf;
+  --light-accent-coral: #be123c;
+  --light-accent-emerald: #047857;
+  --light-focus-ring: #b45309;
+  --light-selection-bg: #fde68a;
+  --light-selection-fg: #1f2328;
+  --light-nav-active-fg: #78350f;
+  --light-nav-active-bg: rgba(180, 83, 9, 0.11);
+  --light-nav-active-bar: #b45309;
+  --light-scrollbar-thumb: #7b848e;
+  --light-scrollbar-track: #f3f3f1;
+
+  --light-grid-glow-1: rgba(217, 119, 6, 0.08);
+  --light-grid-glow-2: rgba(37, 99, 235, 0.07);
+  --light-grid-line: rgba(31, 35, 40, 0.045);
+
+  --light-slate-50: #111827;
+  --light-slate-100: #1f2328;
+  --light-slate-200: #24292f;
+  --light-slate-300: #374151;
+  --light-slate-400: #505964;
+  --light-slate-500: #5c6570;
+  --light-slate-600: #6e7781;
+  --light-slate-700: #b8c1cb;
+  --light-slate-800: #dfe3e6;
+  --light-slate-900: #f3f3f1;
+  --light-slate-950: #ffffff;
+
+  --light-amber-100: #622a0c;
+  --light-amber-200: #78350f;
+  --light-amber-300: #9a4408;
+  --light-amber-400: #b45309;
+  --light-amber-500: #92400e;
+
+  --light-emerald-100: #053f30;
+  --light-emerald-200: #064e3b;
+  --light-emerald-300: #065f46;
+  --light-emerald-400: #047857;
+  --light-emerald-500: #047857;
+
+  --light-sky-100: #10315c;
+  --light-sky-200: #153f75;
+  --light-sky-300: #1a5299;
+  --light-sky-400: #1d64b8;
+  --light-sky-500: #1d5bbf;
+
+  --light-rose-100: #6f102d;
+  --light-rose-200: #881337;
+  --light-rose-300: #9f1239;
+  --light-rose-400: #9f1239;
+  --light-rose-500: #be123c;
+
+  --light-indigo-100: #312e81;
+  --light-indigo-200: #3730a3;
+  --light-indigo-400: #4f46e5;
+  --light-indigo-500: #4338ca;
+
+  --light-purple-200: #581c87;
+  --light-purple-300: #6b21a8;
+  --light-purple-400: #6b21a8;
+  --light-purple-500: #7e22ce;
+
+  --light-svg-grid: #e2e6ea;
+  --light-svg-outline: #64748b;
+  --light-svg-palate: #475569;
+  --light-svg-lip-fill: #e2e8f0;
+  --light-svg-lip-stroke: #475569;
+  --light-svg-tooth-fill: #ffffff;
+  --light-svg-tooth-stroke: #64748b;
+  --light-svg-label: #505964;
+  --light-svg-label-strong: #1f2328;
+  --light-svg-primary: #d97706;
+  --light-svg-primary-end: #ea580c;
+  --light-svg-primary-fill: rgba(217, 119, 6, 0.2);
+  --light-svg-compare: #2563eb;
+  --light-svg-compare-end: #1d4ed8;
+  --light-svg-voiced: #be123c;
+  --light-svg-voiced-fill: rgba(190, 18, 60, 0.14);
+  --light-svg-voiced-label: #9f1239;
+  --light-svg-nasal: #047857;
+  --light-svg-nasal-idle: #cbd5e1;
+  --light-svg-unvoiced-fill: rgba(148, 163, 184, 0.24);
+  --light-svg-unvoiced-stroke: #64748b;
+  --light-svg-trapezoid-fill: rgba(243, 243, 241, 0.72);
+  --light-svg-trapezoid-stroke: rgba(31, 35, 40, 0.18);
+  --light-svg-trapezoid-dash: rgba(31, 35, 40, 0.12);
+  --light-svg-link: rgba(180, 83, 9, 0.34);
+  --light-svg-link-active: rgba(180, 83, 9, 0.85);
+  --light-svg-track: rgba(31, 35, 40, 0.14);
+  --light-svg-unmeasured: #94a3b8;
+
+  /* ── 2. 原始主题色板：深色星空 (Dark) ──────────────────────────────── */
+  --dark-bg-canvas: #090c12;
+  --dark-bg-header: rgba(9, 12, 18, 0.92);
+  --dark-bg-footer: #070a0f;
+  --dark-bg-surface: #111622;
+  --dark-bg-elevated: #171e2e;
+  --dark-bg-panel: rgba(15, 20, 32, 0.95);
+  --dark-bg-dialog: #0d1320;
+  --dark-bg-well: #0b101b;
+  --dark-bg-info: #0d1526;
+  --dark-bg-ai: rgba(18, 16, 36, 0.9);
+  --dark-backdrop: rgba(4, 7, 13, 0.76);
+
+  --dark-border-subtle: rgba(148, 163, 184, 0.16);
+  --dark-border-strong: rgba(245, 184, 65, 0.42);
+  --dark-text-primary: #f1f5f9;
+  --dark-text-secondary: #94a3b8;
+  --dark-accent-primary: #f5b841;
+  --dark-accent-cyan: #38bdf8;
+  --dark-accent-coral: #fb7185;
+  --dark-accent-emerald: #34d399;
+  --dark-focus-ring: #f5b841;
+  --dark-selection-bg: rgba(245, 184, 65, 0.28);
+  --dark-selection-fg: #f8fafc;
+  --dark-nav-active-fg: #fde68a;
+  --dark-nav-active-bg: rgba(245, 184, 65, 0.14);
+  --dark-nav-active-bar: #f5b841;
+  --dark-scrollbar-thumb: #566780;
+  --dark-scrollbar-track: #0b0f18;
+
+  --dark-grid-glow-1: rgba(245, 184, 65, 0.08);
+  --dark-grid-glow-2: rgba(56, 189, 248, 0.08);
+  --dark-grid-line: rgba(148, 163, 184, 0.04);
+
+  --dark-slate-50: oklch(98.4% 0.003 247.858);
+  --dark-slate-100: oklch(96.8% 0.007 247.896);
+  --dark-slate-200: oklch(92.9% 0.013 255.508);
+  --dark-slate-300: oklch(86.9% 0.022 252.894);
+  --dark-slate-400: oklch(70.4% 0.04 256.788);
+  --dark-slate-500: oklch(55.4% 0.046 257.417);
+  --dark-slate-600: oklch(44.6% 0.043 257.281);
+  --dark-slate-700: oklch(37.2% 0.044 257.287);
+  --dark-slate-800: oklch(27.9% 0.041 260.031);
+  --dark-slate-900: oklch(20.8% 0.042 265.755);
+  --dark-slate-950: oklch(12.9% 0.042 264.695);
+
+  --dark-amber-100: oklch(96.2% 0.059 95.617);
+  --dark-amber-200: oklch(92.4% 0.12 95.746);
+  --dark-amber-300: oklch(87.9% 0.169 91.605);
+  --dark-amber-400: oklch(82.8% 0.189 84.429);
+  --dark-amber-500: oklch(76.9% 0.188 70.08);
+
+  --dark-emerald-100: oklch(95% 0.052 163.051);
+  --dark-emerald-200: oklch(90.5% 0.093 164.15);
+  --dark-emerald-300: oklch(84.5% 0.143 164.978);
+  --dark-emerald-400: oklch(76.5% 0.177 163.223);
+  --dark-emerald-500: oklch(69.6% 0.17 162.48);
+
+  --dark-sky-100: oklch(95.1% 0.026 236.824);
+  --dark-sky-200: oklch(90.1% 0.058 230.902);
+  --dark-sky-300: oklch(82.8% 0.111 230.318);
+  --dark-sky-400: oklch(74.6% 0.16 232.661);
+  --dark-sky-500: oklch(68.5% 0.169 237.323);
+
+  --dark-rose-100: oklch(94.1% 0.03 12.58);
+  --dark-rose-200: oklch(89.2% 0.058 10.001);
+  --dark-rose-300: oklch(81% 0.117 11.638);
+  --dark-rose-400: oklch(71.2% 0.194 13.428);
+  --dark-rose-500: oklch(64.5% 0.246 16.439);
+
+  --dark-indigo-100: oklch(93% 0.034 272.788);
+  --dark-indigo-200: oklch(87% 0.065 274.039);
+  --dark-indigo-400: oklch(67.3% 0.182 276.935);
+  --dark-indigo-500: oklch(58.5% 0.233 277.117);
+
+  --dark-purple-200: oklch(90.2% 0.063 306.703);
+  --dark-purple-300: oklch(82.7% 0.119 306.383);
+  --dark-purple-400: oklch(71.4% 0.203 305.504);
+  --dark-purple-500: oklch(62.7% 0.265 303.9);
+
+  --dark-svg-grid: #1e293b;
+  --dark-svg-outline: #475569;
+  --dark-svg-palate: #94a3b8;
+  --dark-svg-lip-fill: #1e293b;
+  --dark-svg-lip-stroke: #cbd5e1;
+  --dark-svg-tooth-fill: #e2e8f0;
+  --dark-svg-tooth-stroke: #94a3b8;
+  --dark-svg-label: #64748b;
+  --dark-svg-label-strong: #cbd5e1;
+  --dark-svg-primary: #f5b841;
+  --dark-svg-primary-end: #f97316;
+  --dark-svg-primary-fill: rgba(245, 184, 65, 0.22);
+  --dark-svg-compare: #38bdf8;
+  --dark-svg-compare-end: #0ea5e9;
+  --dark-svg-voiced: #fb7185;
+  --dark-svg-voiced-fill: rgba(251, 113, 133, 0.2);
+  --dark-svg-voiced-label: #fda4af;
+  --dark-svg-nasal: #34d399;
+  --dark-svg-nasal-idle: #334155;
+  --dark-svg-unvoiced-fill: rgba(51, 65, 85, 0.45);
+  --dark-svg-unvoiced-stroke: #64748b;
+  --dark-svg-trapezoid-fill: rgba(15, 23, 42, 0.35);
+  --dark-svg-trapezoid-stroke: rgba(148, 163, 184, 0.16);
+  --dark-svg-trapezoid-dash: rgba(148, 163, 184, 0.1);
+  --dark-svg-link: rgba(245, 184, 65, 0.22);
+  --dark-svg-link-active: rgba(245, 184, 65, 0.72);
+  --dark-svg-track: rgba(148, 163, 184, 0.16);
+  --dark-svg-unmeasured: #64748b;
+
+  /* ── 3. 基础 color-scheme 与 <meta> 双向映射 ──────────────────────── */
+  color-scheme: light dark;
+
+  &:has(> head > meta[name='color-scheme'][content='dark']) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name='color-scheme'][content='light']) {
+    color-scheme: light;
+  }
+
+  /* ── 4. 活跃语义令牌：先声明 Light 默认 + @media dark 回退 ──────────── */
+  --bg-canvas: var(--light-bg-canvas);
+  --bg-canvas-image: none;
+  --bg-header: var(--light-bg-header);
+  --bg-footer: var(--light-bg-footer);
+  --bg-surface: var(--light-bg-surface);
+  --bg-elevated: var(--light-bg-elevated);
+  --bg-panel: var(--light-bg-panel);
+  --bg-dialog: var(--light-bg-dialog);
+  --bg-well: var(--light-bg-well);
+  --bg-info: var(--light-bg-info);
+  --bg-ai: var(--light-bg-ai);
+  --bg-backdrop: var(--light-backdrop);
+
+  --border-subtle: var(--light-border-subtle);
+  --border-strong: var(--light-border-strong);
+  --text-primary: var(--light-text-primary);
+  --text-secondary: var(--light-text-secondary);
+  --accent-gold: var(--light-accent-primary);
+  --accent-cyan: var(--light-accent-cyan);
+  --accent-coral: var(--light-accent-coral);
+  --accent-emerald: var(--light-accent-emerald);
+  --focus-ring: var(--light-focus-ring);
+  --selection-bg: var(--light-selection-bg);
+  --selection-fg: var(--light-selection-fg);
+  --nav-active-fg: var(--light-nav-active-fg);
+  --nav-active-bg: var(--light-nav-active-bg);
+  --nav-active-bar: var(--light-nav-active-bar);
+  --scrollbar-thumb: var(--light-scrollbar-thumb);
+  --scrollbar-track: var(--light-scrollbar-track);
+
+  --grid-glow-1: var(--light-grid-glow-1);
+  --grid-glow-2: var(--light-grid-glow-2);
+  --grid-line: var(--light-grid-line);
+
+  --glow-brand: 0 4px 16px rgba(180, 83, 9, 0.18);
+  --glow-accent-sm: 0 4px 14px rgba(180, 83, 9, 0.16);
+  --glow-accent-md: 0 6px 22px rgba(180, 83, 9, 0.22);
+  --glow-sky-md: 0 6px 20px rgba(29, 91, 191, 0.2);
+  --glow-emerald-md: 0 6px 20px rgba(4, 120, 87, 0.2);
+  --glow-rose-md: 0 6px 20px rgba(190, 18, 60, 0.2);
+  --shadow-panel: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.04);
+
+  --color-slate-50: var(--light-slate-50);
+  --color-slate-100: var(--light-slate-100);
+  --color-slate-200: var(--light-slate-200);
+  --color-slate-300: var(--light-slate-300);
+  --color-slate-400: var(--light-slate-400);
+  --color-slate-500: var(--light-slate-500);
+  --color-slate-600: var(--light-slate-600);
+  --color-slate-700: var(--light-slate-700);
+  --color-slate-800: var(--light-slate-800);
+  --color-slate-900: var(--light-slate-900);
+  --color-slate-950: var(--light-slate-950);
+
+  --color-amber-100: var(--light-amber-100);
+  --color-amber-200: var(--light-amber-200);
+  --color-amber-300: var(--light-amber-300);
+  --color-amber-400: var(--light-amber-400);
+  --color-amber-500: var(--light-amber-500);
+
+  --color-emerald-100: var(--light-emerald-100);
+  --color-emerald-200: var(--light-emerald-200);
+  --color-emerald-300: var(--light-emerald-300);
+  --color-emerald-400: var(--light-emerald-400);
+  --color-emerald-500: var(--light-emerald-500);
+
+  --color-sky-100: var(--light-sky-100);
+  --color-sky-200: var(--light-sky-200);
+  --color-sky-300: var(--light-sky-300);
+  --color-sky-400: var(--light-sky-400);
+  --color-sky-500: var(--light-sky-500);
+
+  --color-rose-100: var(--light-rose-100);
+  --color-rose-200: var(--light-rose-200);
+  --color-rose-300: var(--light-rose-300);
+  --color-rose-400: var(--light-rose-400);
+  --color-rose-500: var(--light-rose-500);
+
+  --color-indigo-100: var(--light-indigo-100);
+  --color-indigo-200: var(--light-indigo-200);
+  --color-indigo-400: var(--light-indigo-400);
+  --color-indigo-500: var(--light-indigo-500);
+
+  --color-purple-200: var(--light-purple-200);
+  --color-purple-300: var(--light-purple-300);
+  --color-purple-400: var(--light-purple-400);
+  --color-purple-500: var(--light-purple-500);
+
+  --svg-grid: var(--light-svg-grid);
+  --svg-outline: var(--light-svg-outline);
+  --svg-palate: var(--light-svg-palate);
+  --svg-lip-fill: var(--light-svg-lip-fill);
+  --svg-lip-stroke: var(--light-svg-lip-stroke);
+  --svg-tooth-fill: var(--light-svg-tooth-fill);
+  --svg-tooth-stroke: var(--light-svg-tooth-stroke);
+  --svg-label: var(--light-svg-label);
+  --svg-label-strong: var(--light-svg-label-strong);
+  --svg-primary: var(--light-svg-primary);
+  --svg-primary-end: var(--light-svg-primary-end);
+  --svg-primary-fill: var(--light-svg-primary-fill);
+  --svg-compare: var(--light-svg-compare);
+  --svg-compare-end: var(--light-svg-compare-end);
+  --svg-voiced: var(--light-svg-voiced);
+  --svg-voiced-fill: var(--light-svg-voiced-fill);
+  --svg-voiced-label: var(--light-svg-voiced-label);
+  --svg-nasal: var(--light-svg-nasal);
+  --svg-nasal-idle: var(--light-svg-nasal-idle);
+  --svg-unvoiced-fill: var(--light-svg-unvoiced-fill);
+  --svg-unvoiced-stroke: var(--light-svg-unvoiced-stroke);
+  --svg-trapezoid-fill: var(--light-svg-trapezoid-fill);
+  --svg-trapezoid-stroke: var(--light-svg-trapezoid-stroke);
+  --svg-trapezoid-dash: var(--light-svg-trapezoid-dash);
+  --svg-link: var(--light-svg-link);
+  --svg-link-active: var(--light-svg-link-active);
+  --svg-track: var(--light-svg-track);
+  --svg-unmeasured: var(--light-svg-unmeasured);
+
+  /* 回退：不支持 light-dark() 的浏览器根据系统偏好切换深色 */
+  @media (prefers-color-scheme: dark) {
+    --bg-canvas: var(--dark-bg-canvas);
+    --bg-header: var(--dark-bg-header);
+    --bg-footer: var(--dark-bg-footer);
+    --bg-surface: var(--dark-bg-surface);
+    --bg-elevated: var(--dark-bg-elevated);
+    --bg-panel: var(--dark-bg-panel);
+    --bg-dialog: var(--dark-bg-dialog);
+    --bg-well: var(--dark-bg-well);
+    --bg-info: var(--dark-bg-info);
+    --bg-ai: var(--dark-bg-ai);
+    --bg-backdrop: var(--dark-backdrop);
+
+    --border-subtle: var(--dark-border-subtle);
+    --border-strong: var(--dark-border-strong);
+    --text-primary: var(--dark-text-primary);
+    --text-secondary: var(--dark-text-secondary);
+    --accent-gold: var(--dark-accent-primary);
+    --accent-cyan: var(--dark-accent-cyan);
+    --accent-coral: var(--dark-accent-coral);
+    --accent-emerald: var(--dark-accent-emerald);
+    --focus-ring: var(--dark-focus-ring);
+    --selection-bg: var(--dark-selection-bg);
+    --selection-fg: var(--dark-selection-fg);
+    --nav-active-fg: var(--dark-nav-active-fg);
+    --nav-active-bg: var(--dark-nav-active-bg);
+    --nav-active-bar: var(--dark-nav-active-bar);
+    --scrollbar-thumb: var(--dark-scrollbar-thumb);
+    --scrollbar-track: var(--dark-scrollbar-track);
+
+    --grid-glow-1: var(--dark-grid-glow-1);
+    --grid-glow-2: var(--dark-grid-glow-2);
+    --grid-line: var(--dark-grid-line);
+
+    --glow-brand: 0 0 20px rgba(245, 184, 65, 0.2);
+    --glow-accent-sm: 0 0 16px rgba(245, 184, 65, 0.22);
+    --glow-accent-md: 0 0 26px rgba(245, 184, 65, 0.32);
+    --glow-sky-md: 0 0 20px rgba(56, 189, 248, 0.35);
+    --glow-emerald-md: 0 0 24px rgba(52, 211, 153, 0.22);
+    --glow-rose-md: 0 0 28px rgba(251, 113, 133, 0.22);
+    --shadow-panel: none;
+
+    --color-slate-50: var(--dark-slate-50);
+    --color-slate-100: var(--dark-slate-100);
+    --color-slate-200: var(--dark-slate-200);
+    --color-slate-300: var(--dark-slate-300);
+    --color-slate-400: var(--dark-slate-400);
+    --color-slate-500: var(--dark-slate-500);
+    --color-slate-600: var(--dark-slate-600);
+    --color-slate-700: var(--dark-slate-700);
+    --color-slate-800: var(--dark-slate-800);
+    --color-slate-900: var(--dark-slate-900);
+    --color-slate-950: var(--dark-slate-950);
+
+    --color-amber-100: var(--dark-amber-100);
+    --color-amber-200: var(--dark-amber-200);
+    --color-amber-300: var(--dark-amber-300);
+    --color-amber-400: var(--dark-amber-400);
+    --color-amber-500: var(--dark-amber-500);
+
+    --color-emerald-100: var(--dark-emerald-100);
+    --color-emerald-200: var(--dark-emerald-200);
+    --color-emerald-300: var(--dark-emerald-300);
+    --color-emerald-400: var(--dark-emerald-400);
+    --color-emerald-500: var(--dark-emerald-500);
+
+    --color-sky-100: var(--dark-sky-100);
+    --color-sky-200: var(--dark-sky-200);
+    --color-sky-300: var(--dark-sky-300);
+    --color-sky-400: var(--dark-sky-400);
+    --color-sky-500: var(--dark-sky-500);
+
+    --color-rose-100: var(--dark-rose-100);
+    --color-rose-200: var(--dark-rose-200);
+    --color-rose-300: var(--dark-rose-300);
+    --color-rose-400: var(--dark-rose-400);
+    --color-rose-500: var(--dark-rose-500);
+
+    --color-indigo-100: var(--dark-indigo-100);
+    --color-indigo-200: var(--dark-indigo-200);
+    --color-indigo-400: var(--dark-indigo-400);
+    --color-indigo-500: var(--dark-indigo-500);
+
+    --color-purple-200: var(--dark-purple-200);
+    --color-purple-300: var(--dark-purple-300);
+    --color-purple-400: var(--dark-purple-400);
+    --color-purple-500: var(--dark-purple-500);
+
+    --svg-grid: var(--dark-svg-grid);
+    --svg-outline: var(--dark-svg-outline);
+    --svg-palate: var(--dark-svg-palate);
+    --svg-lip-fill: var(--dark-svg-lip-fill);
+    --svg-lip-stroke: var(--dark-svg-lip-stroke);
+    --svg-tooth-fill: var(--dark-svg-tooth-fill);
+    --svg-tooth-stroke: var(--dark-svg-tooth-stroke);
+    --svg-label: var(--dark-svg-label);
+    --svg-label-strong: var(--dark-svg-label-strong);
+    --svg-primary: var(--dark-svg-primary);
+    --svg-primary-end: var(--dark-svg-primary-end);
+    --svg-primary-fill: var(--dark-svg-primary-fill);
+    --svg-compare: var(--dark-svg-compare);
+    --svg-compare-end: var(--dark-svg-compare-end);
+    --svg-voiced: var(--dark-svg-voiced);
+    --svg-voiced-fill: var(--dark-svg-voiced-fill);
+    --svg-voiced-label: var(--dark-svg-voiced-label);
+    --svg-nasal: var(--dark-svg-nasal);
+    --svg-nasal-idle: var(--dark-svg-nasal-idle);
+    --svg-unvoiced-fill: var(--dark-svg-unvoiced-fill);
+    --svg-unvoiced-stroke: var(--dark-svg-unvoiced-stroke);
+    --svg-trapezoid-fill: var(--dark-svg-trapezoid-fill);
+    --svg-trapezoid-stroke: var(--dark-svg-trapezoid-stroke);
+    --svg-trapezoid-dash: var(--dark-svg-trapezoid-dash);
+    --svg-link: var(--dark-svg-link);
+    --svg-link-active: var(--dark-svg-link-active);
+    --svg-track: var(--dark-svg-track);
+    --svg-unmeasured: var(--dark-svg-unmeasured);
+  }
+
+  /* 现代浏览器：使用 light-dark() 自动跟随计算后的 color-scheme（含系统偏好与手动覆写） */
+  @supports (color: light-dark(white, black)) {
+    --bg-canvas: light-dark(var(--light-bg-canvas), var(--dark-bg-canvas));
+    --bg-header: light-dark(var(--light-bg-header), var(--dark-bg-header));
+    --bg-footer: light-dark(var(--light-bg-footer), var(--dark-bg-footer));
+    --bg-surface: light-dark(var(--light-bg-surface), var(--dark-bg-surface));
+    --bg-elevated: light-dark(var(--light-bg-elevated), var(--dark-bg-elevated));
+    --bg-panel: light-dark(var(--light-bg-panel), var(--dark-bg-panel));
+    --bg-dialog: light-dark(var(--light-bg-dialog), var(--dark-bg-dialog));
+    --bg-well: light-dark(var(--light-bg-well), var(--dark-bg-well));
+    --bg-info: light-dark(var(--light-bg-info), var(--dark-bg-info));
+    --bg-ai: light-dark(var(--light-bg-ai), var(--dark-bg-ai));
+    --bg-backdrop: light-dark(var(--light-backdrop), var(--dark-backdrop));
+
+    --border-subtle: light-dark(var(--light-border-subtle), var(--dark-border-subtle));
+    --border-strong: light-dark(var(--light-border-strong), var(--dark-border-strong));
+    --text-primary: light-dark(var(--light-text-primary), var(--dark-text-primary));
+    --text-secondary: light-dark(var(--light-text-secondary), var(--dark-text-secondary));
+    --accent-gold: light-dark(var(--light-accent-primary), var(--dark-accent-primary));
+    --accent-cyan: light-dark(var(--light-accent-cyan), var(--dark-accent-cyan));
+    --accent-coral: light-dark(var(--light-accent-coral), var(--dark-accent-coral));
+    --accent-emerald: light-dark(var(--light-accent-emerald), var(--dark-accent-emerald));
+    --focus-ring: light-dark(var(--light-focus-ring), var(--dark-focus-ring));
+    --selection-bg: light-dark(var(--light-selection-bg), var(--dark-selection-bg));
+    --selection-fg: light-dark(var(--light-selection-fg), var(--dark-selection-fg));
+    --nav-active-fg: light-dark(var(--light-nav-active-fg), var(--dark-nav-active-fg));
+    --nav-active-bg: light-dark(var(--light-nav-active-bg), var(--dark-nav-active-bg));
+    --nav-active-bar: light-dark(var(--light-nav-active-bar), var(--dark-nav-active-bar));
+    --scrollbar-thumb: light-dark(var(--light-scrollbar-thumb), var(--dark-scrollbar-thumb));
+    --scrollbar-track: light-dark(var(--light-scrollbar-track), var(--dark-scrollbar-track));
+
+    --grid-glow-1: light-dark(var(--light-grid-glow-1), var(--dark-grid-glow-1));
+    --grid-glow-2: light-dark(var(--light-grid-glow-2), var(--dark-grid-glow-2));
+    --grid-line: light-dark(var(--light-grid-line), var(--dark-grid-line));
+
+    --color-slate-50: light-dark(var(--light-slate-50), var(--dark-slate-50));
+    --color-slate-100: light-dark(var(--light-slate-100), var(--dark-slate-100));
+    --color-slate-200: light-dark(var(--light-slate-200), var(--dark-slate-200));
+    --color-slate-300: light-dark(var(--light-slate-300), var(--dark-slate-300));
+    --color-slate-400: light-dark(var(--light-slate-400), var(--dark-slate-400));
+    --color-slate-500: light-dark(var(--light-slate-500), var(--dark-slate-500));
+    --color-slate-600: light-dark(var(--light-slate-600), var(--dark-slate-600));
+    --color-slate-700: light-dark(var(--light-slate-700), var(--dark-slate-700));
+    --color-slate-800: light-dark(var(--light-slate-800), var(--dark-slate-800));
+    --color-slate-900: light-dark(var(--light-slate-900), var(--dark-slate-900));
+    --color-slate-950: light-dark(var(--light-slate-950), var(--dark-slate-950));
+
+    --color-amber-100: light-dark(var(--light-amber-100), var(--dark-amber-100));
+    --color-amber-200: light-dark(var(--light-amber-200), var(--dark-amber-200));
+    --color-amber-300: light-dark(var(--light-amber-300), var(--dark-amber-300));
+    --color-amber-400: light-dark(var(--light-amber-400), var(--dark-amber-400));
+    --color-amber-500: light-dark(var(--light-amber-500), var(--dark-amber-500));
+
+    --color-emerald-100: light-dark(var(--light-emerald-100), var(--dark-emerald-100));
+    --color-emerald-200: light-dark(var(--light-emerald-200), var(--dark-emerald-200));
+    --color-emerald-300: light-dark(var(--light-emerald-300), var(--dark-emerald-300));
+    --color-emerald-400: light-dark(var(--light-emerald-400), var(--dark-emerald-400));
+    --color-emerald-500: light-dark(var(--light-emerald-500), var(--dark-emerald-500));
+
+    --color-sky-100: light-dark(var(--light-sky-100), var(--dark-sky-100));
+    --color-sky-200: light-dark(var(--light-sky-200), var(--dark-sky-200));
+    --color-sky-300: light-dark(var(--light-sky-300), var(--dark-sky-300));
+    --color-sky-400: light-dark(var(--light-sky-400), var(--dark-sky-400));
+    --color-sky-500: light-dark(var(--light-sky-500), var(--dark-sky-500));
+
+    --color-rose-100: light-dark(var(--light-rose-100), var(--dark-rose-100));
+    --color-rose-200: light-dark(var(--light-rose-200), var(--dark-rose-200));
+    --color-rose-300: light-dark(var(--light-rose-300), var(--dark-rose-300));
+    --color-rose-400: light-dark(var(--light-rose-400), var(--dark-rose-400));
+    --color-rose-500: light-dark(var(--light-rose-500), var(--dark-rose-500));
+
+    --color-indigo-100: light-dark(var(--light-indigo-100), var(--dark-indigo-100));
+    --color-indigo-200: light-dark(var(--light-indigo-200), var(--dark-indigo-200));
+    --color-indigo-400: light-dark(var(--light-indigo-400), var(--dark-indigo-400));
+    --color-indigo-500: light-dark(var(--light-indigo-500), var(--dark-indigo-500));
+
+    --color-purple-200: light-dark(var(--light-purple-200), var(--dark-purple-200));
+    --color-purple-300: light-dark(var(--light-purple-300), var(--dark-purple-300));
+    --color-purple-400: light-dark(var(--light-purple-400), var(--dark-purple-400));
+    --color-purple-500: light-dark(var(--light-purple-500), var(--dark-purple-500));
+
+    --svg-grid: light-dark(var(--light-svg-grid), var(--dark-svg-grid));
+    --svg-outline: light-dark(var(--light-svg-outline), var(--dark-svg-outline));
+    --svg-palate: light-dark(var(--light-svg-palate), var(--dark-svg-palate));
+    --svg-lip-fill: light-dark(var(--light-svg-lip-fill), var(--dark-svg-lip-fill));
+    --svg-lip-stroke: light-dark(var(--light-svg-lip-stroke), var(--dark-svg-lip-stroke));
+    --svg-tooth-fill: light-dark(var(--light-svg-tooth-fill), var(--dark-svg-tooth-fill));
+    --svg-tooth-stroke: light-dark(var(--light-svg-tooth-stroke), var(--dark-svg-tooth-stroke));
+    --svg-label: light-dark(var(--light-svg-label), var(--dark-svg-label));
+    --svg-label-strong: light-dark(var(--light-svg-label-strong), var(--dark-svg-label-strong));
+    --svg-primary: light-dark(var(--light-svg-primary), var(--dark-svg-primary));
+    --svg-primary-end: light-dark(var(--light-svg-primary-end), var(--dark-svg-primary-end));
+    --svg-primary-fill: light-dark(var(--light-svg-primary-fill), var(--dark-svg-primary-fill));
+    --svg-compare: light-dark(var(--light-svg-compare), var(--dark-svg-compare));
+    --svg-compare-end: light-dark(var(--light-svg-compare-end), var(--dark-svg-compare-end));
+    --svg-voiced: light-dark(var(--light-svg-voiced), var(--dark-svg-voiced));
+    --svg-voiced-fill: light-dark(var(--light-svg-voiced-fill), var(--dark-svg-voiced-fill));
+    --svg-voiced-label: light-dark(var(--light-svg-voiced-label), var(--dark-svg-voiced-label));
+    --svg-nasal: light-dark(var(--light-svg-nasal), var(--dark-svg-nasal));
+    --svg-nasal-idle: light-dark(var(--light-svg-nasal-idle), var(--dark-svg-nasal-idle));
+    --svg-unvoiced-fill: light-dark(var(--light-svg-unvoiced-fill), var(--dark-svg-unvoiced-fill));
+    --svg-unvoiced-stroke: light-dark(var(--light-svg-unvoiced-stroke), var(--dark-svg-unvoiced-stroke));
+    --svg-trapezoid-fill: light-dark(var(--light-svg-trapezoid-fill), var(--dark-svg-trapezoid-fill));
+    --svg-trapezoid-stroke: light-dark(var(--light-svg-trapezoid-stroke), var(--dark-svg-trapezoid-stroke));
+    --svg-trapezoid-dash: light-dark(var(--light-svg-trapezoid-dash), var(--dark-svg-trapezoid-dash));
+    --svg-link: light-dark(var(--light-svg-link), var(--dark-svg-link));
+    --svg-link-active: light-dark(var(--light-svg-link-active), var(--dark-svg-link-active));
+    --svg-track: light-dark(var(--light-svg-track), var(--dark-svg-track));
+    --svg-unmeasured: light-dark(var(--light-svg-unmeasured), var(--dark-svg-unmeasured));
+  }
+
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  accent-color: var(--accent-gold);
+}
+
+/* 显式浅/深色非颜色令牌（阴影）及无 :has() / 无 light-dark() 兜底 */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --glow-brand: 0 0 20px rgba(245, 184, 65, 0.2);
+  --glow-accent-sm: 0 0 16px rgba(245, 184, 65, 0.22);
+  --glow-accent-md: 0 0 26px rgba(245, 184, 65, 0.32);
+  --glow-sky-md: 0 0 20px rgba(56, 189, 248, 0.35);
+  --glow-emerald-md: 0 0 24px rgba(52, 211, 153, 0.22);
+  --glow-rose-md: 0 0 28px rgba(251, 113, 133, 0.22);
+  --shadow-panel: none;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --glow-brand: 0 4px 16px rgba(180, 83, 9, 0.18);
+  --glow-accent-sm: 0 4px 14px rgba(180, 83, 9, 0.16);
+  --glow-accent-md: 0 6px 22px rgba(180, 83, 9, 0.22);
+  --glow-sky-md: 0 6px 20px rgba(29, 91, 191, 0.2);
+  --glow-emerald-md: 0 6px 20px rgba(4, 120, 87, 0.2);
+  --glow-rose-md: 0 6px 20px rgba(190, 18, 60, 0.2);
+  --shadow-panel: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+@supports not (color: light-dark(white, black)) {
+  :root[data-theme='dark'] {
+    --bg-canvas: var(--dark-bg-canvas);
+    --bg-header: var(--dark-bg-header);
+    --bg-footer: var(--dark-bg-footer);
+    --bg-surface: var(--dark-bg-surface);
+    --bg-elevated: var(--dark-bg-elevated);
+    --bg-panel: var(--dark-bg-panel);
+    --bg-dialog: var(--dark-bg-dialog);
+    --bg-well: var(--dark-bg-well);
+    --bg-info: var(--dark-bg-info);
+    --bg-ai: var(--dark-bg-ai);
+    --bg-backdrop: var(--dark-backdrop);
+    --border-subtle: var(--dark-border-subtle);
+    --border-strong: var(--dark-border-strong);
+    --text-primary: var(--dark-text-primary);
+    --text-secondary: var(--dark-text-secondary);
+    --accent-gold: var(--dark-accent-primary);
+    --accent-cyan: var(--dark-accent-cyan);
+    --accent-coral: var(--dark-accent-coral);
+    --accent-emerald: var(--dark-accent-emerald);
+    --focus-ring: var(--dark-focus-ring);
+    --selection-bg: var(--dark-selection-bg);
+    --selection-fg: var(--dark-selection-fg);
+    --nav-active-fg: var(--dark-nav-active-fg);
+    --nav-active-bg: var(--dark-nav-active-bg);
+    --nav-active-bar: var(--dark-nav-active-bar);
+    --scrollbar-thumb: var(--dark-scrollbar-thumb);
+    --scrollbar-track: var(--dark-scrollbar-track);
+    --grid-glow-1: var(--dark-grid-glow-1);
+    --grid-glow-2: var(--dark-grid-glow-2);
+    --grid-line: var(--dark-grid-line);
+    --color-slate-50: var(--dark-slate-50);
+    --color-slate-100: var(--dark-slate-100);
+    --color-slate-200: var(--dark-slate-200);
+    --color-slate-300: var(--dark-slate-300);
+    --color-slate-400: var(--dark-slate-400);
+    --color-slate-500: var(--dark-slate-500);
+    --color-slate-600: var(--dark-slate-600);
+    --color-slate-700: var(--dark-slate-700);
+    --color-slate-800: var(--dark-slate-800);
+    --color-slate-900: var(--dark-slate-900);
+    --color-slate-950: var(--dark-slate-950);
+    --color-amber-100: var(--dark-amber-100);
+    --color-amber-200: var(--dark-amber-200);
+    --color-amber-300: var(--dark-amber-300);
+    --color-amber-400: var(--dark-amber-400);
+    --color-amber-500: var(--dark-amber-500);
+    --color-emerald-100: var(--dark-emerald-100);
+    --color-emerald-200: var(--dark-emerald-200);
+    --color-emerald-300: var(--dark-emerald-300);
+    --color-emerald-400: var(--dark-emerald-400);
+    --color-emerald-500: var(--dark-emerald-500);
+    --color-sky-100: var(--dark-sky-100);
+    --color-sky-200: var(--dark-sky-200);
+    --color-sky-300: var(--dark-sky-300);
+    --color-sky-400: var(--dark-sky-400);
+    --color-sky-500: var(--dark-sky-500);
+    --color-rose-100: var(--dark-rose-100);
+    --color-rose-200: var(--dark-rose-200);
+    --color-rose-300: var(--dark-rose-300);
+    --color-rose-400: var(--dark-rose-400);
+    --color-rose-500: var(--dark-rose-500);
+    --color-indigo-100: var(--dark-indigo-100);
+    --color-indigo-200: var(--dark-indigo-200);
+    --color-indigo-400: var(--dark-indigo-400);
+    --color-indigo-500: var(--dark-indigo-500);
+    --color-purple-200: var(--dark-purple-200);
+    --color-purple-300: var(--dark-purple-300);
+    --color-purple-400: var(--dark-purple-400);
+    --color-purple-500: var(--dark-purple-500);
+    --svg-grid: var(--dark-svg-grid);
+    --svg-outline: var(--dark-svg-outline);
+    --svg-palate: var(--dark-svg-palate);
+    --svg-lip-fill: var(--dark-svg-lip-fill);
+    --svg-lip-stroke: var(--dark-svg-lip-stroke);
+    --svg-tooth-fill: var(--dark-svg-tooth-fill);
+    --svg-tooth-stroke: var(--dark-svg-tooth-stroke);
+    --svg-label: var(--dark-svg-label);
+    --svg-label-strong: var(--dark-svg-label-strong);
+    --svg-primary: var(--dark-svg-primary);
+    --svg-primary-end: var(--dark-svg-primary-end);
+    --svg-primary-fill: var(--dark-svg-primary-fill);
+    --svg-compare: var(--dark-svg-compare);
+    --svg-compare-end: var(--dark-svg-compare-end);
+    --svg-voiced: var(--dark-svg-voiced);
+    --svg-voiced-fill: var(--dark-svg-voiced-fill);
+    --svg-voiced-label: var(--dark-svg-voiced-label);
+    --svg-nasal: var(--dark-svg-nasal);
+    --svg-nasal-idle: var(--dark-svg-nasal-idle);
+    --svg-unvoiced-fill: var(--dark-svg-unvoiced-fill);
+    --svg-unvoiced-stroke: var(--dark-svg-unvoiced-stroke);
+    --svg-trapezoid-fill: var(--dark-svg-trapezoid-fill);
+    --svg-trapezoid-stroke: var(--dark-svg-trapezoid-stroke);
+    --svg-trapezoid-dash: var(--dark-svg-trapezoid-dash);
+    --svg-link: var(--dark-svg-link);
+    --svg-link-active: var(--dark-svg-link-active);
+    --svg-track: var(--dark-svg-track);
+    --svg-unmeasured: var(--dark-svg-unmeasured);
+  }
+
+  :root[data-theme='light'] {
+    --bg-canvas: var(--light-bg-canvas);
+    --bg-header: var(--light-bg-header);
+    --bg-footer: var(--light-bg-footer);
+    --bg-surface: var(--light-bg-surface);
+    --bg-elevated: var(--light-bg-elevated);
+    --bg-panel: var(--light-bg-panel);
+    --bg-dialog: var(--light-bg-dialog);
+    --bg-well: var(--light-bg-well);
+    --bg-info: var(--light-bg-info);
+    --bg-ai: var(--light-bg-ai);
+    --bg-backdrop: var(--light-backdrop);
+    --border-subtle: var(--light-border-subtle);
+    --border-strong: var(--light-border-strong);
+    --text-primary: var(--light-text-primary);
+    --text-secondary: var(--light-text-secondary);
+    --accent-gold: var(--light-accent-primary);
+    --accent-cyan: var(--light-accent-cyan);
+    --accent-coral: var(--light-accent-coral);
+    --accent-emerald: var(--light-accent-emerald);
+    --focus-ring: var(--light-focus-ring);
+    --selection-bg: var(--light-selection-bg);
+    --selection-fg: var(--light-selection-fg);
+    --nav-active-fg: var(--light-nav-active-fg);
+    --nav-active-bg: var(--light-nav-active-bg);
+    --nav-active-bar: var(--light-nav-active-bar);
+    --scrollbar-thumb: var(--light-scrollbar-thumb);
+    --scrollbar-track: var(--light-scrollbar-track);
+    --grid-glow-1: var(--light-grid-glow-1);
+    --grid-glow-2: var(--light-grid-glow-2);
+    --grid-line: var(--light-grid-line);
+    --color-slate-50: var(--light-slate-50);
+    --color-slate-100: var(--light-slate-100);
+    --color-slate-200: var(--light-slate-200);
+    --color-slate-300: var(--light-slate-300);
+    --color-slate-400: var(--light-slate-400);
+    --color-slate-500: var(--light-slate-500);
+    --color-slate-600: var(--light-slate-600);
+    --color-slate-700: var(--light-slate-700);
+    --color-slate-800: var(--light-slate-800);
+    --color-slate-900: var(--light-slate-900);
+    --color-slate-950: var(--light-slate-950);
+    --color-amber-100: var(--light-amber-100);
+    --color-amber-200: var(--light-amber-200);
+    --color-amber-300: var(--light-amber-300);
+    --color-amber-400: var(--light-amber-400);
+    --color-amber-500: var(--light-amber-500);
+    --color-emerald-100: var(--light-emerald-100);
+    --color-emerald-200: var(--light-emerald-200);
+    --color-emerald-300: var(--light-emerald-300);
+    --color-emerald-400: var(--light-emerald-400);
+    --color-emerald-500: var(--light-emerald-500);
+    --color-sky-100: var(--light-sky-100);
+    --color-sky-200: var(--light-sky-200);
+    --color-sky-300: var(--light-sky-300);
+    --color-sky-400: var(--light-sky-400);
+    --color-sky-500: var(--light-sky-500);
+    --color-rose-100: var(--light-rose-100);
+    --color-rose-200: var(--light-rose-200);
+    --color-rose-300: var(--light-rose-300);
+    --color-rose-400: var(--light-rose-400);
+    --color-rose-500: var(--light-rose-500);
+    --color-indigo-100: var(--light-indigo-100);
+    --color-indigo-200: var(--light-indigo-200);
+    --color-indigo-400: var(--light-indigo-400);
+    --color-indigo-500: var(--light-indigo-500);
+    --color-purple-200: var(--light-purple-200);
+    --color-purple-300: var(--light-purple-300);
+    --color-purple-400: var(--light-purple-400);
+    --color-purple-500: var(--light-purple-500);
+    --svg-grid: var(--light-svg-grid);
+    --svg-outline: var(--light-svg-outline);
+    --svg-palate: var(--light-svg-palate);
+    --svg-lip-fill: var(--light-svg-lip-fill);
+    --svg-lip-stroke: var(--light-svg-lip-stroke);
+    --svg-tooth-fill: var(--light-svg-tooth-fill);
+    --svg-tooth-stroke: var(--light-svg-tooth-stroke);
+    --svg-label: var(--light-svg-label);
+    --svg-label-strong: var(--light-svg-label-strong);
+    --svg-primary: var(--light-svg-primary);
+    --svg-primary-end: var(--light-svg-primary-end);
+    --svg-primary-fill: var(--light-svg-primary-fill);
+    --svg-compare: var(--light-svg-compare);
+    --svg-compare-end: var(--light-svg-compare-end);
+    --svg-voiced: var(--light-svg-voiced);
+    --svg-voiced-fill: var(--light-svg-voiced-fill);
+    --svg-voiced-label: var(--light-svg-voiced-label);
+    --svg-nasal: var(--light-svg-nasal);
+    --svg-nasal-idle: var(--light-svg-nasal-idle);
+    --svg-unvoiced-fill: var(--light-svg-unvoiced-fill);
+    --svg-unvoiced-stroke: var(--light-svg-unvoiced-stroke);
+    --svg-trapezoid-fill: var(--light-svg-trapezoid-fill);
+    --svg-trapezoid-stroke: var(--light-svg-trapezoid-stroke);
+    --svg-trapezoid-dash: var(--light-svg-trapezoid-dash);
+    --svg-link: var(--light-svg-link);
+    --svg-link-active: var(--light-svg-link-active);
+    --svg-track: var(--light-svg-track);
+    --svg-unmeasured: var(--light-svg-unmeasured);
+  }
+}
+
+/*
+ * ── 5. Verdant Light（森语浅绿 · 源自 anterm presets/themes.rs "verdant"）──
+ * Background: #fffef7 (top) → #eefbf2 (bottom)
+ * Foreground: #24362a | Accent: #269e4a (#1a7f39 AA)
+ * Selection: #d5f2de  | Rail: #f1f9f3 | Popover: #ffffff
+ * ANSI 16: red #c73446, green #269e4a/#1a7f39, yellow #cc8106/#a16403,
+ *          blue #1e80e6/#1568c4, magenta #a852c2/#8a39a6, cyan #0b968e/#067872
+ */
+:root[data-theme='verdant'] {
+  color-scheme: light;
+
+  --bg-canvas: #f5fcf6;
+  --bg-canvas-image: linear-gradient(180deg, #fffef7 0%, #eefbf2 100%);
+  --bg-header: rgba(255, 254, 247, 0.88);
+  --bg-footer: #edf8f0;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-panel: rgba(255, 255, 255, 0.94);
+  --bg-dialog: #ffffff;
+  --bg-well: #f1f9f3;
+  --bg-info: #eef6fd;
+  --bg-ai: #f7f0fa;
+  --bg-backdrop: rgba(20, 38, 27, 0.38);
+
+  --border-subtle: rgba(36, 54, 42, 0.13);
+  --border-strong: rgba(38, 158, 74, 0.45);
+  --text-primary: #24362a;
+  --text-secondary: #475e50;
+  --accent-gold: #1a7f39;
+  --accent-cyan: #1568c4;
+  --accent-coral: #c73446;
+  --accent-emerald: #067872;
+  --focus-ring: #269e4a;
+  --selection-bg: #d5f2de;
+  --selection-fg: #24362a;
+  --nav-active-fg: #125426;
+  --nav-active-bg: #d5f2de;
+  --nav-active-bar: #269e4a;
+  --scrollbar-thumb: #6d8977;
+  --scrollbar-track: #f1f9f3;
+
+  --grid-glow-1: rgba(38, 158, 74, 0.09);
+  --grid-glow-2: rgba(11, 150, 142, 0.07);
+  --grid-line: rgba(36, 54, 42, 0.045);
+
+  --glow-brand: 0 4px 16px rgba(38, 158, 74, 0.22);
+  --glow-accent-sm: 0 4px 14px rgba(38, 158, 74, 0.18);
+  --glow-accent-md: 0 6px 22px rgba(38, 158, 74, 0.24);
+  --glow-sky-md: 0 6px 20px rgba(30, 128, 230, 0.2);
+  --glow-emerald-md: 0 6px 20px rgba(11, 150, 142, 0.2);
+  --glow-rose-md: 0 6px 20px rgba(199, 52, 70, 0.2);
+  --shadow-panel: 0 1px 2px rgba(36, 54, 42, 0.05), 0 8px 24px rgba(36, 54, 42, 0.05);
+
+  --color-slate-50: #15241a;
+  --color-slate-100: #1e2e23;
+  --color-slate-200: #24362a;
+  --color-slate-300: #384d3f;
+  --color-slate-400: #475e50;
+  --color-slate-500: #52695b;
+  --color-slate-600: #5f7869;
+  --color-slate-700: #a8cab4;
+  --color-slate-800: #d5e7da;
+  --color-slate-900: #f1f9f3;
+  --color-slate-950: #ffffff;
+
+  /* 主强调色映射到 Verdant Green（与 anterm accent #269e4a / ansi10 #1a7f39 一致） */
+  --color-amber-100: #0d421d;
+  --color-amber-200: #125426;
+  --color-amber-300: #14662d;
+  --color-amber-400: #1a7f39;
+  --color-amber-500: #156a2f;
+
+  /* 成功/熟悉/鼻音映射到 Verdant Teal（anterm ansi6 #0b968e / ansi14 #067872），与主绿清晰区分 */
+  --color-emerald-100: #033e3b;
+  --color-emerald-200: #044d49;
+  --color-emerald-300: #05605b;
+  --color-emerald-400: #067872;
+  --color-emerald-500: #067872;
+
+  /* 信息/对比映射到 Verdant Azure（anterm ansi4 #1e80e6 / ansi12 #1568c4） */
+  --color-sky-100: #0b376b;
+  --color-sky-200: #0e4585;
+  --color-sky-300: #1157a6;
+  --color-sky-400: #1568c4;
+  --color-sky-500: #1568c4;
+
+  /* 浊音/错题/录音映射到 Verdant Coral（anterm ansi1 #e54d5e / ansi9 #c73446） */
+  --color-rose-100: #701723;
+  --color-rose-200: #8b1e2d;
+  --color-rose-300: #a82637;
+  --color-rose-400: #a82637;
+  --color-rose-500: #c73446;
+
+  /* 英音 RP 标签 */
+  --color-indigo-100: #2e2689;
+  --color-indigo-200: #3730a3;
+  --color-indigo-400: #4f46e5;
+  --color-indigo-500: #4338ca;
+
+  /* AI BYOK 映射到 Verdant Orchid（anterm ansi5 #a852c2 / ansi13 #8a39a6） */
+  --color-purple-200: #5c2170;
+  --color-purple-300: #722c8a;
+  --color-purple-400: #722c8a;
+  --color-purple-500: #8a39a6;
+
+  /* SVG 声学图谱与口腔剖面令牌 */
+  --svg-grid: #d7e8dc;
+  --svg-outline: #556b5d;
+  --svg-palate: #384d3f;
+  --svg-lip-fill: #dcece0;
+  --svg-lip-stroke: #384d3f;
+  --svg-tooth-fill: #ffffff;
+  --svg-tooth-stroke: #556b5d;
+  --svg-label: #475e50;
+  --svg-label-strong: #24362a;
+  --svg-primary: #269e4a;
+  --svg-primary-end: #1a7f39;
+  --svg-primary-fill: rgba(38, 158, 74, 0.18);
+  --svg-compare: #1e80e6;
+  --svg-compare-end: #1568c4;
+  --svg-voiced: #c73446;
+  --svg-voiced-fill: rgba(229, 77, 94, 0.15);
+  --svg-voiced-label: #a82637;
+  --svg-nasal: #0b968e;
+  --svg-nasal-idle: #c5dccb;
+  --svg-unvoiced-fill: rgba(107, 127, 114, 0.18);
+  --svg-unvoiced-stroke: #556b5d;
+  --svg-trapezoid-fill: rgba(241, 249, 243, 0.78);
+  --svg-trapezoid-stroke: rgba(36, 54, 42, 0.18);
+  --svg-trapezoid-dash: rgba(36, 54, 42, 0.12);
+  --svg-link: rgba(26, 127, 57, 0.3);
+  --svg-link-active: rgba(26, 127, 57, 0.85);
+  --svg-track: rgba(36, 54, 42, 0.13);
+  --svg-unmeasured: #6b7f72;
+}
+
+/* Windows Forced Colors (高对比度模式) 系统色回退 */
+@media (forced-colors: active) {
+  :root,
+  :root[data-theme='dark'],
+  :root[data-theme='light'],
+  :root[data-theme='verdant'] {
+    --bg-canvas: Canvas;
+    --bg-canvas-image: none;
+    --bg-header: Canvas;
+    --bg-footer: Canvas;
+    --bg-panel: Canvas;
+    --bg-dialog: Canvas;
+    --bg-well: Canvas;
+    --text-primary: CanvasText;
+    --text-secondary: GrayText;
+    --focus-ring: Highlight;
+    --nav-active-fg: Highlight;
+    --nav-active-bar: Highlight;
+    --shadow-panel: none;
+  }
 }
 
 @supports not (scrollbar-color: auto) {
@@ -41,12 +1001,80 @@
 html,
 body {
   background-color: var(--bg-canvas);
+  background-image: var(--bg-canvas-image);
+  background-attachment: fixed;
   color: var(--text-primary);
   font-family:
     'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
     'Microsoft YaHei', sans-serif;
   -webkit-font-smoothing: antialiased;
   min-height: 100dvh;
+}
+
+::selection {
+  background-color: var(--selection-bg);
+  color: var(--selection-fg);
+}
+
+/* 语义化表面辅助类 */
+.theme-app {
+  background-color: var(--bg-canvas);
+  background-image: var(--bg-canvas-image);
+  background-attachment: fixed;
+  color: var(--text-primary);
+}
+
+.theme-header {
+  background-color: var(--bg-header);
+}
+
+.theme-footer {
+  background-color: var(--bg-footer);
+}
+
+.theme-panel {
+  background-color: var(--bg-panel);
+  box-shadow: var(--shadow-panel);
+}
+
+.theme-dialog {
+  background-color: var(--bg-dialog);
+}
+
+.theme-well {
+  background-color: var(--bg-well);
+}
+
+.theme-info-panel {
+  background-color: var(--bg-info);
+}
+
+.theme-ai-panel {
+  background-color: var(--bg-ai);
+}
+
+.theme-glow-brand {
+  box-shadow: var(--glow-brand);
+}
+
+.theme-glow-accent-sm {
+  box-shadow: var(--glow-accent-sm);
+}
+
+.theme-glow-accent-md {
+  box-shadow: var(--glow-accent-md);
+}
+
+.theme-glow-sky {
+  box-shadow: var(--glow-sky-md);
+}
+
+.theme-glow-emerald {
+  box-shadow: var(--glow-emerald-md);
+}
+
+.theme-glow-rose {
+  box-shadow: var(--glow-rose-md);
 }
 
 .font-ipa {
@@ -57,7 +1085,7 @@ body {
 
 /* 可访问焦点环：高对比度、不遮挡元素 */
 :where(a:any-link, button, input, select, [tabindex='0']):focus-visible {
-  outline: 2px solid var(--accent-gold);
+  outline: 2px solid var(--focus-ring);
   outline-offset: 3px;
 }
 
@@ -86,7 +1114,7 @@ dialog:modal {
 }
 
 dialog::backdrop {
-  background-color: rgba(4, 7, 13, 0.76);
+  background-color: var(--bg-backdrop);
   backdrop-filter: blur(4px);
   overflow: hidden;
   overscroll-behavior: contain;
@@ -107,8 +1135,8 @@ dialog::backdrop {
 
 .nav-item[aria-current='page'],
 .sub-item[aria-current='page'] {
-  color: #fde68a;
-  background-color: rgba(245, 184, 65, 0.14);
+  color: var(--nav-active-fg);
+  background-color: var(--nav-active-bg);
 }
 
 .nav-item[aria-current='page']::after,
@@ -117,17 +1145,17 @@ dialog::backdrop {
   position: absolute;
   inset-inline: 0.75rem;
   inset-block-end: 0.15rem;
-  border-block-end: 2px solid var(--accent-gold);
+  border-block-end: 2px solid var(--nav-active-bar);
   border-radius: 999px;
 }
 
-/* 星空网格背景 */
+/* 星空/纸感声学网格背景 */
 .acoustic-grid {
   background-image:
-    radial-gradient(circle at 20% 15%, rgba(245, 184, 65, 0.08), transparent 45%),
-    radial-gradient(circle at 82% 20%, rgba(56, 189, 248, 0.08), transparent 45%),
-    linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+    radial-gradient(circle at 20% 15%, var(--grid-glow-1), transparent 45%),
+    radial-gradient(circle at 82% 20%, var(--grid-glow-2), transparent 45%),
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
 }
 

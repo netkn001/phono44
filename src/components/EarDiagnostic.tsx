@@ -160,7 +160,7 @@ export function EarDiagnostic({
   }, [handleChoose, phase, playCurrent]);
 
   return (
-    <section className="mx-auto max-w-3xl rounded-3xl border border-amber-400/30 bg-[#0d1320]/95 p-6 shadow-2xl sm:p-8">
+    <section className="theme-panel mx-auto max-w-3xl rounded-3xl border border-amber-400/30 p-6 shadow-2xl sm:p-8">
       {phase === 'intro' && (
         <div className="space-y-6 text-center">
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-amber-400/40 bg-amber-400/15 text-amber-300">
@@ -183,7 +183,7 @@ export function EarDiagnostic({
             <button
               type="button"
               onClick={startDiagnostic}
-              className="inline-flex min-h-12 items-center gap-2 rounded-2xl bg-amber-400 px-6 py-3 text-sm font-bold text-slate-950 shadow-[0_0_28px_rgba(245,184,65,0.28)] transition-colors hover:bg-amber-300"
+              className="theme-glow-accent-md inline-flex min-h-12 items-center gap-2 rounded-2xl bg-amber-400 px-6 py-3 text-sm font-bold text-slate-950 transition-colors hover:bg-amber-300"
             >
               <Sparkles className="h-4 w-4" aria-hidden="true" />
               开始 60 秒耳朵摸底
@@ -191,7 +191,7 @@ export function EarDiagnostic({
             <button
               type="button"
               onClick={onSkip}
-              className="inline-flex min-h-12 items-center gap-1.5 rounded-2xl border border-slate-700 bg-slate-900/80 px-5 py-3 text-sm font-medium text-slate-300 hover:border-slate-500 hover:text-white"
+              className="inline-flex min-h-12 items-center gap-1.5 rounded-2xl border border-slate-700 bg-slate-900/80 px-5 py-3 text-sm font-medium text-slate-300 hover:border-slate-500 hover:text-slate-50"
             >
               <SkipForward className="h-4 w-4" aria-hidden="true" />
               先跳过，直接进入今日旅程

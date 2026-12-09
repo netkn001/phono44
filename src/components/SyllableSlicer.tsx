@@ -274,7 +274,7 @@ export function SyllableSlicer({ onSolveSlicer }: SyllableSlicerProps) {
                       <span
                         className={`block h-10 w-1 rounded-full transition-colors ${
                           userCuts.has(idx + 1)
-                            ? 'bg-amber-400 shadow-[0_0_12px_rgba(245,184,65,0.8)]'
+                            ? 'theme-glow-accent-sm bg-amber-400'
                             : 'bg-slate-700/60 group-hover:bg-amber-300/60'
                         }`}
                       />
@@ -345,7 +345,7 @@ export function SyllableSlicer({ onSolveSlicer }: SyllableSlicerProps) {
                     <span
                       className={`rounded-full ${
                         isStressed
-                          ? 'h-5 w-14 bg-amber-400 shadow-[0_0_16px_rgba(245,184,65,0.5)]'
+                          ? 'theme-glow-accent-sm h-5 w-14 bg-amber-400'
                           : 'h-2.5 w-8 bg-slate-600'
                       }`}
                       aria-hidden="true"

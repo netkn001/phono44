@@ -3,10 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#090c12" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#090c12" media="(prefers-color-scheme: dark)" />
+    <script>
+      try {
+        var t = localStorage.getItem('phono44_theme_v1');
+        if (t === 'dark' || t === 'light' || t === 'verdant') {
+          document.documentElement.dataset.theme = t;
+          var cs = document.querySelector('meta[name="color-scheme"]');
+          if (cs) cs.content = t === 'dark' ? 'dark' : 'light';
+          var tc = document.createElement('meta');
+          tc.name = 'theme-color';
+          tc.dataset.themeDynamic = 'true';
+          tc.content = t === 'dark' ? '#090c12' : t === 'verdant' ? '#fffef7' : '#fafaf9';
+          document.head.appendChild(tc);
+        }
+      } catch (e) {}
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Phono44" />
     <meta
       name="description"

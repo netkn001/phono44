@@ -36,7 +36,19 @@ import {
   saveUserState,
 } from './lib/storage';
 import { soundEngine } from './lib/audio';
+import {
+  THEME_OPTIONS,
+  applyThemeToDocument,
+  getSystemPrefersDark,
+  loadThemePreference,
+  resolveTheme,
+  saveThemePreference,
+  subscribeSystemColorScheme,
+  subscribeThemeStorage,
+  type ThemePreference,
+} from './lib/theme';
 import { TodayView } from './components/TodayView';
+import { ThemeSwitcher } from './components/ThemeSwitcher';
 import type { Accent, DiagnosticSummary, UserState } from './types/phonetics';
 
 // 路由级代码分割：按需加载重组件，显著压低首屏 JS 体积
@@ -127,8 +139,28 @@ export function App() {
   const [sfxOn, setSfxOn] = useState<boolean>(true);
   const [shareOpen, setShareOpen] = useState<boolean>(false);
   const [toast, setToast] = useState<string | null>(null);
+  const [themePref, setThemePref] = useState<ThemePreference>(() =>
+    loadThemePreference(),
+  );
+  const [systemPrefersDark, setSystemPrefersDark] = useState<boolean>(() =>
+    getSystemPrefersDark(),
+  );
+  const resolvedTheme = resolveTheme(themePref, systemPrefersDark);
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    applyThemeToDocument(themePref, systemPrefersDark);
+  }, [themePref, systemPrefersDark]);
+
+  useEffect(() => {
+    const unsubSystem = subscribeSystemColorScheme(setSystemPrefersDark);
+    const unsubStorage = subscribeThemeStorage(setThemePref);
+    return () => {
+      unsubSystem();
+      unsubStorage();
+    };
+  }, []);
 
   useEffect(() => {
     saveUserState(userState);
@@ -168,6 +200,24 @@ export function App() {
       .slice(0, 6)
       .map((x) => x.id);
   }, [userState.progress]);
+
+  const handleSelectTheme = useCallback(
+    (nextTheme: ThemePreference) => {
+      if (nextTheme === themePref) return;
+      saveThemePreference(nextTheme);
+      setThemePref(nextTheme);
+      soundEngine.playSfx('pluck', nextTheme === 'verdant' ? 5 : nextTheme === 'light' ? 3 : 0);
+      const meta = THEME_OPTIONS.find((item) => item.id === nextTheme);
+      if (meta) {
+        showToast(
+          nextTheme === 'system'
+            ? `主题已设为「跟随系统」（当前：${systemPrefersDark ? '深色星空' : '标准浅色'}）`
+            : `已切换至「${meta.label}」主题`,
+        );
+      }
+    },
+    [themePref, systemPrefersDark, showToast],
+  );
 
   const handleSwitchAccent = (nextAccent: Accent) => {
     if (nextAccent === userState.accent) return;
@@ -394,7 +444,7 @@ export function App() {
     compareId && compareId !== selectedId ? PHONEME_MAP[compareId] ?? null : null;
 
   return (
-    <div className="flex min-h-dvh flex-col bg-[#090c12] text-slate-100">
+    <div className="theme-app flex min-h-dvh flex-col text-slate-100">
       <a
         href="#main-content"
         className="visually-hidden fixed top-3 left-3 z-50 rounded-lg bg-amber-400 px-3 py-2 text-xs font-semibold text-slate-950"
@@ -403,14 +453,14 @@ export function App() {
       </a>
 
       {/* 极简收口顶栏：仅 4 大主入口 */}
-      <header className="sticky top-0 z-30 border-b border-slate-800/80 bg-[#090c12]/92 backdrop-blur-md">
+      <header className="theme-header sticky top-0 z-30 border-b border-slate-800/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
           {/* 品牌与口音双模切换 */}
           <div className="flex items-center gap-2.5">
             <img
               src="/favicon.svg"
               alt=""
-              className="h-9 w-9 rounded-xl shadow-[0_0_20px_rgba(245,184,65,0.2)]"
+              className="theme-glow-brand h-9 w-9 rounded-xl"
             />
             <div>
               <div className="flex items-center gap-2">
@@ -491,6 +541,13 @@ export function App() {
               <span className="font-mono">{stats.totalLit}/44</span>
               <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
+
+            <ThemeSwitcher
+              preference={themePref}
+              resolvedTheme={resolvedTheme}
+              systemPrefersDark={systemPrefersDark}
+              onSelect={handleSelectTheme}
+            />
 
             <button
               type="button"
@@ -695,6 +752,7 @@ export function App() {
               {studioSub === 'mirror' && (
                 <VoiceMirror
                   accent={userState.accent}
+                  theme={resolvedTheme}
                   onRecordedPractice={handleRecordedPractice}
                 />
               )}
@@ -706,6 +764,7 @@ export function App() {
             <ShareCardModal
               open={shareOpen}
               userState={userState}
+              theme={resolvedTheme}
               onClose={() => setShareOpen(false)}
             />
           )}
@@ -724,7 +783,7 @@ export function App() {
       )}
 
       {/* 页脚 */}
-      <footer className="border-t border-slate-900 bg-[#070a0f] py-4 text-center text-[11px] text-slate-500">
+      <footer className="theme-footer border-t border-slate-800/80 py-4 text-center text-[11px] text-slate-500">
         Phono44 · 音素44 · v1.2 离线 PWA 版（US GA / UK RP）· 44 音素 × 7 大世界 · MIT 开源
       </footer>
     </div>

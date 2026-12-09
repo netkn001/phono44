@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { validatePhoneticDataset } from '../lib/validate.ts';
@@ -11,6 +12,10 @@ import { CONNECTED_SPEECH_PHRASES } from '../data/connectedSpeech.ts';
 import { DECODABLE_STORIES } from '../data/stories.ts';
 
 const projectRoot = resolve(import.meta.dirname, '../..');
+
+function sha256(filePath: string): string {
+  return createHash('sha256').update(readFileSync(filePath)).digest('hex');
+}
 
 test('GA 44 phonemes, UK diffs, rules, words, minimal pairs, nonsense, connected speech, and stories are valid', () => {
   const result = validatePhoneticDataset();
@@ -35,11 +40,45 @@ test('all US & UK offline MP3 assets (words, phonemes, nonsense, speech, stories
     for (const acc of ['us', 'uk'] as const) {
       const phonemeMp3 = resolve(projectRoot, `public/audio/${acc}/phonemes/${p.id}.mp3`);
       assert.ok(existsSync(phonemeMp3), `Missing ${acc} phoneme audio: ${p.id}.mp3`);
-      assert.ok(statSync(phonemeMp3).size > 400, `Empty ${acc} phoneme audio: ${p.id}.mp3`);
+      const pSize = statSync(phonemeMp3).size;
+      assert.ok(
+        pSize > 800 && pSize < 9000,
+        `Unexpected ${acc} isolated phoneme size for ${p.id}.mp3: ${pSize} bytes`,
+      );
 
       const anchorSlug = p.anchorWord.toLowerCase().replace(/[^a-z0-9]/g, '');
       const anchorMp3 = resolve(projectRoot, `public/audio/${acc}/words/${anchorSlug}.mp3`);
       assert.ok(existsSync(anchorMp3), `Missing ${acc} anchor word audio: ${anchorSlug}.mp3`);
+      assert.ok(statSync(anchorMp3).size > 1500, `Tiny ${acc} anchor word audio: ${anchorSlug}.mp3`);
+
+      for (const g of p.graphemes) {
+        for (const ex of g.examples) {
+          const exSlug = ex.toLowerCase().replace(/[^a-z0-9]/g, '');
+          const exMp3 = resolve(projectRoot, `public/audio/${acc}/words/${exSlug}.mp3`);
+          assert.ok(existsSync(exMp3), `Missing ${acc} grapheme example audio: ${exSlug}.mp3`);
+        }
+      }
+    }
+  }
+
+  // 防止单音素退化为重复音频（如历史 [[inpt PHON]] 导致 t/th、s/sh、z/zh 音频完全一致）
+  const phonemePairs: Array<[string, string]> = [
+    ['t', 'th_unvoiced'],
+    ['d', 'th_voiced'],
+    ['s', 'sh'],
+    ['z', 'zh'],
+    ['n', 'ng'],
+    ['iy', 'ih'],
+    ['ae', 'eh'],
+    ['aa', 'ao'],
+    ['uw', 'uh'],
+    ['l', 'r'],
+  ];
+  for (const acc of ['us', 'uk'] as const) {
+    for (const [a, b] of phonemePairs) {
+      const hashA = sha256(resolve(projectRoot, `public/audio/${acc}/phonemes/${a}.mp3`));
+      const hashB = sha256(resolve(projectRoot, `public/audio/${acc}/phonemes/${b}.mp3`));
+      assert.notEqual(hashA, hashB, `${acc} phonemes ${a} and ${b} must not have identical audio`);
     }
   }
 
@@ -52,25 +91,48 @@ test('all US & UK offline MP3 assets (words, phonemes, nonsense, speech, stories
 
   for (const g of MINIMAL_PAIR_GROUPS) {
     for (const item of g.items) {
-      for (const word of [item.wordA, item.wordB]) {
-        const slug = word.toLowerCase().replace(/[^a-z0-9]/g, '');
-        const mp3 = resolve(projectRoot, `public/audio/us/words/${slug}.mp3`);
-        assert.ok(existsSync(mp3), `Missing minimal pair audio: ${slug}.mp3`);
+      for (const acc of ['us', 'uk'] as const) {
+        const slugA = item.wordA.toLowerCase().replace(/[^a-z0-9]/g, '');
+        const slugB = item.wordB.toLowerCase().replace(/[^a-z0-9]/g, '');
+        const mp3A = resolve(projectRoot, `public/audio/${acc}/words/${slugA}.mp3`);
+        const mp3B = resolve(projectRoot, `public/audio/${acc}/words/${slugB}.mp3`);
+        assert.ok(existsSync(mp3A), `Missing ${acc} minimal pair audio: ${slugA}.mp3`);
+        assert.ok(existsSync(mp3B), `Missing ${acc} minimal pair audio: ${slugB}.mp3`);
+        assert.notEqual(
+          sha256(mp3A),
+          sha256(mp3B),
+          `${acc} minimal pair ${slugA} vs ${slugB} must not share identical audio`,
+        );
       }
     }
   }
 
+  const nonsenseHashes = new Set<string>();
   for (const nw of NONSENSE_WORDS) {
     const mp3 = resolve(projectRoot, `public${nw.audioFile}`);
     assert.ok(existsSync(mp3), `Missing nonsense audio: ${nw.audioFile}`);
+    assert.ok(statSync(mp3).size > 1500, `Tiny nonsense audio: ${nw.audioFile}`);
+    nonsenseHashes.add(sha256(mp3));
   }
+  assert.equal(
+    nonsenseHashes.size,
+    NONSENSE_WORDS.length,
+    'All 30 nonsense word audio files must be distinct',
+  );
 
   for (const cs of CONNECTED_SPEECH_PHRASES) {
-    for (const f of [cs.slowAudioFile, cs.fastAudioFile]) {
-      const mp3 = resolve(projectRoot, `public${f}`);
-      assert.ok(existsSync(mp3), `Missing connected speech audio: ${f}`);
-      assert.ok(statSync(mp3).size > 500, `Empty connected speech audio: ${f}`);
-    }
+    const slowMp3 = resolve(projectRoot, `public${cs.slowAudioFile}`);
+    const fastMp3 = resolve(projectRoot, `public${cs.fastAudioFile}`);
+    assert.ok(existsSync(slowMp3), `Missing connected speech slow audio: ${cs.slowAudioFile}`);
+    assert.ok(existsSync(fastMp3), `Missing connected speech fast audio: ${cs.fastAudioFile}`);
+    const slowSize = statSync(slowMp3).size;
+    const fastSize = statSync(fastMp3).size;
+    assert.ok(slowSize > 4000, `Truncated connected speech slow audio: ${cs.slowAudioFile} (${slowSize}B)`);
+    assert.ok(fastSize > 2500, `Truncated connected speech fast audio: ${cs.fastAudioFile} (${fastSize}B)`);
+    assert.ok(
+      slowSize > fastSize,
+      `Slow speech audio must be longer than fast speech: ${cs.id} (${slowSize}B <= ${fastSize}B)`,
+    );
   }
 
   for (const st of DECODABLE_STORIES) {
@@ -78,7 +140,11 @@ test('all US & UK offline MP3 assets (words, phonemes, nonsense, speech, stories
       for (const f of [s.audioUs, s.audioUk]) {
         const mp3 = resolve(projectRoot, `public${f}`);
         assert.ok(existsSync(mp3), `Missing story audio: ${f}`);
-        assert.ok(statSync(mp3).size > 500, `Empty story audio: ${f}`);
+        const size = statSync(mp3).size;
+        assert.ok(
+          size > 12000,
+          `Story sentence audio looks truncated: ${f} (${size}B)`,
+        );
       }
     }
   }

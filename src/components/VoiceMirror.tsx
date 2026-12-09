@@ -22,6 +22,7 @@ import {
   transcodeBlobTo16kWav,
 } from '../lib/pronunciationApi';
 import { ArticulationDiagram } from './ArticulationDiagram';
+import type { ResolvedTheme } from '../lib/theme';
 import type {
   Accent,
   AzureSpeechConfig,
@@ -30,8 +31,15 @@ import type {
 
 interface VoiceMirrorProps {
   accent: Accent;
+  theme: ResolvedTheme;
   onRecordedPractice: (phonemeIds: string[]) => void;
 }
+
+const WAVEFORM_COLORS: Record<ResolvedTheme, { bg: string; stroke: string }> = {
+  dark: { bg: '#0a0f1a', stroke: '#f5b841' },
+  light: { bg: '#f4f4f1', stroke: '#b45309' },
+  verdant: { bg: '#f1f9f3', stroke: '#1a7f39' },
+};
 
 const AZURE_STORAGE_KEY = 'phono44_azure_speech_v1';
 
@@ -45,7 +53,7 @@ function loadAzureConfig(): AzureSpeechConfig {
   return { region: 'eastus', subscriptionKey: '' };
 }
 
-export function VoiceMirror({ accent, onRecordedPractice }: VoiceMirrorProps) {
+export function VoiceMirror({ accent, theme, onRecordedPractice }: VoiceMirrorProps) {
   const [groupIdx, setGroupIdx] = useState(0);
   const [itemIdx, setItemIdx] = useState(0);
   const [slowMode, setSlowMode] = useState(false);
@@ -75,6 +83,8 @@ export function VoiceMirror({ accent, onRecordedPractice }: VoiceMirrorProps) {
   const chunksRef = useRef<Blob[]>([]);
   const playbackRef = useRef<HTMLAudioElement | null>(null);
   const startTimeRef = useRef<number>(0);
+  const themeRef = useRef<ResolvedTheme>(theme);
+  themeRef.current = theme;
 
   const group = MINIMAL_PAIR_GROUPS[groupIdx];
   const item = group.items[itemIdx % group.items.length];
@@ -137,11 +147,12 @@ export function VoiceMirror({ accent, onRecordedPractice }: VoiceMirrorProps) {
         if (!c2d) return;
 
         analyser.getByteTimeDomainData(dataArray);
-        c2d.fillStyle = '#0a0f1a';
+        const palette = WAVEFORM_COLORS[themeRef.current];
+        c2d.fillStyle = palette.bg;
         c2d.fillRect(0, 0, canvas.width, canvas.height);
 
         c2d.lineWidth = 2.2;
-        c2d.strokeStyle = '#f5b841';
+        c2d.strokeStyle = palette.stroke;
         c2d.beginPath();
         const sliceWidth = canvas.width / dataArray.length;
         let x = 0;
@@ -296,7 +307,7 @@ export function VoiceMirror({ accent, onRecordedPractice }: VoiceMirrorProps) {
           <form
             id="azure-byok-panel"
             onSubmit={handleSaveAzure}
-            className="space-y-3 rounded-2xl border border-sky-500/30 bg-[#0d1526] p-4"
+            className="theme-info-panel space-y-3 rounded-2xl border border-sky-500/30 p-4"
           >
             <div className="text-xs text-slate-300">
               <strong className="text-sky-300">Azure Speech Pronunciation Assessment (BYOK)</strong>
@@ -456,7 +467,7 @@ export function VoiceMirror({ accent, onRecordedPractice }: VoiceMirrorProps) {
         </div>
 
         {/* 实时波形与录音控制区 */}
-        <div className="rounded-2xl border border-slate-800/90 bg-[#0a0f1a] p-4">
+        <div className="theme-well rounded-2xl border border-slate-800/90 p-4">
           <div className="mb-2 flex items-center justify-between text-xs text-slate-400">
             <span>
               {recording
@@ -473,7 +484,7 @@ export function VoiceMirror({ accent, onRecordedPractice }: VoiceMirrorProps) {
             width={640}
             height={110}
             aria-label="实时录音声音波形图"
-            className="h-28 w-full rounded-xl border border-slate-800/80 bg-[#0a0f1a]"
+            className="theme-well h-28 w-full rounded-xl border border-slate-800/80"
           />
 
           <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5">
@@ -646,7 +657,7 @@ export function VoiceMirror({ accent, onRecordedPractice }: VoiceMirrorProps) {
       </section>
 
       {/* 右侧口腔姿态对照 */}
-      <aside className="space-y-4 rounded-2xl border border-slate-800/90 bg-[#0f1420]/95 p-4 sm:p-5">
+      <aside className="theme-panel space-y-4 rounded-2xl border border-slate-800/90 p-4 sm:p-5">
         <h3 className="text-xs font-semibold tracking-wider text-slate-400 uppercase">
           跟读前瞄一眼口腔位置
         </h3>

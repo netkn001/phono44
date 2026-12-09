@@ -344,7 +344,7 @@ export function ConnectedSpeech({ onSolveSpeech }: ConnectedSpeechProps) {
                 )
               }
               aria-label="播放流利语流盲听音频"
-              className="mt-4 flex h-20 w-20 items-center justify-center rounded-full border-2 border-rose-400/80 bg-rose-500/15 text-rose-300 shadow-[0_0_28px_rgba(251,113,133,0.22)] transition-colors hover:bg-rose-400 hover:text-slate-950"
+              className="theme-glow-rose mt-4 flex h-20 w-20 items-center justify-center rounded-full border-2 border-rose-400/80 bg-rose-500/15 text-rose-300 transition-colors hover:bg-rose-400 hover:text-slate-950"
             >
               <Volume2 className="h-8 w-8" aria-hidden="true" />
             </button>

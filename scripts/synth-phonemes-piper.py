@@ -1,27 +1,48 @@
 #!/usr/bin/env python3
 """
-Phono44 · Piper TTS 无拖音纯单音素干声合成管线（可选升级管线）
+Phono44 · Piper Neural TTS 全量离线音频合成管线（US GA + UK RP）
 ------------------------------------------------------------
-为什么使用 Piper 音素直输？
-公开真人单音标录音往往把辅音念成「辅音 + /ə/」拖音（1.4~2s），
-而 Piper 允许通过 [[ IPA ]] 语法只向声学模型喂入单个音素符号，
-将清/浊辅音时长压缩回 0.03~0.15s，使拼读 /k/-/æ/-/t/ 更贴近自然语速。
+解决 macOS `say` 在现代语音（Samantha / Daniel）下无法解析 `[[inpt PHON]]`
+（会直接逐字朗读 "inpt phon ... inpt text"）以及 ffmpeg `stop_periods=1`
+误截断句中停顿的问题。
+
+特性：
+1. 美音 US GA 使用 `en_US-amy-medium`（en-us），英音 UK RP 使用 `en_GB-cori-medium`（en-gb-x-rp）
+2. 单音素、假词与同形异音词通过 Piper 原生 `[[ IPA ]]` 直输声学模型，发音精准且无拖音
+3. 真实语流慢读（slow）逐词独立合成并插入清晰 180ms 静音间隔，真正呈现孤立词典读音
+4. 静音裁剪采用首尾双向裁剪（start + areverse start areverse），永不截断句中逗号停顿
 
 用法：
-  pip install piper-tts
-  # 下载美音模型 en_US-amy-medium.onnx(.json) 至 .models/
-  python3 scripts/synth-phonemes-piper.py --model .models/en_US-amy-medium.onnx
+  # 推荐通过 pnpm gen:audio 自动导出清单并调用：
+  pnpm gen:audio --force
+  # 或直接调用：
+  uv run --with piper-tts python3 scripts/synth-phonemes-piper.py --manifest /tmp/manifest.json --force
 """
 import argparse
+import json
+import os
 import subprocess
+import sys
+import tempfile
+import wave
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-# GA 44 教学音素 -> Piper / eSpeak IPA 直输映射
-GA_PIPER_IPA = {
-    "iy": "iː", "ih": "ɪ", "eh": "ɛ", "ae": "æ", "uw": "uː", "uh": "ʊ",
-    "aa": "ɑː", "ao": "ɔː", "ah": "ʌ", "schwa": "ə",
-    "ey": "eɪ", "ay": "aɪ", "oy": "ɔɪ", "ow": "oʊ", "aw": "aʊ",
-    "er": "ɜːɹ", "axr": "ɚ", "ar": "ɑɹ", "or": "ɔɹ", "air": "ɛɹ",
+from piper_tts import PiperVoice, SynthesisConfig
+from piper_tts.download_voices import download_voice
+
+DEFAULT_VOICE_DIR = Path.home() / ".cache" / "piper-voices"
+VOICE_MODELS = {
+    "us": "en_US-amy-medium",
+    "uk": "en_GB-cori-medium",
+}
+
+# 独立运行模式（不传 --manifest 时）的 44 音素表
+US_PHONEME_IPA = {
+    "iy": "ˈiː", "ih": "ˈɪ", "eh": "ˈɛ", "ae": "ˈæ", "uw": "ˈuː", "uh": "ˈʊ",
+    "aa": "ˈɑː", "ao": "ˈɔː", "ah": "ˈʌ", "schwa": "ə",
+    "ey": "ˈeɪ", "ay": "ˈaɪ", "oy": "ˈɔɪ", "ow": "ˈoʊ", "aw": "ˈaʊ",
+    "er": "ˈɜː", "axr": "ɚ", "ar": "ˈɑːɹ", "or": "ˈɔːɹ", "air": "ˈɛɹ",
     "p": "p", "b": "b", "t": "t", "d": "d", "k": "k", "g": "ɡ",
     "f": "f", "v": "v", "th_unvoiced": "θ", "th_voiced": "ð",
     "s": "s", "z": "z", "sh": "ʃ", "zh": "ʒ", "h": "h",
@@ -29,37 +50,290 @@ GA_PIPER_IPA = {
     "l": "l", "r": "ɹ", "w": "w", "y": "j",
 }
 
+UK_PHONEME_IPA = {
+    **US_PHONEME_IPA,
+    "aa": "ˈɒ",
+    "ow": "ˈəʊ",
+    "er": "ˈɜː",
+    "axr": "ɐ",
+    "ar": "ˈɑː",
+    "or": "ˈɔː",
+    "air": "ˈeə",
+}
 
-def main():
-    parser = argparse.ArgumentParser(description="Synthesize schwa-free GA 44 phonemes with Piper TTS")
-    parser.add_argument("--model", required=True, help="Path to Piper en_US .onnx voice model")
-    parser.add_argument("--out", default="public/audio/us/phonemes", help="Output MP3 directory")
+
+def ensure_voice(voice_name: str, voice_dir: Path) -> Path:
+    voice_dir.mkdir(parents=True, exist_ok=True)
+    onnx_path = voice_dir / f"{voice_name}.onnx"
+    json_path = voice_dir / f"{voice_name}.onnx.json"
+    if not (onnx_path.exists() and json_path.exists()):
+        print(f"Downloading Piper voice model: {voice_name} -> {voice_dir}", flush=True)
+        download_voice(voice_name, voice_dir)
+    return onnx_path
+
+
+def synth_wav(
+    voice: PiperVoice,
+    text: str,
+    wav_path: Path,
+    length_scale: float = 1.0,
+    noise_scale: float = 0.5,
+    noise_w_scale: float = 0.6,
+) -> None:
+    cfg = SynthesisConfig(
+        length_scale=length_scale,
+        noise_scale=noise_scale,
+        noise_w_scale=noise_w_scale,
+    )
+    with wave.open(str(wav_path), "wb") as wf:
+        voice.synthesize_wav(text, wf, syn_config=cfg)
+
+
+def trim_wav_bytes(wav_path: Path, threshold_db: int = -42) -> tuple[bytes, int, int, int]:
+    """裁剪单段 WAV 首尾静音并返回 PCM 字节与参数，用于慢速逐词拼接。"""
+    trimmed = wav_path.with_suffix(".trim.wav")
+    af = (
+        f"silenceremove=start_periods=1:start_threshold={threshold_db}dB,"
+        f"areverse,silenceremove=start_periods=1:start_threshold={threshold_db}dB,areverse"
+    )
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav_path), "-af", af, str(trimmed)],
+        check=True,
+    )
+    with wave.open(str(trimmed), "rb") as wf:
+        params = (wf.getnchannels(), wf.getsampwidth(), wf.getframerate())
+        frames = wf.readframes(wf.getnframes())
+    trimmed.unlink(missing_ok=True)
+    return frames, params[0], params[1], params[2]
+
+
+def encode_mp3(
+    wav_path: Path,
+    mp3_path: Path,
+    threshold_db: int = -44,
+    pad_dur: float = 0.025,
+) -> None:
+    """仅裁剪首尾静音（绝不使用 stop_periods=1 破坏句中停顿）并做响度归一化。"""
+    mp3_path.parent.mkdir(parents=True, exist_ok=True)
+    af = (
+        f"silenceremove=start_periods=1:start_threshold={threshold_db}dB,"
+        f"areverse,silenceremove=start_periods=1:start_threshold={threshold_db}dB,areverse,"
+        f"apad=pad_dur={pad_dur},loudnorm=I=-16:TP=-1.5"
+    )
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-loglevel", "error",
+            "-i", str(wav_path),
+            "-af", af,
+            "-ar", "24000", "-ac", "1", "-b:a", "64k",
+            str(mp3_path),
+        ],
+        check=True,
+    )
+
+
+def render_item(
+    item: dict,
+    voices: dict[str, PiperVoice],
+    force: bool,
+    tmp_dir: Path,
+) -> bool:
+    out_path = Path(item["out"])
+    if not force and out_path.exists() and out_path.stat().st_size > 500:
+        return False
+
+    accent = item["accent"]
+    kind = item["kind"]
+    voice = voices[accent]
+    tmp_wav = tmp_dir / f"{os.getpid()}_{abs(hash(str(out_path)))}_{kind}.wav"
+
+    try:
+        if kind == "phoneme":
+            synth_wav(
+                voice,
+                item["text"],
+                tmp_wav,
+                length_scale=item.get("lengthScale", 1.08),
+                noise_scale=0.35,
+                noise_w_scale=0.4,
+            )
+            encode_mp3(tmp_wav, out_path, threshold_db=-42, pad_dur=0.02)
+        elif kind == "slow_tokens":
+            # 逐词独立合成并拼接 180ms 清晰停顿，真实体现「孤立词典读音」
+            tokens: list[str] = item["tokens"]
+            pcm_parts: list[bytes] = []
+            nch = sw = fr = 0
+            for idx, tok in enumerate(tokens):
+                tok_wav = tmp_dir / f"{tmp_wav.stem}_tok{idx}.wav"
+                try:
+                    synth_wav(voice, tok, tok_wav, length_scale=1.08, noise_scale=0.45, noise_w_scale=0.55)
+                    frames, nch, sw, fr = trim_wav_bytes(tok_wav, threshold_db=-44)
+                    pcm_parts.append(frames)
+                finally:
+                    tok_wav.unlink(missing_ok=True)
+            gap_bytes = b"\x00" * (int(fr * 0.18) * nch * sw)
+            joined = gap_bytes.join(pcm_parts)
+            with wave.open(str(tmp_wav), "wb") as wf:
+                wf.setnchannels(nch)
+                wf.setsampwidth(sw)
+                wf.setframerate(fr)
+                wf.writeframes(joined)
+            encode_mp3(tmp_wav, out_path, threshold_db=-46, pad_dur=0.03)
+        elif kind == "fast_speech":
+            synth_wav(
+                voice,
+                item["text"],
+                tmp_wav,
+                length_scale=item.get("lengthScale", 0.86),
+                noise_scale=0.55,
+                noise_w_scale=0.65,
+            )
+            encode_mp3(tmp_wav, out_path, threshold_db=-45, pad_dur=0.03)
+        elif kind == "story":
+            synth_wav(
+                voice,
+                item["text"],
+                tmp_wav,
+                length_scale=item.get("lengthScale", 1.0),
+                noise_scale=0.55,
+                noise_w_scale=0.65,
+            )
+            encode_mp3(tmp_wav, out_path, threshold_db=-46, pad_dur=0.04)
+        else:
+            # word / nonsense
+            synth_wav(
+                voice,
+                item["text"],
+                tmp_wav,
+                length_scale=item.get("lengthScale", 1.02),
+                noise_scale=0.45,
+                noise_w_scale=0.55,
+            )
+            encode_mp3(tmp_wav, out_path, threshold_db=-44, pad_dur=0.025)
+        return True
+    finally:
+        tmp_wav.unlink(missing_ok=True)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Synthesize Phono44 audio assets with Piper Neural TTS")
+    parser.add_argument("--manifest", help="Path to JSON task manifest generated by scripts/gen-audio.mjs")
+    parser.add_argument("--voice-dir", default=str(DEFAULT_VOICE_DIR), help="Directory for Piper .onnx models")
+    parser.add_argument("--force", action="store_true", help="Overwrite existing MP3 files")
+    parser.add_argument("--only", help="Optional comma-separated kind filter (phoneme,word,nonsense,slow_tokens,fast_speech,story)")
+    parser.add_argument("--workers", type=int, default=4, help="Parallel ffmpeg encode workers")
     args = parser.parse_args()
 
-    out_dir = Path(args.out)
-    out_dir.mkdir(parents=True, exist_ok=True)
+    voice_dir = Path(args.voice_dir)
 
-    for pid, ipa in GA_PIPER_IPA.items():
-        wav_path = out_dir / f"{pid}.wav"
-        mp3_path = out_dir / f"{pid}.mp3"
-        # Piper --raw-phonemes / [[ ipa ]] 输入
-        proc = subprocess.run(
-            ["piper", "--model", args.model, "--output_file", str(wav_path)],
-            input=f"[[ {ipa} ]]\n".encode("utf-8"),
-            check=True,
-        )
-        _ = proc
-        subprocess.run(
-            [
-                "ffmpeg", "-y", "-loglevel", "error", "-i", str(wav_path),
-                "-af", "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_threshold=-45dB,loudnorm=I=-16:TP=-1.5",
-                "-ar", "24000", "-ac", "1", "-b:a", "64k", str(mp3_path),
-            ],
-            check=True,
-        )
-        wav_path.unlink(missing_ok=True)
-        print(f"✓ {pid} ({ipa}) -> {mp3_path}")
+    if args.manifest:
+        items = json.loads(Path(args.manifest).read_text(encoding="utf-8"))
+    else:
+        # 独立运行模式：仅重生成 44×2 单音素
+        root = Path(__file__).resolve().parent.parent
+        items = []
+        for pid, ipa in US_PHONEME_IPA.items():
+            items.append({
+                "accent": "us",
+                "kind": "phoneme",
+                "text": f"[[ {ipa} ]]",
+                "out": str(root / f"public/audio/us/phonemes/{pid}.mp3"),
+            })
+        for pid, ipa in UK_PHONEME_IPA.items():
+            items.append({
+                "accent": "uk",
+                "kind": "phoneme",
+                "text": f"[[ {ipa} ]]",
+                "out": str(root / f"public/audio/uk/phonemes/{pid}.mp3"),
+            })
+
+    if args.only:
+        allowed = {x.strip() for x in args.only.split(",") if x.strip()}
+        items = [it for it in items if it["kind"] in allowed]
+
+    needed_accents = sorted({it["accent"] for it in items})
+    voices: dict[str, PiperVoice] = {}
+    for acc in needed_accents:
+        onnx_path = ensure_voice(VOICE_MODELS[acc], voice_dir)
+        voices[acc] = PiperVoice.load(str(onnx_path))
+
+    generated = 0
+    skipped = 0
+    total = len(items)
+    print(f"Piper synthesis targets: {total} (accents={needed_accents}, force={args.force})", flush=True)
+
+    with tempfile.TemporaryDirectory(prefix="phono44-piper-") as td:
+        tmp_dir = Path(td)
+        # Piper ONNX + espeak 锁顺序合成 WAV，多线程并发 ffmpeg 编码不会争抢 espeak 状态
+        # 为保证绝对线程安全且速度够快（全量 ~900 条仅需约 35s），采用分批处理：
+        # 先主线程合成全部 WAV，再线程池并发 ffmpeg 转码！
+        pending_encode: list[tuple[dict, Path]] = []
+
+        for idx, item in enumerate(items, 1):
+            out_path = Path(item["out"])
+            if not args.force and out_path.exists() and out_path.stat().st_size > 500:
+                skipped += 1
+                continue
+
+            accent = item["accent"]
+            kind = item["kind"]
+            voice = voices[accent]
+            tmp_wav = tmp_dir / f"item_{idx:04d}.wav"
+
+            if kind == "phoneme":
+                synth_wav(voice, item["text"], tmp_wav, length_scale=item.get("lengthScale", 1.08), noise_scale=0.35, noise_w_scale=0.4)
+                pending_encode.append((item, tmp_wav))
+            elif kind == "slow_tokens":
+                pcm_parts: list[bytes] = []
+                nch = sw = fr = 0
+                for t_idx, tok in enumerate(item["tokens"]):
+                    tok_wav = tmp_dir / f"item_{idx:04d}_tok{t_idx}.wav"
+                    synth_wav(voice, tok, tok_wav, length_scale=1.08, noise_scale=0.45, noise_w_scale=0.55)
+                    frames, nch, sw, fr = trim_wav_bytes(tok_wav, threshold_db=-44)
+                    tok_wav.unlink(missing_ok=True)
+                    pcm_parts.append(frames)
+                gap_bytes = b"\x00" * (int(fr * 0.18) * nch * sw)
+                with wave.open(str(tmp_wav), "wb") as wf:
+                    wf.setnchannels(nch)
+                    wf.setsampwidth(sw)
+                    wf.setframerate(fr)
+                    wf.writeframes(gap_bytes.join(pcm_parts))
+                pending_encode.append((item, tmp_wav))
+            elif kind == "fast_speech":
+                synth_wav(voice, item["text"], tmp_wav, length_scale=item.get("lengthScale", 0.86), noise_scale=0.55, noise_w_scale=0.65)
+                pending_encode.append((item, tmp_wav))
+            elif kind == "story":
+                synth_wav(voice, item["text"], tmp_wav, length_scale=item.get("lengthScale", 1.0), noise_scale=0.55, noise_w_scale=0.65)
+                pending_encode.append((item, tmp_wav))
+            else:
+                synth_wav(voice, item["text"], tmp_wav, length_scale=item.get("lengthScale", 1.02), noise_scale=0.45, noise_w_scale=0.55)
+                pending_encode.append((item, tmp_wav))
+
+        def _encode_one(pair: tuple[dict, Path]) -> None:
+            it, wav_p = pair
+            k = it["kind"]
+            out_p = Path(it["out"])
+            if k == "phoneme":
+                encode_mp3(wav_p, out_p, threshold_db=-48, pad_dur=0.025)
+            elif k == "slow_tokens":
+                encode_mp3(wav_p, out_p, threshold_db=-52, pad_dur=0.03)
+            elif k == "fast_speech":
+                encode_mp3(wav_p, out_p, threshold_db=-52, pad_dur=0.03)
+            elif k == "story":
+                encode_mp3(wav_p, out_p, threshold_db=-52, pad_dur=0.04)
+            else:
+                encode_mp3(wav_p, out_p, threshold_db=-52, pad_dur=0.03)
+            wav_p.unlink(missing_ok=True)
+
+        with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+            list(pool.map(_encode_one, pending_encode))
+        generated = len(pending_encode)
+
+    print(f"Done! Generated {generated} new MP3s, skipped {skipped} existing MP3s.", flush=True)
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit(130)

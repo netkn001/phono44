@@ -286,7 +286,7 @@ export function StoryTheater({
       {showByok && (
         <section
           id="byok-story-panel"
-          className="rounded-2xl border border-purple-500/35 bg-[#121024]/90 p-5"
+          className="theme-ai-panel rounded-2xl border border-purple-500/35 p-5"
         >
           <form onSubmit={(e) => void handleGenerateByokStory(e)} className="space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -524,7 +524,7 @@ export function StoryTheater({
         {/* 右侧：点击高亮词即刻透视的 Word X-Ray 面板 */}
         <aside
           aria-label="单词音形 X-Ray 透视面板"
-          className="space-y-4 rounded-2xl border border-slate-800/90 bg-[#0f1420]/95 p-4 sm:p-5"
+          className="theme-panel space-y-4 rounded-2xl border border-slate-800/90 p-4 sm:p-5"
         >
           <h3 className="text-xs font-semibold tracking-wider text-slate-400 uppercase">
             单词音形 X-Ray 透视

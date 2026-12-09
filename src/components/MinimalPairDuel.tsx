@@ -313,7 +313,7 @@ export function MinimalPairDuel({
             <button
               type="button"
               onClick={() => playCurrentTarget()}
-              className="group flex h-20 w-20 items-center justify-center rounded-full border-2 border-amber-400/80 bg-amber-400/15 text-amber-300 shadow-[0_0_32px_rgba(245,184,65,0.22)] transition-colors hover:bg-amber-400 hover:text-slate-950"
+              className="theme-glow-accent-md group flex h-20 w-20 items-center justify-center rounded-full border-2 border-amber-400/80 bg-amber-400/15 text-amber-300 transition-colors hover:bg-amber-400 hover:text-slate-950"
               aria-label="播放当前听辨单词（快捷键 Space）"
             >
               <Volume2 className="h-8 w-8" aria-hidden="true" />
@@ -356,7 +356,7 @@ export function MinimalPairDuel({
               if (answered) {
                 if (isTarget) {
                   cardStyle =
-                    'border-emerald-400 bg-emerald-500/15 shadow-[0_0_24px_rgba(52,211,153,0.22)]';
+                    'theme-glow-emerald border-emerald-400 bg-emerald-500/15';
                 } else if (isChosen && !isTarget) {
                   cardStyle = 'border-rose-500 bg-rose-500/15';
                 } else {
@@ -446,7 +446,7 @@ export function MinimalPairDuel({
         </section>
 
         {/* 右侧：实时口腔叠图对比 */}
-        <aside className="space-y-4 rounded-2xl border border-slate-800/90 bg-[#0f1420]/95 p-4 sm:p-5">
+        <aside className="theme-panel space-y-4 rounded-2xl border border-slate-800/90 p-4 sm:p-5">
           <div>
             <h3 className="text-xs font-semibold tracking-wider text-slate-400 uppercase">
               本组口腔叠图差异

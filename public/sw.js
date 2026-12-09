@@ -1,5 +1,5 @@
-const CACHE_NAME = 'phono44-cache-v1.2';
-const AUDIO_CACHE = 'phono44-audio-v1.2';
+const CACHE_NAME = 'phono44-cache-v1.3';
+const AUDIO_CACHE = 'phono44-audio-v1.3';
 const SHELL_ASSETS = ['/', '/index.html', '/favicon.svg', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {

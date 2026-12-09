@@ -201,7 +201,7 @@ export function PhonicsSynth({
               <button
                 type="button"
                 onClick={onClearFocus}
-                className="text-slate-400 hover:text-white"
+                className="text-slate-400 hover:text-slate-50"
               >
                 查看全部词
               </button>
@@ -327,7 +327,7 @@ export function PhonicsSynth({
                     seg.isSilent
                       ? 'border-dashed border-slate-700/80 bg-slate-950/60 text-slate-500'
                       : isActive
-                        ? 'border-amber-400 bg-amber-400/20 text-amber-100 shadow-[0_0_24px_rgba(245,184,65,0.3)]'
+                        ? 'theme-glow-accent-md border-amber-400 bg-amber-400/20 text-amber-100'
                         : isSwept
                           ? 'border-emerald-400/60 bg-emerald-500/15 text-emerald-100'
                           : isFocus
@@ -354,7 +354,7 @@ export function PhonicsSynth({
                         ? 'line-through decoration-slate-600'
                         : isFocus
                           ? 'text-amber-300'
-                          : 'text-white'
+                          : 'text-slate-50'
                     }`}
                   >
                     {seg.grapheme}
@@ -463,7 +463,7 @@ export function PhonicsSynth({
       </section>
 
       {/* 右侧：随滑奏实时联动的动态口腔剖面 */}
-      <aside className="space-y-4 rounded-2xl border border-slate-800/90 bg-[#0f1420]/95 p-4 sm:p-5">
+      <aside className="theme-panel space-y-4 rounded-2xl border border-slate-800/90 p-4 sm:p-5">
         <div>
           <h3 className="text-xs font-semibold tracking-wider text-slate-400 uppercase">
             实时联动口腔剖面
