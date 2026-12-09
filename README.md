@@ -1,10 +1,16 @@
 # Phono44 · 音素44
 
+[![CI](https://github.com/netkn001/phono44/actions/workflows/ci.yml/badge.svg)](https://github.com/netkn001/phono44/actions/workflows/ci.yml)
+[![Deploy to GitHub Pages](https://github.com/netkn001/phono44/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/netkn001/phono44/actions/workflows/deploy-pages.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
+
 **用 44 个美语音素，重塑你的英语语音地基。**
+
+🚀 **在线体验（Live Demo）**：[https://netkn001.github.io/phono44/](https://netkn001.github.io/phono44/)
 
 一款面向成人与青少年的游戏化美音音标（IPA）与自然拼读（Phonics）交互式实验室——基于现代阅读科学 **Speech-to-Print（由音及形）**，把抽象的发音位置、拼读规则、多音节节奏与听辨训练，做成看得见、拨得动、练上头的本地优先开源 Web 应用。
 
-> 本地优先 · 零登录离线 PWA · MIT 开源 · 详见 [数据集说明](docs/dataset.md) 与 [发音评测架构](docs/pronunciation-engine.md)
+> 本地优先 · 零登录离线 PWA · 深色星空 / 标准浅色 / Verdant Light 三主题 · MIT 开源 · 详见 [数据集说明](docs/dataset.md) 与 [发音评测架构](docs/pronunciation-engine.md)
 
 ---
 
@@ -37,7 +43,7 @@
 | **最小对立对快打（Minimal Pair Duel）** | 专治中文学习者“耳朵盲” | **16 组 64 对**美音致命易混词，支持 `A/D` 或 `←/→` 极速抢答、Combo 连击与 `ts-fsrs` 智能加权复现 |
 | **正字法声槽（Elkonin Sound Boxes）** | 打破死背字母，建立 Orthographic Mapping | 先盲听数出真实音素数（如 `knight` = 3 音非 6 字母），再将拼写砖块焊入对应声槽 |
 | **音节手术刀 & Schwa 猎手** | 攻克多音节长词与强弱节奏 | 35 个多音节长词三步解剖：**落刀切音节 → 点亮主重音 → 抓出隐身 `/ə/` 与 `/ɚ/`**，标注美音 Flap T / Dark L |
-| **假词炼金炉（Nonsense Lab）** | 检验真拼读解码力，拒绝“眼熟蒙对” | **30 个合法假词**解码挑战（Apple PHON 精准合成）+ **字首×音核×字尾自由炼金合成台** |
+| **假词炼金炉（Nonsense Lab）** | 检验真拼读解码力，拒绝“眼熟蒙对” | **30 个合法假词**解码挑战（Piper Neural IPA 精准合成）+ **字首×音核×字尾自由炼金合成台** |
 | **World 7 · 真实语流实战** | 解决“听懂单词却听不懂句子” | **24 组**高频短语覆盖辅元连读、虚词弱读、失爆融合与元元加音，支持逐词慢读 vs 流利连读 A/B 对照与盲听挑战 |
 | **可解码微故事剧场** | 把规则放回真实成年人阅读语境 | **6 篇成人向微故事**（美/英双腔同步朗读 + 单词点击 X-Ray 透视 + 可选 BYOK LLM 薄弱音定制生成） |
 | **声镜 2.0 & 星图战绩分享卡** | 三档诚实纠音与打卡传播 | 实时波形对照 + 本地物理时长/清浊分析 + 可选 **Azure 音素级 GOP 纠音（BYOK）** + 1200×675 高清 PNG 星图战绩卡 |
@@ -56,7 +62,7 @@
 | 英音 RP 音系差异对照 | **10** 音素规则 + **42** 词级对照 | [data/accent-diffs-uk.json](data/accent-diffs-uk.json) |
 | World 7 真实语流短语 | **24** 组（4 大连读/弱读/失爆/加音类别） | [data/connected-speech-us.json](data/connected-speech-us.json) |
 | 可解码微故事（双语） | **6** 篇 / **24** 句（美/英双腔） | [data/stories-bilingual.json](data/stories-bilingual.json) |
-| 离线美/英双腔 MP3 音频资产 | **564** 份 | `public/audio/{us,uk}/` |
+| 离线美/英双腔 MP3 音频资产 | **946** 份（Piper Neural US GA / UK RP） | `public/audio/{us,uk}/` |
 
 完整字段说明与代码示例见 [docs/dataset.md](docs/dataset.md)。
 
@@ -67,8 +73,9 @@
 - [x] **44 音素星图与动态口腔引擎**：GA 44 教学音素、IPA 舌位梯形图、清/浊辅音双子星、参数化 SVG 口腔剖面与双音叠图对比
 - [x] **自然拼读与核心训练场**：108 条规则、132 词无损 `Grapheme ↔ Phoneme` 对齐词库、声波拼读台、16 组 64 对最小对立对快打、正字法声槽、音节手术刀 & Schwa 猎手、30 词假词炼金炉
 - [x] **美/英双口音与真实语境实战**：US GA ↔ UK RP 全局切换与 5 大音系差异对照、World 7 真实语流（24 组连读/弱读/失爆/加音）、6 篇成人向可解码微故事（单词 X-Ray 透视 + BYOK LLM 定制）与声镜 2.0（本地物理声学分析 + Azure 音素级 GOP BYOK）
-- [x] **每日留存闭环与离线 PWA**：60 秒耳朵摸底雷达、今日 5 分钟旅程、4 大主入口极简导航、`React.lazy` 分包加载、44 星图高清战绩分享卡与可安装离线 PWA
-- [ ] **后续规划**：千词级无损对齐词库扩充、Piper/神经语音精修、一键导出 Anki 牌组与更多语流场景
+- [x] **每日留存闭环与离线 PWA**：60 秒耳朵摸底雷达、今日 5 分钟旅程、4 大主入口极简导航、`React.lazy` 分包加载、44 星图高清战绩分享卡、三主题切换（深色星空 / 标准浅色 / Verdant Light）与可安装离线 PWA
+- [x] **Piper 神经语音全量升级与 CI/CD**：US GA（`en_US-amy-medium`）与 UK RP（`en_GB-cori-medium`）946 份离线纯正单音素/词库/假词/语流/微故事音频，配合 GitHub Actions 自动校验并发布至 GitHub Pages
+- [ ] **后续规划**：千词级无损对齐词库扩充、一键导出 Anki 牌组与更多语流场景
 
 ---
 
@@ -84,9 +91,9 @@ pnpm dev
 常用命令：
 
 ```bash
-pnpm test           # 运行全量单元测试（44 音素/132 词对齐/564 双腔音频/数据集/FSRS/PWA 校验）
+pnpm test           # 运行全量单元测试（44 音素/132 词对齐/946 双腔音频完整性/主题/数据集/FSRS/PWA 校验）
 pnpm build:dataset  # 校验并重新导出 data/*.json 开放数据集
-pnpm gen:audio      # 并发增量生成离线美/英双腔 MP3（仅 macOS，依赖 Samantha & Daniel + ffmpeg）
+pnpm gen:audio      # 使用 Piper Neural TTS 增量生成离线美/英双腔 MP3（依赖 uv + ffmpeg）
 pnpm build          # TypeScript 类型检查 + 生产构建
 pnpm preview        # 预览构建产物
 ```

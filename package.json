@@ -5,7 +5,7 @@
   "type": "module",
   "license": "MIT",
   "description": "用 44 个美语音素，重塑你的英语语音地基 — 交互式音标星图、动态口腔剖面、自然拼读、最小对立对与美/英双腔离线 PWA。",
-  "homepage": "https://github.com/netkn001/phono44#readme",
+  "homepage": "https://netkn001.github.io/phono44/",
   "bugs": {
     "url": "https://github.com/netkn001/phono44/issues"
   },
