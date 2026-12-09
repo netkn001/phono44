@@ -2,6 +2,23 @@ import { PHONEME_MAP } from '../data/phonemes.us';
 import type { Accent } from '../types/phonetics';
 
 /**
+ * 将站内静态资源路径规范化为适配任意部署子路径（如 `/` 或 GitHub Pages `/phono44/`）的 URL。
+ */
+export function resolveAssetUrl(path: string, baseOverride?: string): string {
+  if (!path || /^(https?:|blob:|data:)/i.test(path)) return path;
+  const rawBase =
+    baseOverride ??
+    (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL
+      ? import.meta.env.BASE_URL
+      : '/');
+  const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+  if (base !== '/' && path.startsWith(base)) {
+    return path;
+  }
+  return `${base}${path.replace(/^\/+/, '')}`;
+}
+
+/**
  * Phono44 多口音（US GA / UK RP）音频与交互声学引擎
  */
 class SoundEngine {
@@ -45,23 +62,24 @@ class SoundEngine {
   }
 
   private async loadBuffer(url: string): Promise<AudioBuffer | null> {
-    if (this.bufferCache.has(url)) {
-      return this.bufferCache.get(url) ?? null;
+    const resolvedUrl = resolveAssetUrl(url);
+    if (this.bufferCache.has(resolvedUrl)) {
+      return this.bufferCache.get(resolvedUrl) ?? null;
     }
     const ctx = this.ensureContext();
     if (!ctx) return null;
     try {
-      const res = await fetch(url);
+      const res = await fetch(resolvedUrl);
       if (!res.ok) {
-        this.bufferCache.set(url, null);
+        this.bufferCache.set(resolvedUrl, null);
         return null;
       }
       const arr = await res.arrayBuffer();
       const buf = await ctx.decodeAudioData(arr);
-      this.bufferCache.set(url, buf);
+      this.bufferCache.set(resolvedUrl, buf);
       return buf;
     } catch {
-      this.bufferCache.set(url, null);
+      this.bufferCache.set(resolvedUrl, null);
       return null;
     }
   }

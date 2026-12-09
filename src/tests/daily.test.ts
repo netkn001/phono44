@@ -11,6 +11,7 @@ import {
   isDailyComplete,
 } from '../lib/daily.ts';
 import { createDefaultState } from '../lib/storage.ts';
+import { resolveAssetUrl } from '../lib/audio.ts';
 
 const projectRoot = resolve(import.meta.dirname, '../..');
 
@@ -68,4 +69,20 @@ test('PWA manifest and service worker exist and are valid', () => {
   assert.equal(manifest.short_name, 'Phono44');
   assert.equal(manifest.display, 'standalone');
   assert.ok(manifest.icons.length >= 1);
+});
+
+test('resolveAssetUrl handles root and subpath deployments cleanly', () => {
+  assert.equal(resolveAssetUrl('/audio/us/phonemes/iy.mp3', '/'), '/audio/us/phonemes/iy.mp3');
+  assert.equal(
+    resolveAssetUrl('/audio/us/phonemes/iy.mp3', '/phono44/'),
+    '/phono44/audio/us/phonemes/iy.mp3',
+  );
+  assert.equal(
+    resolveAssetUrl('/phono44/audio/us/phonemes/iy.mp3', '/phono44/'),
+    '/phono44/audio/us/phonemes/iy.mp3',
+  );
+  assert.equal(
+    resolveAssetUrl('https://example.com/a.mp3', '/phono44/'),
+    'https://example.com/a.mp3',
+  );
 });

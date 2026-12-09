@@ -1,6 +1,12 @@
 const CACHE_NAME = 'phono44-cache-v1.3';
 const AUDIO_CACHE = 'phono44-audio-v1.3';
-const SHELL_ASSETS = ['/', '/index.html', '/favicon.svg', '/manifest.webmanifest'];
+const BASE_PATH = new URL('./', self.registration.scope).pathname;
+const SHELL_ASSETS = [
+  BASE_PATH,
+  `${BASE_PATH}index.html`,
+  `${BASE_PATH}favicon.svg`,
+  `${BASE_PATH}manifest.webmanifest`,
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -34,7 +40,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   // 1. 音频资源：Cache-First（播放过一次后永久离线秒播）
-  if (url.pathname.startsWith('/audio/')) {
+  if (url.pathname.startsWith(`${BASE_PATH}audio/`)) {
     event.respondWith(
       caches.open(AUDIO_CACHE).then(async (cache) => {
         const cached = await cache.match(request);
@@ -49,16 +55,17 @@ self.addEventListener('fetch', (event) => {
 
   // 2. 页面导航：Network-First（优先获取最新版，离线回退缓存外壳）
   if (request.mode === 'navigate') {
+    const indexUrl = `${BASE_PATH}index.html`;
     event.respondWith(
       fetch(request)
         .then((res) => {
           if (res.ok) {
             const copy = res.clone();
-            caches.open(CACHE_NAME).then((c) => c.put('/index.html', copy));
+            caches.open(CACHE_NAME).then((c) => c.put(indexUrl, copy));
           }
           return res;
         })
-        .catch(() => caches.match('/index.html')),
+        .catch(() => caches.match(indexUrl)),
     );
     return;
   }

@@ -2,8 +2,8 @@
   "name": "Phono44 · 音素44 — 重塑你的英语语音地基",
   "short_name": "Phono44",
   "description": "面向成人与青少年的美/英双腔 44 音素星图、动态口腔剖面、自然拼读合成台与真实语流实战实验室。",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#090c12",
@@ -12,7 +12,7 @@
   "categories": ["education", "books", "games"],
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "./favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
