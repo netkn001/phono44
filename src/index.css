@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #090c12;
+  --bg-surface: #111622;
+  --bg-elevated: #171e2e;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(245, 184, 65, 0.42);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --accent-gold: #f5b841;
+  --accent-cyan: #38bdf8;
+  --accent-coral: #fb7185;
+  --accent-emerald: #34d399;
+  --scrollbar-thumb: #334155;
+  --scrollbar-track: #0b0f18;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  :root {
+    scrollbar-width: auto;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family:
+    'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+.font-ipa {
+  font-family:
+    'Lucida Grande', 'SF Pro Text', 'Segoe UI', 'Noto Sans', system-ui, sans-serif;
+  font-feature-settings: 'tnum' 1;
+}
+
+/* 可访问焦点环：高对比度、不遮挡元素 */
+:where(a:any-link, button, input, select, [tabindex='0']):focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+/* 无障碍屏幕阅读器辅助类 */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* 声波拼读台：仅拦截水平滑动，保留页面垂直滚动 */
+.synth-track {
+  touch-action: pan-y;
+  user-select: none;
+}
+
+/* 原生模态弹窗防背景滚动穿透（不修改 html/body overflow，避免破坏 sticky 定位） */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(4, 7, 13, 0.76);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* 导航当前页指示器：不单靠颜色，使用伪元素底边框在 forced-colors 下依然清晰 */
+.nav-strip,
+.sub-strip {
+  overflow-x: auto;
+  scroll-snap-type: inline proximity;
+}
+
+.nav-item,
+.sub-item {
+  position: relative;
+  scroll-snap-align: start;
+}
+
+.nav-item[aria-current='page'],
+.sub-item[aria-current='page'] {
+  color: #fde68a;
+  background-color: rgba(245, 184, 65, 0.14);
+}
+
+.nav-item[aria-current='page']::after,
+.sub-item[aria-current='page']::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0.75rem;
+  inset-block-end: 0.15rem;
+  border-block-end: 2px solid var(--accent-gold);
+  border-radius: 999px;
+}
+
+/* 星空网格背景 */
+.acoustic-grid {
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(245, 184, 65, 0.08), transparent 45%),
+    radial-gradient(circle at 82% 20%, rgba(56, 189, 248, 0.08), transparent 45%),
+    linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+}
+
+@keyframes airflow-dash {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+@keyframes vocal-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scaleY(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleY(1.15);
+  }
+}
+
+@keyframes star-halo {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+/* 严格遵循 prefers-reduced-motion: no-preference 渐进启用动效 */
+@media (prefers-reduced-motion: no-preference) {
+  .animate-airflow {
+    animation: airflow-dash 1.2s linear infinite;
+  }
+
+  .animate-airflow-slow {
+    animation: airflow-dash 2.4s linear infinite;
+  }
+
+  .animate-vocal {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: vocal-pulse 0.9s ease-in-out infinite;
+  }
+
+  .animate-vocal-slow {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: vocal-pulse 1.8s ease-in-out infinite;
+  }
+
+  .animate-star-halo {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: star-halo 3.2s ease-in-out infinite;
+  }
+}

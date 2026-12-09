@@ -1,0 +1,6718 @@
+[
+  {
+    "id": "sheep",
+    "word": "sheep",
+    "accent": "us",
+    "ipa": "/ʃiːp/",
+    "zh": "绵羊",
+    "world": 1,
+    "syllables": [
+      "sheep"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "辅音组合 sh",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ee",
+        "phonemeId": "iy",
+        "ruleLabel": "长元音 ee",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "iy"
+    ],
+    "audioFile": "/audio/us/words/sheep.mp3",
+    "tip": "嘴角紧绷拉开发 /iː/，词尾 /p/ 干脆收气不拖音。"
+  },
+  {
+    "id": "ship",
+    "word": "ship",
+    "accent": "us",
+    "ipa": "/ʃɪp/",
+    "zh": "轮船",
+    "world": 1,
+    "syllables": [
+      "ship"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "辅音组合 sh",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "闭音节短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ih"
+    ],
+    "audioFile": "/audio/us/words/ship.mp3",
+    "tip": "嘴唇彻底放松、短促下沉发出 /ɪ/。"
+  },
+  {
+    "id": "leave",
+    "word": "leave",
+    "accent": "us",
+    "ipa": "/liːv/",
+    "zh": "离开",
+    "world": 1,
+    "syllables": [
+      "leave"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "清晰边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ea",
+        "phonemeId": "iy",
+        "ruleLabel": "元音战队 ea",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇浊擦音 v",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "词尾静音 e",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "iy",
+      "l",
+      "v"
+    ],
+    "audioFile": "/audio/us/words/leave.mp3"
+  },
+  {
+    "id": "live",
+    "word": "live",
+    "accent": "us",
+    "ipa": "/lɪv/",
+    "zh": "居住",
+    "world": 1,
+    "syllables": [
+      "live"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "清晰边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短松元音 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇浊擦音 v",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "v 尾补位静音 e",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ih",
+      "l",
+      "v"
+    ],
+    "audioFile": "/audio/us/words/live.mp3",
+    "tip": "英语拼写习惯不在词尾裸写 v，e 仅补位不拉长 i。"
+  },
+  {
+    "id": "bad",
+    "word": "bad",
+    "accent": "us",
+    "ipa": "/bæd/",
+    "zh": "坏的",
+    "world": 1,
+    "syllables": [
+      "bad"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "闭音节梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ae"
+    ],
+    "audioFile": "/audio/us/words/bad.mp3",
+    "tip": "下巴张大两指压平舌前部，词尾 /d/ 拉长元音。"
+  },
+  {
+    "id": "bed",
+    "word": "bed",
+    "accent": "us",
+    "ipa": "/bɛd/",
+    "zh": "床",
+    "world": 1,
+    "syllables": [
+      "bed"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "闭音节短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "eh"
+    ],
+    "audioFile": "/audio/us/words/bed.mp3"
+  },
+  {
+    "id": "flash",
+    "word": "flash",
+    "accent": "us",
+    "ipa": "/flæʃ/",
+    "zh": "闪光",
+    "world": 1,
+    "syllables": [
+      "flash"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "唇齿清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "辅音丛边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "闭音节梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "辅音组合 sh",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ae",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/flash.mp3"
+  },
+  {
+    "id": "flesh",
+    "word": "flesh",
+    "accent": "us",
+    "ipa": "/flɛʃ/",
+    "zh": "果肉 / 肉体",
+    "world": 1,
+    "syllables": [
+      "flesh"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "唇齿清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "辅音丛边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "闭音节短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "辅音组合 sh",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "eh",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/flesh.mp3"
+  },
+  {
+    "id": "fool",
+    "word": "fool",
+    "accent": "us",
+    "ipa": "/fuːl/",
+    "zh": "傻瓜",
+    "world": 1,
+    "syllables": [
+      "fool"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "唇齿清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oo",
+        "phonemeId": "uw",
+        "ruleLabel": "长元音组合 oo",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "词尾 Dark L",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "uw",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/fool.mp3",
+    "usFeature": "Dark L"
+  },
+  {
+    "id": "full",
+    "word": "full",
+    "accent": "us",
+    "ipa": "/fʊl/",
+    "zh": "满的",
+    "world": 1,
+    "syllables": [
+      "full"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "唇齿清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "uh",
+        "ruleLabel": "松圆元音 u",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ll",
+        "phonemeId": "l",
+        "ruleLabel": "双写 Dark L",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "uh",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/full.mp3",
+    "usFeature": "Dark L"
+  },
+  {
+    "id": "pool",
+    "word": "pool",
+    "accent": "us",
+    "ipa": "/puːl/",
+    "zh": "泳池",
+    "world": 1,
+    "syllables": [
+      "pool"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oo",
+        "phonemeId": "uw",
+        "ruleLabel": "长元音组合 oo",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "词尾 Dark L",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "uw",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/pool.mp3"
+  },
+  {
+    "id": "pull",
+    "word": "pull",
+    "accent": "us",
+    "ipa": "/pʊl/",
+    "zh": "拉",
+    "world": 1,
+    "syllables": [
+      "pull"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "uh",
+        "ruleLabel": "松圆元音 u",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ll",
+        "phonemeId": "l",
+        "ruleLabel": "双写 Dark L",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "uh",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/pull.mp3"
+  },
+  {
+    "id": "cot",
+    "word": "cot",
+    "accent": "us",
+    "ipa": "/kɑːt/",
+    "zh": "行军床",
+    "world": 1,
+    "syllables": [
+      "cot"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "美音短 o /ɑː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "aa"
+    ],
+    "audioFile": "/audio/us/words/cot.mp3"
+  },
+  {
+    "id": "caught",
+    "word": "caught",
+    "accent": "us",
+    "ipa": "/kɔːt/",
+    "zh": "抓住",
+    "world": 1,
+    "syllables": [
+      "caught"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "au",
+        "phonemeId": "ao",
+        "ruleLabel": "圆唇组合 au",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "gh",
+        "phonemeId": null,
+        "ruleLabel": "静音组合 gh",
+        "syllableIndex": 0,
+        "isSilent": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ao"
+    ],
+    "audioFile": "/audio/us/words/caught.mp3",
+    "tip": "6 个字母只有 3 个音素：gh 完全静音。"
+  },
+  {
+    "id": "not",
+    "word": "not",
+    "accent": "us",
+    "ipa": "/nɑːt/",
+    "zh": "不",
+    "world": 1,
+    "syllables": [
+      "not"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "美音短 o /ɑː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "aa"
+    ],
+    "audioFile": "/audio/us/words/not.mp3"
+  },
+  {
+    "id": "walk",
+    "word": "walk",
+    "accent": "us",
+    "ipa": "/wɔːk/",
+    "zh": "散步",
+    "world": 1,
+    "syllables": [
+      "walk"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "w",
+        "phonemeId": "w",
+        "ruleLabel": "圆唇近音 w",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ao",
+        "ruleLabel": "al 组合圆唇 /ɔː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": null,
+        "ruleLabel": "静音字母 l",
+        "syllableIndex": 0,
+        "isSilent": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ao",
+      "w"
+    ],
+    "audioFile": "/audio/us/words/walk.mp3"
+  },
+  {
+    "id": "think",
+    "word": "think",
+    "accent": "us",
+    "ipa": "/θɪŋk/",
+    "zh": "思考",
+    "world": 1,
+    "syllables": [
+      "think"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "th",
+        "phonemeId": "th_unvoiced",
+        "ruleLabel": "清齿间音 th",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "闭音节短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "ng",
+        "ruleLabel": "k 前后鼻音 /ŋ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "th_unvoiced",
+      "ih",
+      "ng"
+    ],
+    "audioFile": "/audio/us/words/think.mp3"
+  },
+  {
+    "id": "sink",
+    "word": "sink",
+    "accent": "us",
+    "ipa": "/sɪŋk/",
+    "zh": "下沉 / 水槽",
+    "world": 1,
+    "syllables": [
+      "sink"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "齿龈清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "闭音节短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "ng",
+        "ruleLabel": "k 前后鼻音 /ŋ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "s",
+      "ih",
+      "ng"
+    ],
+    "audioFile": "/audio/us/words/sink.mp3"
+  },
+  {
+    "id": "path",
+    "word": "path",
+    "accent": "us",
+    "ipa": "/pæθ/",
+    "zh": "路径",
+    "world": 1,
+    "syllables": [
+      "path"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "美音梅花音 /æ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "th",
+        "phonemeId": "th_unvoiced",
+        "ruleLabel": "词尾清齿间 th",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "th_unvoiced",
+      "ae"
+    ],
+    "audioFile": "/audio/us/words/path.mp3"
+  },
+  {
+    "id": "pass",
+    "word": "pass",
+    "accent": "us",
+    "ipa": "/pæs/",
+    "zh": "通过",
+    "world": 1,
+    "syllables": [
+      "pass"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "美音梅花音 /æ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ss",
+        "phonemeId": "s",
+        "ruleLabel": "双写词尾 s",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "s",
+      "ae"
+    ],
+    "audioFile": "/audio/us/words/pass.mp3"
+  },
+  {
+    "id": "breathe",
+    "word": "breathe",
+    "accent": "us",
+    "ipa": "/bɹiːð/",
+    "zh": "呼吸(动词)",
+    "world": 1,
+    "syllables": [
+      "breathe"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式悬空 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ea",
+        "phonemeId": "iy",
+        "ruleLabel": "元音战队 ea",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "th",
+        "phonemeId": "th_voiced",
+        "ruleLabel": "浊齿间音 th",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "标示浊音静音 e",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "th_voiced",
+      "iy",
+      "r"
+    ],
+    "audioFile": "/audio/us/words/breathe.mp3"
+  },
+  {
+    "id": "breeze",
+    "word": "breeze",
+    "accent": "us",
+    "ipa": "/bɹiːz/",
+    "zh": "微风",
+    "world": 1,
+    "syllables": [
+      "breeze"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式悬空 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ee",
+        "phonemeId": "iy",
+        "ruleLabel": "长元音 ee",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "z",
+        "phonemeId": "z",
+        "ruleLabel": "齿龈浊擦 z",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "词尾静音 e",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "z",
+      "iy",
+      "r"
+    ],
+    "audioFile": "/audio/us/words/breeze.mp3"
+  },
+  {
+    "id": "they",
+    "word": "they",
+    "accent": "us",
+    "ipa": "/ðeɪ/",
+    "zh": "他们",
+    "world": 1,
+    "syllables": [
+      "they"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "th",
+        "phonemeId": "th_voiced",
+        "ruleLabel": "高频浊齿间 th",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ey",
+        "phonemeId": "ey",
+        "ruleLabel": "双元音 ey",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "th_voiced",
+      "ey"
+    ],
+    "audioFile": "/audio/us/words/they.mp3"
+  },
+  {
+    "id": "zebra",
+    "word": "zebra",
+    "accent": "us",
+    "ipa": "/ˈziːbɹə/",
+    "zh": "斑马",
+    "world": 1,
+    "syllables": [
+      "ze",
+      "bra"
+    ],
+    "syllableTypes": [
+      "open",
+      "schwa"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "z",
+        "phonemeId": "z",
+        "ruleLabel": "齿龈浊擦 z",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "iy",
+        "ruleLabel": "开音节长 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式悬空 R",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "词尾弱化 Schwa",
+        "syllableIndex": 1,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "z",
+      "iy",
+      "schwa"
+    ],
+    "audioFile": "/audio/us/words/zebra.mp3"
+  },
+  {
+    "id": "vine",
+    "word": "vine",
+    "accent": "us",
+    "ipa": "/vaɪn/",
+    "zh": "藤蔓",
+    "world": 1,
+    "syllables": [
+      "vine"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇浊擦 v",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ay",
+        "ruleLabel": "Magic-E 长 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "v",
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/vine.mp3"
+  },
+  {
+    "id": "wine",
+    "word": "wine",
+    "accent": "us",
+    "ipa": "/waɪn/",
+    "zh": "葡萄酒",
+    "world": 1,
+    "syllables": [
+      "wine"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "w",
+        "phonemeId": "w",
+        "ruleLabel": "圆唇滑音 w",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ay",
+        "ruleLabel": "Magic-E 长 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "w",
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/wine.mp3"
+  },
+  {
+    "id": "vest",
+    "word": "vest",
+    "accent": "us",
+    "ipa": "/vɛst/",
+    "zh": "背心",
+    "world": 1,
+    "syllables": [
+      "vest"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇浊擦 v",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "闭音节短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦音 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "v",
+      "eh"
+    ],
+    "audioFile": "/audio/us/words/vest.mp3"
+  },
+  {
+    "id": "west",
+    "word": "west",
+    "accent": "us",
+    "ipa": "/wɛst/",
+    "zh": "西方",
+    "world": 1,
+    "syllables": [
+      "west"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "w",
+        "phonemeId": "w",
+        "ruleLabel": "圆唇滑音 w",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "闭音节短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦音 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "w",
+      "eh"
+    ],
+    "audioFile": "/audio/us/words/west.mp3"
+  },
+  {
+    "id": "light",
+    "word": "light",
+    "accent": "us",
+    "ipa": "/laɪt/",
+    "zh": "光线",
+    "world": 1,
+    "syllables": [
+      "light"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "清晰边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "igh",
+        "phonemeId": "ay",
+        "ruleLabel": "三字母长 i igh",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "l",
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/light.mp3"
+  },
+  {
+    "id": "right",
+    "word": "right",
+    "accent": "us",
+    "ipa": "/ɹaɪt/",
+    "zh": "正确 / 右边",
+    "world": 1,
+    "syllables": [
+      "right"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式悬空 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "igh",
+        "phonemeId": "ay",
+        "ruleLabel": "三字母长 i igh",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "r",
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/right.mp3"
+  },
+  {
+    "id": "lead",
+    "word": "lead",
+    "accent": "us",
+    "ipa": "/liːd/",
+    "zh": "带领",
+    "world": 1,
+    "syllables": [
+      "lead"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "清晰边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ea",
+        "phonemeId": "iy",
+        "ruleLabel": "元音战队 ea",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "l",
+      "iy"
+    ],
+    "audioFile": "/audio/us/words/lead.mp3"
+  },
+  {
+    "id": "read",
+    "word": "read",
+    "accent": "us",
+    "ipa": "/ɹiːd/",
+    "zh": "阅读",
+    "world": 1,
+    "syllables": [
+      "read"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式悬空 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ea",
+        "phonemeId": "iy",
+        "ruleLabel": "元音战队 ea",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "r",
+      "iy"
+    ],
+    "audioFile": "/audio/us/words/read.mp3"
+  },
+  {
+    "id": "cup",
+    "word": "cup",
+    "accent": "us",
+    "ipa": "/kʌp/",
+    "zh": "杯子",
+    "world": 2,
+    "syllables": [
+      "cup"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "闭音节短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "词尾无拖音 p",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ah",
+      "k",
+      "p"
+    ],
+    "audioFile": "/audio/us/words/cup.mp3"
+  },
+  {
+    "id": "bus",
+    "word": "bus",
+    "accent": "us",
+    "ipa": "/bʌs/",
+    "zh": "公交车",
+    "world": 2,
+    "syllables": [
+      "bus"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "闭音节短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦音 s",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ah",
+      "b"
+    ],
+    "audioFile": "/audio/us/words/bus.mp3"
+  },
+  {
+    "id": "sun",
+    "word": "sun",
+    "accent": "us",
+    "ipa": "/sʌn/",
+    "zh": "太阳",
+    "world": 2,
+    "syllables": [
+      "sun"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦音 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "闭音节短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ah",
+      "n"
+    ],
+    "audioFile": "/audio/us/words/sun.mp3"
+  },
+  {
+    "id": "map",
+    "word": "map",
+    "accent": "us",
+    "ipa": "/mæp/",
+    "zh": "地图",
+    "world": 2,
+    "syllables": [
+      "map"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "m",
+      "p"
+    ],
+    "audioFile": "/audio/us/words/map.mp3"
+  },
+  {
+    "id": "bat",
+    "word": "bat",
+    "accent": "us",
+    "ipa": "/bæt/",
+    "zh": "蝙蝠 / 球棒",
+    "world": 2,
+    "syllables": [
+      "bat"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "b",
+      "t"
+    ],
+    "audioFile": "/audio/us/words/bat.mp3"
+  },
+  {
+    "id": "cat",
+    "word": "cat",
+    "accent": "us",
+    "ipa": "/kæt/",
+    "zh": "猫",
+    "world": 2,
+    "syllables": [
+      "cat"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "k",
+      "t"
+    ],
+    "audioFile": "/audio/us/words/cat.mp3"
+  },
+  {
+    "id": "dog",
+    "word": "dog",
+    "accent": "us",
+    "ipa": "/dɔːɡ/",
+    "zh": "狗",
+    "world": 2,
+    "syllables": [
+      "dog"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ao",
+        "ruleLabel": "圆唇 /ɔː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "g",
+        "phonemeId": "g",
+        "ruleLabel": "软腭浊爆破 g",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "d",
+      "g"
+    ],
+    "audioFile": "/audio/us/words/dog.mp3"
+  },
+  {
+    "id": "top",
+    "word": "top",
+    "accent": "us",
+    "ipa": "/tɑːp/",
+    "zh": "顶部",
+    "world": 2,
+    "syllables": [
+      "top"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "美音短 o",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "t",
+      "p"
+    ],
+    "audioFile": "/audio/us/words/top.mp3"
+  },
+  {
+    "id": "hat",
+    "word": "hat",
+    "accent": "us",
+    "ipa": "/hæt/",
+    "zh": "帽子",
+    "world": 2,
+    "syllables": [
+      "hat"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "h",
+        "phonemeId": "h",
+        "ruleLabel": "声门轻呼气 h",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "h",
+      "t"
+    ],
+    "audioFile": "/audio/us/words/hat.mp3"
+  },
+  {
+    "id": "fan",
+    "word": "fan",
+    "accent": "us",
+    "ipa": "/fæn/",
+    "zh": "风扇 / 粉丝",
+    "world": 2,
+    "syllables": [
+      "fan"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "唇齿清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "f",
+      "n"
+    ],
+    "audioFile": "/audio/us/words/fan.mp3"
+  },
+  {
+    "id": "net",
+    "word": "net",
+    "accent": "us",
+    "ipa": "/nɛt/",
+    "zh": "网",
+    "world": 2,
+    "syllables": [
+      "net"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "n",
+      "t"
+    ],
+    "audioFile": "/audio/us/words/net.mp3"
+  },
+  {
+    "id": "yes",
+    "word": "yes",
+    "accent": "us",
+    "ipa": "/jɛs/",
+    "zh": "是的",
+    "world": 2,
+    "syllables": [
+      "yes"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "y",
+        "phonemeId": "y",
+        "ruleLabel": "硬腭近音 /j/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦音 s",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "y"
+    ],
+    "audioFile": "/audio/us/words/yes.mp3"
+  },
+  {
+    "id": "duck",
+    "word": "duck",
+    "accent": "us",
+    "ipa": "/dʌk/",
+    "zh": "鸭子",
+    "world": 2,
+    "syllables": [
+      "duck"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ck",
+        "phonemeId": "k",
+        "ruleLabel": "短元音后 ck 拼 /k/",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "d",
+      "ah",
+      "k"
+    ],
+    "audioFile": "/audio/us/words/duck.mp3"
+  },
+  {
+    "id": "brick",
+    "word": "brick",
+    "accent": "us",
+    "ipa": "/bɹɪk/",
+    "zh": "砖块",
+    "world": 2,
+    "syllables": [
+      "brick"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "辅音丛 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ck",
+        "phonemeId": "k",
+        "ruleLabel": "短元音后 ck",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "b",
+      "k"
+    ],
+    "audioFile": "/audio/us/words/brick.mp3"
+  },
+  {
+    "id": "stamp",
+    "word": "stamp",
+    "accent": "us",
+    "ipa": "/stæmp/",
+    "zh": "邮票 / 跺脚",
+    "world": 2,
+    "syllables": [
+      "stamp"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦音 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "s 后不送气 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "m",
+      "p",
+      "t"
+    ],
+    "audioFile": "/audio/us/words/stamp.mp3",
+    "tip": "s 后的清爆破音 t 不送气，词尾 m 务必先闭双唇！"
+  },
+  {
+    "id": "pond",
+    "word": "pond",
+    "accent": "us",
+    "ipa": "/pɑːnd/",
+    "zh": "池塘",
+    "world": 2,
+    "syllables": [
+      "pond"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "美音短 o",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "p",
+      "n",
+      "d"
+    ],
+    "audioFile": "/audio/us/words/pond.mp3"
+  },
+  {
+    "id": "craft",
+    "word": "craft",
+    "accent": "us",
+    "ipa": "/kɹæft/",
+    "zh": "工艺",
+    "world": 2,
+    "syllables": [
+      "craft"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "美音梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "唇齿清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "k",
+      "f",
+      "t"
+    ],
+    "audioFile": "/audio/us/words/craft.mp3"
+  },
+  {
+    "id": "trust",
+    "word": "trust",
+    "accent": "us",
+    "ipa": "/tɹʌst/",
+    "zh": "信任",
+    "world": 2,
+    "syllables": [
+      "trust"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "t",
+      "ah"
+    ],
+    "audioFile": "/audio/us/words/trust.mp3"
+  },
+  {
+    "id": "cake",
+    "word": "cake",
+    "accent": "us",
+    "ipa": "/keɪk/",
+    "zh": "蛋糕",
+    "world": 3,
+    "syllables": [
+      "cake"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ey",
+        "ruleLabel": "Magic-E 长 a /eɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ey"
+    ],
+    "audioFile": "/audio/us/words/cake.mp3"
+  },
+  {
+    "id": "rain",
+    "word": "rain",
+    "accent": "us",
+    "ipa": "/ɹeɪn/",
+    "zh": "雨",
+    "world": 3,
+    "syllables": [
+      "rain"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ai",
+        "phonemeId": "ey",
+        "ruleLabel": "词中元音战队 ai",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ey"
+    ],
+    "audioFile": "/audio/us/words/rain.mp3"
+  },
+  {
+    "id": "play",
+    "word": "play",
+    "accent": "us",
+    "ipa": "/pleɪ/",
+    "zh": "玩 / 演奏",
+    "world": 3,
+    "syllables": [
+      "play"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ay",
+        "phonemeId": "ey",
+        "ruleLabel": "词尾元音战队 ay",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ey"
+    ],
+    "audioFile": "/audio/us/words/play.mp3"
+  },
+  {
+    "id": "safe",
+    "word": "safe",
+    "accent": "us",
+    "ipa": "/seɪf/",
+    "zh": "安全的",
+    "world": 3,
+    "syllables": [
+      "safe"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ey",
+        "ruleLabel": "Magic-E 长 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ey",
+      "f"
+    ],
+    "audioFile": "/audio/us/words/safe.mp3"
+  },
+  {
+    "id": "bike",
+    "word": "bike",
+    "accent": "us",
+    "ipa": "/baɪk/",
+    "zh": "自行车",
+    "world": 3,
+    "syllables": [
+      "bike"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ay",
+        "ruleLabel": "Magic-E 长 i /aɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/bike.mp3"
+  },
+  {
+    "id": "time",
+    "word": "time",
+    "accent": "us",
+    "ipa": "/taɪm/",
+    "zh": "时间",
+    "world": 3,
+    "syllables": [
+      "time"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ay",
+        "ruleLabel": "Magic-E 长 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "词尾闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ay",
+      "m"
+    ],
+    "audioFile": "/audio/us/words/time.mp3",
+    "tip": "结尾一定要闭紧双唇发出 /m/，切勿念成 tin！"
+  },
+  {
+    "id": "sky",
+    "word": "sky",
+    "accent": "us",
+    "ipa": "/skaɪ/",
+    "zh": "天空",
+    "world": 3,
+    "syllables": [
+      "sky"
+    ],
+    "syllableTypes": [
+      "open"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "s 后不送气 k",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "y",
+        "phonemeId": "ay",
+        "ruleLabel": "单音节词尾 y 发 /aɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/sky.mp3"
+  },
+  {
+    "id": "pie",
+    "word": "pie",
+    "accent": "us",
+    "ipa": "/paɪ/",
+    "zh": "馅饼",
+    "world": 3,
+    "syllables": [
+      "pie"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ie",
+        "phonemeId": "ay",
+        "ruleLabel": "词尾 ie 发 /aɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/pie.mp3"
+  },
+  {
+    "id": "go",
+    "word": "go",
+    "accent": "us",
+    "ipa": "/ɡoʊ/",
+    "zh": "去",
+    "world": 3,
+    "syllables": [
+      "go"
+    ],
+    "syllableTypes": [
+      "open"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "g",
+        "phonemeId": "g",
+        "ruleLabel": "浊爆破 g",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ow",
+        "ruleLabel": "开音节长 o /oʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ow",
+      "g"
+    ],
+    "audioFile": "/audio/us/words/go.mp3"
+  },
+  {
+    "id": "home",
+    "word": "home",
+    "accent": "us",
+    "ipa": "/hoʊm/",
+    "zh": "家",
+    "world": 3,
+    "syllables": [
+      "home"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "h",
+        "phonemeId": "h",
+        "ruleLabel": "声门呼气 h",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ow",
+        "ruleLabel": "Magic-E 长 o /oʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ow",
+      "m"
+    ],
+    "audioFile": "/audio/us/words/home.mp3"
+  },
+  {
+    "id": "boat",
+    "word": "boat",
+    "accent": "us",
+    "ipa": "/boʊt/",
+    "zh": "小船",
+    "world": 3,
+    "syllables": [
+      "boat"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oa",
+        "phonemeId": "ow",
+        "ruleLabel": "词中 oa 发 /oʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/boat.mp3"
+  },
+  {
+    "id": "snow",
+    "word": "snow",
+    "accent": "us",
+    "ipa": "/snoʊ/",
+    "zh": "雪",
+    "world": 3,
+    "syllables": [
+      "snow"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ow",
+        "phonemeId": "ow",
+        "ruleLabel": "词尾 ow 发 /oʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/snow.mp3"
+  },
+  {
+    "id": "stone",
+    "word": "stone",
+    "accent": "us",
+    "ipa": "/stoʊn/",
+    "zh": "石头",
+    "world": 3,
+    "syllables": [
+      "stone"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ow",
+        "ruleLabel": "Magic-E 长 o",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/stone.mp3"
+  },
+  {
+    "id": "rule",
+    "word": "rule",
+    "accent": "us",
+    "ipa": "/ɹuːl/",
+    "zh": "规则",
+    "world": 3,
+    "syllables": [
+      "rule"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "uw",
+        "ruleLabel": "Magic-E 长 u /uː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "词尾 Dark L",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "uw"
+    ],
+    "audioFile": "/audio/us/words/rule.mp3"
+  },
+  {
+    "id": "blue",
+    "word": "blue",
+    "accent": "us",
+    "ipa": "/bluː/",
+    "zh": "蓝色",
+    "world": 3,
+    "syllables": [
+      "blue"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ue",
+        "phonemeId": "uw",
+        "ruleLabel": "词尾 ue 发 /uː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "uw"
+    ],
+    "audioFile": "/audio/us/words/blue.mp3"
+  },
+  {
+    "id": "fruit",
+    "word": "fruit",
+    "accent": "us",
+    "ipa": "/fɹuːt/",
+    "zh": "水果",
+    "world": 3,
+    "syllables": [
+      "fruit"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ui",
+        "phonemeId": "uw",
+        "ruleLabel": "组合 ui 发 /uː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "uw"
+    ],
+    "audioFile": "/audio/us/words/fruit.mp3"
+  },
+  {
+    "id": "theme",
+    "word": "theme",
+    "accent": "us",
+    "ipa": "/θiːm/",
+    "zh": "主题",
+    "world": 3,
+    "syllables": [
+      "theme"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "th",
+        "phonemeId": "th_unvoiced",
+        "ruleLabel": "清齿间 th",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "iy",
+        "ruleLabel": "Magic-E 长 e /iː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "iy",
+      "th_unvoiced"
+    ],
+    "audioFile": "/audio/us/words/theme.mp3"
+  },
+  {
+    "id": "piece",
+    "word": "piece",
+    "accent": "us",
+    "ipa": "/piːs/",
+    "zh": "一片 / 一块",
+    "world": 3,
+    "syllables": [
+      "piece"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ie",
+        "phonemeId": "iy",
+        "ruleLabel": "词中 ie 发 /iː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "c",
+        "phonemeId": "s",
+        "ruleLabel": "e 前软音 c /s/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "软化 c 的静音 e",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "iy",
+      "s"
+    ],
+    "audioFile": "/audio/us/words/piece.mp3"
+  },
+  {
+    "id": "bird",
+    "word": "bird",
+    "accent": "us",
+    "ipa": "/bɝːd/",
+    "zh": "鸟",
+    "world": 4,
+    "syllables": [
+      "bird"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ir",
+        "phonemeId": "er",
+        "ruleLabel": "重读 R 控 ir /ɝː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "er"
+    ],
+    "audioFile": "/audio/us/words/bird.mp3"
+  },
+  {
+    "id": "turn",
+    "word": "turn",
+    "accent": "us",
+    "ipa": "/tɝːn/",
+    "zh": "转动",
+    "world": 4,
+    "syllables": [
+      "turn"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ur",
+        "phonemeId": "er",
+        "ruleLabel": "重读 R 控 ur /ɝː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "er"
+    ],
+    "audioFile": "/audio/us/words/turn.mp3"
+  },
+  {
+    "id": "work",
+    "word": "work",
+    "accent": "us",
+    "ipa": "/wɝːk/",
+    "zh": "工作",
+    "world": 4,
+    "syllables": [
+      "work"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "w",
+        "phonemeId": "w",
+        "ruleLabel": "圆唇 w",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "or",
+        "phonemeId": "er",
+        "ruleLabel": "w 后 or 读 /ɝː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "er",
+      "w"
+    ],
+    "audioFile": "/audio/us/words/work.mp3",
+    "tip": "w 后的 or 变为卷舌 /ɝː/，不要念成“沃克”！"
+  },
+  {
+    "id": "learn",
+    "word": "learn",
+    "accent": "us",
+    "ipa": "/lɝːn/",
+    "zh": "学习",
+    "world": 4,
+    "syllables": [
+      "learn"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ear",
+        "phonemeId": "er",
+        "ruleLabel": "辅音前 ear 读 /ɝː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "er"
+    ],
+    "audioFile": "/audio/us/words/learn.mp3"
+  },
+  {
+    "id": "first",
+    "word": "first",
+    "accent": "us",
+    "ipa": "/fɝːst/",
+    "zh": "第一",
+    "world": 4,
+    "syllables": [
+      "first"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ir",
+        "phonemeId": "er",
+        "ruleLabel": "重读 R 控 ir",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "er"
+    ],
+    "audioFile": "/audio/us/words/first.mp3"
+  },
+  {
+    "id": "teacher",
+    "word": "teacher",
+    "accent": "us",
+    "ipa": "/ˈtiːtʃɚ/",
+    "zh": "老师",
+    "world": 4,
+    "syllables": [
+      "tea",
+      "cher"
+    ],
+    "syllableTypes": [
+      "vowel_team",
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ea",
+        "phonemeId": "iy",
+        "ruleLabel": "长元音 ea",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ch",
+        "phonemeId": "ch",
+        "ruleLabel": "清破擦 ch",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "er",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾弱读 /ɚ/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "axr",
+      "ch"
+    ],
+    "audioFile": "/audio/us/words/teacher.mp3"
+  },
+  {
+    "id": "water",
+    "word": "water",
+    "accent": "us",
+    "ipa": "/ˈwɔːtɚ/",
+    "zh": "水",
+    "world": 4,
+    "syllables": [
+      "wa",
+      "ter"
+    ],
+    "syllableTypes": [
+      "open",
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "w",
+        "phonemeId": "w",
+        "ruleLabel": "圆唇 w",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ao",
+        "ruleLabel": "w 后圆唇 /ɔː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "美音闪音 Flap T",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "er",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾弱读 /ɚ/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "axr",
+      "ao"
+    ],
+    "audioFile": "/audio/us/words/water.mp3",
+    "usFeature": "Flap T (美音闪音近似轻快 d)"
+  },
+  {
+    "id": "doctor",
+    "word": "doctor",
+    "accent": "us",
+    "ipa": "/ˈdɑːktɚ/",
+    "zh": "医生",
+    "world": 4,
+    "syllables": [
+      "doc",
+      "tor"
+    ],
+    "syllableTypes": [
+      "closed",
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "美音短 o",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "or",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾 -or 弱化 /ɚ/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "axr",
+      "aa"
+    ],
+    "audioFile": "/audio/us/words/doctor.mp3"
+  },
+  {
+    "id": "dollar",
+    "word": "dollar",
+    "accent": "us",
+    "ipa": "/ˈdɑːlɚ/",
+    "zh": "美元",
+    "world": 4,
+    "syllables": [
+      "dol",
+      "lar"
+    ],
+    "syllableTypes": [
+      "closed",
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "美音短 o",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": null,
+        "ruleLabel": "双写辅音合并",
+        "syllableIndex": 1,
+        "isSilent": true
+      },
+      {
+        "grapheme": "ar",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾 -ar 弱化 /ɚ/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "axr"
+    ],
+    "audioFile": "/audio/us/words/dollar.mp3"
+  },
+  {
+    "id": "car",
+    "word": "car",
+    "accent": "us",
+    "ipa": "/kɑr/",
+    "zh": "汽车",
+    "world": 4,
+    "syllables": [
+      "car"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ar",
+        "phonemeId": "ar",
+        "ruleLabel": "美式 R 控 /ɑr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ar"
+    ],
+    "audioFile": "/audio/us/words/car.mp3"
+  },
+  {
+    "id": "star",
+    "word": "star",
+    "accent": "us",
+    "ipa": "/stɑr/",
+    "zh": "星星",
+    "world": 4,
+    "syllables": [
+      "star"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "不送气 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ar",
+        "phonemeId": "ar",
+        "ruleLabel": "美式 R 控 /ɑr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ar"
+    ],
+    "audioFile": "/audio/us/words/star.mp3"
+  },
+  {
+    "id": "market",
+    "word": "market",
+    "accent": "us",
+    "ipa": "/ˈmɑrkɪt/",
+    "zh": "市场",
+    "world": 4,
+    "syllables": [
+      "mar",
+      "ket"
+    ],
+    "syllableTypes": [
+      "r_controlled",
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ar",
+        "phonemeId": "ar",
+        "ruleLabel": "美式 R 控 /ɑr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "ih",
+        "ruleLabel": "弱读短 i",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 1
+      }
+    ],
+    "focusPhonemeIds": [
+      "ar"
+    ],
+    "audioFile": "/audio/us/words/market.mp3"
+  },
+  {
+    "id": "fork",
+    "word": "fork",
+    "accent": "us",
+    "ipa": "/fɔrk/",
+    "zh": "叉子",
+    "world": 4,
+    "syllables": [
+      "fork"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "or",
+        "phonemeId": "or",
+        "ruleLabel": "圆唇 R 控 /ɔr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "or"
+    ],
+    "audioFile": "/audio/us/words/fork.mp3"
+  },
+  {
+    "id": "storm",
+    "word": "storm",
+    "accent": "us",
+    "ipa": "/stɔrm/",
+    "zh": "风暴",
+    "world": 4,
+    "syllables": [
+      "storm"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "or",
+        "phonemeId": "or",
+        "ruleLabel": "圆唇 R 控 /ɔr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "or",
+      "m"
+    ],
+    "audioFile": "/audio/us/words/storm.mp3"
+  },
+  {
+    "id": "store",
+    "word": "store",
+    "accent": "us",
+    "ipa": "/stɔr/",
+    "zh": "商店",
+    "world": 4,
+    "syllables": [
+      "store"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ore",
+        "phonemeId": "or",
+        "ruleLabel": "词尾 ore 读 /ɔr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "or"
+    ],
+    "audioFile": "/audio/us/words/store.mp3"
+  },
+  {
+    "id": "care",
+    "word": "care",
+    "accent": "us",
+    "ipa": "/kɛr/",
+    "zh": "关心",
+    "world": 4,
+    "syllables": [
+      "care"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "are",
+        "phonemeId": "air",
+        "ruleLabel": "R 控组合 are /ɛr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "air"
+    ],
+    "audioFile": "/audio/us/words/care.mp3"
+  },
+  {
+    "id": "chair",
+    "word": "chair",
+    "accent": "us",
+    "ipa": "/tʃɛr/",
+    "zh": "椅子",
+    "world": 4,
+    "syllables": [
+      "chair"
+    ],
+    "syllableTypes": [
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "ch",
+        "phonemeId": "ch",
+        "ruleLabel": "清破擦 ch",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "air",
+        "phonemeId": "air",
+        "ruleLabel": "R 控组合 air /ɛr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "air",
+      "ch"
+    ],
+    "audioFile": "/audio/us/words/chair.mp3"
+  },
+  {
+    "id": "coin",
+    "word": "coin",
+    "accent": "us",
+    "ipa": "/kɔɪn/",
+    "zh": "硬币",
+    "world": 4,
+    "syllables": [
+      "coin"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oi",
+        "phonemeId": "oy",
+        "ruleLabel": "双元音 oi /ɔɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "oy"
+    ],
+    "audioFile": "/audio/us/words/coin.mp3"
+  },
+  {
+    "id": "boy",
+    "word": "boy",
+    "accent": "us",
+    "ipa": "/bɔɪ/",
+    "zh": "男孩",
+    "world": 4,
+    "syllables": [
+      "boy"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oy",
+        "phonemeId": "oy",
+        "ruleLabel": "词尾双元音 oy /ɔɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "oy"
+    ],
+    "audioFile": "/audio/us/words/boy.mp3"
+  },
+  {
+    "id": "voice",
+    "word": "voice",
+    "accent": "us",
+    "ipa": "/vɔɪs/",
+    "zh": "声音",
+    "world": 4,
+    "syllables": [
+      "voice"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇浊擦 v",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oi",
+        "phonemeId": "oy",
+        "ruleLabel": "双元音 oi /ɔɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "c",
+        "phonemeId": "s",
+        "ruleLabel": "软音 c /s/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "软化 c 静音 e",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "oy",
+      "v"
+    ],
+    "audioFile": "/audio/us/words/voice.mp3"
+  },
+  {
+    "id": "now",
+    "word": "now",
+    "accent": "us",
+    "ipa": "/naʊ/",
+    "zh": "现在",
+    "world": 4,
+    "syllables": [
+      "now"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ow",
+        "phonemeId": "aw",
+        "ruleLabel": "词尾双元音 ow /aʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "aw"
+    ],
+    "audioFile": "/audio/us/words/now.mp3"
+  },
+  {
+    "id": "cloud",
+    "word": "cloud",
+    "accent": "us",
+    "ipa": "/klaʊd/",
+    "zh": "云",
+    "world": 4,
+    "syllables": [
+      "cloud"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ou",
+        "phonemeId": "aw",
+        "ruleLabel": "词中双元音 ou /aʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "aw"
+    ],
+    "audioFile": "/audio/us/words/cloud.mp3"
+  },
+  {
+    "id": "she",
+    "word": "she",
+    "accent": "us",
+    "ipa": "/ʃiː/",
+    "zh": "她",
+    "world": 5,
+    "syllables": [
+      "she"
+    ],
+    "syllableTypes": [
+      "open"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "圆唇清嘘 sh",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "iy",
+        "ruleLabel": "开音节长 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "sh"
+    ],
+    "audioFile": "/audio/us/words/she.mp3"
+  },
+  {
+    "id": "shadow",
+    "word": "shadow",
+    "accent": "us",
+    "ipa": "/ˈʃædoʊ/",
+    "zh": "影子",
+    "world": 5,
+    "syllables": [
+      "sha",
+      "dow"
+    ],
+    "syllableTypes": [
+      "closed",
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "圆唇清嘘 sh",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "ow",
+        "phonemeId": "ow",
+        "ruleLabel": "词尾 ow /oʊ/",
+        "syllableIndex": 1
+      }
+    ],
+    "focusPhonemeIds": [
+      "sh",
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/shadow.mp3"
+  },
+  {
+    "id": "vision",
+    "word": "vision",
+    "accent": "us",
+    "ipa": "/ˈvɪʒən/",
+    "zh": "愿景 / 视力",
+    "world": 5,
+    "syllables": [
+      "vi",
+      "sion"
+    ],
+    "syllableTypes": [
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇浊擦 v",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短松 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "zh",
+        "ruleLabel": "元音间 s 浊化 /ʒ/",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "io",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱读 Schwa",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 1
+      }
+    ],
+    "focusPhonemeIds": [
+      "zh",
+      "schwa"
+    ],
+    "audioFile": "/audio/us/words/vision.mp3"
+  },
+  {
+    "id": "measure",
+    "word": "measure",
+    "accent": "us",
+    "ipa": "/ˈmɛʒɚ/",
+    "zh": "测量 / 措施",
+    "world": 5,
+    "syllables": [
+      "mea",
+      "sure"
+    ],
+    "syllableTypes": [
+      "closed",
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ea",
+        "phonemeId": "eh",
+        "ruleLabel": "短化 ea /ɛ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "zh",
+        "ruleLabel": "-sure 腭化 /ʒ/",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "ure",
+        "phonemeId": "axr",
+        "ruleLabel": "弱读卷舌 /ɚ/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "zh",
+      "axr"
+    ],
+    "audioFile": "/audio/us/words/measure.mp3"
+  },
+  {
+    "id": "watch",
+    "word": "watch",
+    "accent": "us",
+    "ipa": "/wɑːtʃ/",
+    "zh": "观看 / 手表",
+    "world": 5,
+    "syllables": [
+      "watch"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "w",
+        "phonemeId": "w",
+        "ruleLabel": "圆唇 w",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "aa",
+        "ruleLabel": "w 后 a 读 /ɑː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "tch",
+        "phonemeId": "ch",
+        "ruleLabel": "短元音后 tch 拼 /tʃ/",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ch"
+    ],
+    "audioFile": "/audio/us/words/watch.mp3"
+  },
+  {
+    "id": "jump",
+    "word": "jump",
+    "accent": "us",
+    "ipa": "/dʒʌmp/",
+    "zh": "跳跃",
+    "world": 5,
+    "syllables": [
+      "jump"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "j",
+        "phonemeId": "jh",
+        "ruleLabel": "浊破擦 /dʒ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "jh",
+      "ah"
+    ],
+    "audioFile": "/audio/us/words/jump.mp3"
+  },
+  {
+    "id": "bridge",
+    "word": "bridge",
+    "accent": "us",
+    "ipa": "/bɹɪdʒ/",
+    "zh": "桥梁",
+    "world": 5,
+    "syllables": [
+      "bridge"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "dge",
+        "phonemeId": "jh",
+        "ruleLabel": "短元音后 dge 拼 /dʒ/",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "jh"
+    ],
+    "audioFile": "/audio/us/words/bridge.mp3"
+  },
+  {
+    "id": "jungle",
+    "word": "jungle",
+    "accent": "us",
+    "ipa": "/ˈdʒʌŋɡəl/",
+    "zh": "丛林",
+    "world": 5,
+    "syllables": [
+      "jun",
+      "gle"
+    ],
+    "syllableTypes": [
+      "closed",
+      "consonant_le"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "j",
+        "phonemeId": "jh",
+        "ruleLabel": "浊破擦 /dʒ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "ng",
+        "ruleLabel": "g 前后鼻音 /ŋ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "g",
+        "phonemeId": "g",
+        "ruleLabel": "软腭浊音 g",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "le",
+        "phonemeId": "l",
+        "ruleLabel": "辅音+le 音节 /əl/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "jh",
+      "ng"
+    ],
+    "audioFile": "/audio/us/words/jungle.mp3"
+  },
+  {
+    "id": "sing",
+    "word": "sing",
+    "accent": "us",
+    "ipa": "/sɪŋ/",
+    "zh": "唱歌",
+    "world": 5,
+    "syllables": [
+      "sing"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ng",
+        "phonemeId": "ng",
+        "ruleLabel": "纯后鼻音 /ŋ/（不蹦 g）",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ng"
+    ],
+    "audioFile": "/audio/us/words/sing.mp3"
+  },
+  {
+    "id": "strong",
+    "word": "strong",
+    "accent": "us",
+    "ipa": "/stɹɔːŋ/",
+    "zh": "强壮的",
+    "world": 5,
+    "syllables": [
+      "strong"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ao",
+        "ruleLabel": "圆唇 /ɔː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ng",
+        "phonemeId": "ng",
+        "ruleLabel": "纯后鼻音 /ŋ/",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "ng",
+      "ao"
+    ],
+    "audioFile": "/audio/us/words/strong.mp3"
+  },
+  {
+    "id": "knight",
+    "word": "knight",
+    "accent": "us",
+    "ipa": "/naɪt/",
+    "zh": "骑士",
+    "world": 5,
+    "syllables": [
+      "knight"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "kn",
+        "phonemeId": "n",
+        "ruleLabel": "静音 k 组合 kn",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "igh",
+        "phonemeId": "ay",
+        "ruleLabel": "三字母长 i igh",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "n",
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/knight.mp3",
+    "tip": "6 个字母只有 3 个音素：kn 发 /n/，igh 发 /aɪ/！"
+  },
+  {
+    "id": "know",
+    "word": "know",
+    "accent": "us",
+    "ipa": "/noʊ/",
+    "zh": "知道",
+    "world": 5,
+    "syllables": [
+      "know"
+    ],
+    "syllableTypes": [
+      "vowel_team"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "kn",
+        "phonemeId": "n",
+        "ruleLabel": "静音 k 组合 kn",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ow",
+        "phonemeId": "ow",
+        "ruleLabel": "词尾双元音 ow",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "n",
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/know.mp3"
+  },
+  {
+    "id": "write",
+    "word": "write",
+    "accent": "us",
+    "ipa": "/ɹaɪt/",
+    "zh": "写作",
+    "world": 5,
+    "syllables": [
+      "write"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "wr",
+        "phonemeId": "r",
+        "ruleLabel": "静音 w 组合 wr",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ay",
+        "ruleLabel": "Magic-E 长 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "r",
+      "ay"
+    ],
+    "audioFile": "/audio/us/words/write.mp3"
+  },
+  {
+    "id": "wrong",
+    "word": "wrong",
+    "accent": "us",
+    "ipa": "/ɹɔːŋ/",
+    "zh": "错误的",
+    "world": 5,
+    "syllables": [
+      "wrong"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "wr",
+        "phonemeId": "r",
+        "ruleLabel": "静音 w 组合 wr",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ao",
+        "ruleLabel": "圆唇 /ɔː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ng",
+        "phonemeId": "ng",
+        "ruleLabel": "纯后鼻音 /ŋ/",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "r",
+      "ng"
+    ],
+    "audioFile": "/audio/us/words/wrong.mp3"
+  },
+  {
+    "id": "thumb",
+    "word": "thumb",
+    "accent": "us",
+    "ipa": "/θʌm/",
+    "zh": "大拇指",
+    "world": 5,
+    "syllables": [
+      "thumb"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "th",
+        "phonemeId": "th_unvoiced",
+        "ruleLabel": "清齿间 th",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "短 u /ʌ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "mb",
+        "phonemeId": "m",
+        "ruleLabel": "词尾静音 b 组合 mb",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "th_unvoiced",
+      "m"
+    ],
+    "audioFile": "/audio/us/words/thumb.mp3"
+  },
+  {
+    "id": "phone",
+    "word": "phone",
+    "accent": "us",
+    "ipa": "/foʊn/",
+    "zh": "电话",
+    "world": 5,
+    "syllables": [
+      "phone"
+    ],
+    "syllableTypes": [
+      "magic_e"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "ph",
+        "phonemeId": "f",
+        "ruleLabel": "希腊源组合 ph 发 /f/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ow",
+        "ruleLabel": "Magic-E 长 o",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E (静音)",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "f",
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/phone.mp3"
+  },
+  {
+    "id": "laugh",
+    "word": "laugh",
+    "accent": "us",
+    "ipa": "/læf/",
+    "zh": "大笑",
+    "world": 5,
+    "syllables": [
+      "laugh"
+    ],
+    "syllableTypes": [
+      "closed"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "清晰边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "au",
+        "phonemeId": "ae",
+        "ruleLabel": "美音特例梅花音 /æ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "gh",
+        "phonemeId": "f",
+        "ruleLabel": "词尾 gh 发 /f/",
+        "syllableIndex": 0
+      }
+    ],
+    "focusPhonemeIds": [
+      "f",
+      "ae"
+    ],
+    "audioFile": "/audio/us/words/laugh.mp3"
+  },
+  {
+    "id": "echo",
+    "word": "echo",
+    "accent": "us",
+    "ipa": "/ˈɛkoʊ/",
+    "zh": "回声",
+    "world": 5,
+    "syllables": [
+      "ech",
+      "o"
+    ],
+    "syllableTypes": [
+      "closed",
+      "open"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ch",
+        "phonemeId": "k",
+        "ruleLabel": "希腊词源 ch 发 /k/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "ow",
+        "ruleLabel": "开音节长 o",
+        "syllableIndex": 1
+      }
+    ],
+    "focusPhonemeIds": [
+      "k",
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/echo.mp3"
+  },
+  {
+    "id": "about",
+    "word": "about",
+    "accent": "us",
+    "ipa": "/əˈbaʊt/",
+    "zh": "关于",
+    "world": 6,
+    "syllables": [
+      "a",
+      "bout"
+    ],
+    "syllableTypes": [
+      "schwa",
+      "vowel_team"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "词首弱化 Schwa /ə/",
+        "syllableIndex": 0,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "ou",
+        "phonemeId": "aw",
+        "ruleLabel": "重读双元音 ou",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 1
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "aw"
+    ],
+    "audioFile": "/audio/us/words/about.mp3",
+    "tip": "第一音节极轻一掠而过，把全部力量砸在 bout 上！"
+  },
+  {
+    "id": "banana",
+    "word": "banana",
+    "accent": "us",
+    "ipa": "/bəˈnænə/",
+    "zh": "香蕉",
+    "world": 6,
+    "syllables": [
+      "ba",
+      "na",
+      "na"
+    ],
+    "syllableTypes": [
+      "schwa",
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 0,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "主重音梅花音 /æ/",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "词尾弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "ae"
+    ],
+    "audioFile": "/audio/us/words/banana.mp3",
+    "tip": "三个字母 a 只有中间重读发 /æ/，首尾全弱化为 /ə/：da-DUM-da！"
+  },
+  {
+    "id": "photographer",
+    "word": "photographer",
+    "accent": "us",
+    "ipa": "/fəˈtɑːɡɹəfɚ/",
+    "zh": "摄影师",
+    "world": 6,
+    "syllables": [
+      "pho",
+      "tog",
+      "ra",
+      "pher"
+    ],
+    "syllableTypes": [
+      "schwa",
+      "closed",
+      "schwa",
+      "r_controlled"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "ph",
+        "phonemeId": "f",
+        "ruleLabel": "希腊组合 ph",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 0,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "主重音美式 /ɑː/",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "g",
+        "phonemeId": "g",
+        "ruleLabel": "软腭浊音 g",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "ph",
+        "phonemeId": "f",
+        "ruleLabel": "希腊组合 ph",
+        "syllableIndex": 3
+      },
+      {
+        "grapheme": "er",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾弱读 /ɚ/",
+        "syllableIndex": 3,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "aa",
+      "axr"
+    ],
+    "audioFile": "/audio/us/words/photographer.mp3",
+    "tip": "4 个音节里有 3 个弱读音节，主重音落在第 2 音节 tog！"
+  },
+  {
+    "id": "computer",
+    "word": "computer",
+    "accent": "us",
+    "ipa": "/kəmˈpjuːtɚ/",
+    "zh": "电脑",
+    "world": 6,
+    "syllables": [
+      "com",
+      "pu",
+      "ter"
+    ],
+    "syllableTypes": [
+      "schwa",
+      "open",
+      "r_controlled"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 0,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "uw",
+        "ruleLabel": "开音节长 u /juː/",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "美音闪音 Flap T",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "er",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾弱读 /ɚ/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "uw",
+      "axr"
+    ],
+    "audioFile": "/audio/us/words/computer.mp3",
+    "usFeature": "Flap T"
+  },
+  {
+    "id": "memory",
+    "word": "memory",
+    "accent": "us",
+    "ipa": "/ˈmɛməɹiː/",
+    "zh": "记忆",
+    "world": 6,
+    "syllables": [
+      "mem",
+      "o",
+      "ry"
+    ],
+    "syllableTypes": [
+      "closed",
+      "schwa",
+      "open"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "主重音短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "词中弱化 Schwa /ə/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "y",
+        "phonemeId": "iy",
+        "ruleLabel": "词尾 y 发 /iː/",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "eh"
+    ],
+    "audioFile": "/audio/us/words/memory.mp3"
+  },
+  {
+    "id": "family",
+    "word": "family",
+    "accent": "us",
+    "ipa": "/ˈfæməliː/",
+    "zh": "家庭",
+    "world": 6,
+    "syllables": [
+      "fam",
+      "i",
+      "ly"
+    ],
+    "syllableTypes": [
+      "closed",
+      "schwa",
+      "open"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "主重音梅花音",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "y",
+        "phonemeId": "iy",
+        "ruleLabel": "词尾 y 发 /iː/",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "ae"
+    ],
+    "audioFile": "/audio/us/words/family.mp3",
+    "tip": "美式口语极快时中间 Schwa 甚至近乎吞掉，读成两音节 fam-ly。"
+  },
+  {
+    "id": "chocolate",
+    "word": "chocolate",
+    "accent": "us",
+    "ipa": "/ˈtʃɑːklət/",
+    "zh": "巧克力",
+    "world": 6,
+    "syllables": [
+      "choc",
+      "o",
+      "late"
+    ],
+    "syllableTypes": [
+      "closed",
+      "schwa",
+      "schwa"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "ch",
+        "phonemeId": "ch",
+        "ruleLabel": "清破擦 ch",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "主重音美式 /ɑː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": null,
+        "ruleLabel": "美音常吞掉中间 o",
+        "syllableIndex": 1,
+        "isSilent": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "词尾静音 e",
+        "syllableIndex": 2,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "ch"
+    ],
+    "audioFile": "/audio/us/words/chocolate.mp3",
+    "tip": "千万别念成“巧-克-雷特”！词尾 -late 在这里弱化为 /lət/。"
+  },
+  {
+    "id": "hospital",
+    "word": "hospital",
+    "accent": "us",
+    "ipa": "/ˈhɑːspɪtəl/",
+    "zh": "医院",
+    "world": 6,
+    "syllables": [
+      "hos",
+      "pi",
+      "tal"
+    ],
+    "syllableTypes": [
+      "closed",
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "h",
+        "phonemeId": "h",
+        "ruleLabel": "轻呼气 h",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "主重音美式 /ɑː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "不送气 p",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短松 i",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "美音闪音 Flap T",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "词尾 Dark L",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "aa"
+    ],
+    "audioFile": "/audio/us/words/hospital.mp3",
+    "usFeature": "Flap T + Dark L"
+  },
+  {
+    "id": "develop",
+    "word": "develop",
+    "accent": "us",
+    "ipa": "/dɪˈvɛləp/",
+    "zh": "发展 / 开发",
+    "world": 6,
+    "syllables": [
+      "de",
+      "vel",
+      "op"
+    ],
+    "syllableTypes": [
+      "open",
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "ih",
+        "ruleLabel": "非重读弱化 /ɪ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇浊擦 v",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "主重音短 e",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "v"
+    ],
+    "audioFile": "/audio/us/words/develop.mp3"
+  },
+  {
+    "id": "tomorrow",
+    "word": "tomorrow",
+    "accent": "us",
+    "ipa": "/təˈmɑːɹoʊ/",
+    "zh": "明天",
+    "world": 6,
+    "syllables": [
+      "to",
+      "mor",
+      "row"
+    ],
+    "syllableTypes": [
+      "schwa",
+      "r_controlled",
+      "vowel_team"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "词首弱化 Schwa /ə/",
+        "syllableIndex": 0,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "主重音美式 /ɑː/",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": null,
+        "ruleLabel": "双写 r 合并",
+        "syllableIndex": 2,
+        "isSilent": true
+      },
+      {
+        "grapheme": "ow",
+        "phonemeId": "ow",
+        "ruleLabel": "词尾 ow /oʊ/",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "ow"
+    ],
+    "audioFile": "/audio/us/words/tomorrow.mp3"
+  },
+  {
+    "id": "umbrella",
+    "word": "umbrella",
+    "accent": "us",
+    "ipa": "/ʌmˈbɹɛlə/",
+    "zh": "雨伞",
+    "world": 6,
+    "syllables": [
+      "um",
+      "brel",
+      "la"
+    ],
+    "syllableTypes": [
+      "closed",
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "短 u /ʌ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "主重音短 e",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": null,
+        "ruleLabel": "双写 l 合并",
+        "syllableIndex": 2,
+        "isSilent": true
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "词尾弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "ah"
+    ],
+    "audioFile": "/audio/us/words/umbrella.mp3"
+  },
+  {
+    "id": "calendar",
+    "word": "calendar",
+    "accent": "us",
+    "ipa": "/ˈkæləndɚ/",
+    "zh": "日历",
+    "world": 6,
+    "syllables": [
+      "cal",
+      "en",
+      "dar"
+    ],
+    "syllableTypes": [
+      "closed",
+      "schwa",
+      "r_controlled"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "主重音梅花音",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "ar",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾 -ar 弱化 /ɚ/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "axr"
+    ],
+    "audioFile": "/audio/us/words/calendar.mp3"
+  },
+  {
+    "id": "adventure",
+    "word": "adventure",
+    "accent": "us",
+    "ipa": "/ædˈvɛntʃɚ/",
+    "zh": "冒险",
+    "world": 6,
+    "syllables": [
+      "ad",
+      "ven",
+      "ture"
+    ],
+    "syllableTypes": [
+      "closed",
+      "closed",
+      "r_controlled"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "梅花音 a",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇 v",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "主重音短 e",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "ch",
+        "ruleLabel": "-ture 腭化 /tʃ/",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "ure",
+        "phonemeId": "axr",
+        "ruleLabel": "弱读卷舌 /ɚ/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ch",
+      "axr",
+      "v"
+    ],
+    "audioFile": "/audio/us/words/adventure.mp3"
+  },
+  {
+    "id": "decision",
+    "word": "decision",
+    "accent": "us",
+    "ipa": "/dɪˈsɪʒən/",
+    "zh": "决定",
+    "world": 6,
+    "syllables": [
+      "de",
+      "ci",
+      "sion"
+    ],
+    "syllableTypes": [
+      "open",
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "ih",
+        "ruleLabel": "非重读短 i",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "c",
+        "phonemeId": "s",
+        "ruleLabel": "i 前软音 c /s/",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "主重音短 i",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "zh",
+        "ruleLabel": "-sion 浊化 /ʒ/",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "io",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "zh",
+      "schwa"
+    ],
+    "audioFile": "/audio/us/words/decision.mp3"
+  },
+  {
+    "id": "station",
+    "word": "station",
+    "accent": "us",
+    "ipa": "/ˈsteɪʃən/",
+    "zh": "车站",
+    "world": 6,
+    "syllables": [
+      "sta",
+      "tion"
+    ],
+    "syllableTypes": [
+      "open",
+      "schwa"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "不送气 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ey",
+        "ruleLabel": "开音节长 a /eɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ti",
+        "phonemeId": "sh",
+        "ruleLabel": "-tion 中 ti 读 /ʃ/",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 1
+      }
+    ],
+    "focusPhonemeIds": [
+      "sh",
+      "schwa",
+      "ey"
+    ],
+    "audioFile": "/audio/us/words/station.mp3"
+  },
+  {
+    "id": "information",
+    "word": "information",
+    "accent": "us",
+    "ipa": "/ˌɪnfɚˈmeɪʃən/",
+    "zh": "信息",
+    "world": 6,
+    "syllables": [
+      "in",
+      "for",
+      "ma",
+      "tion"
+    ],
+    "syllableTypes": [
+      "closed",
+      "r_controlled",
+      "open",
+      "schwa"
+    ],
+    "stress": [
+      2
+    ],
+    "segments": [
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短 i",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "or",
+        "phonemeId": "axr",
+        "ruleLabel": "非重读弱化 /ɚ/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ey",
+        "ruleLabel": "-tion 前主重音 /eɪ/",
+        "syllableIndex": 2,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ti",
+        "phonemeId": "sh",
+        "ruleLabel": "ti 读 /ʃ/",
+        "syllableIndex": 3
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 3,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 3
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "axr",
+      "sh"
+    ],
+    "audioFile": "/audio/us/words/information.mp3",
+    "tip": "黄金定律：所有 -tion 结尾长词，主重音恒落在 -tion 前面那个音节！"
+  },
+  {
+    "id": "condition",
+    "word": "condition",
+    "accent": "us",
+    "ipa": "/kənˈdɪʃən/",
+    "zh": "条件 / 状态",
+    "world": 6,
+    "syllables": [
+      "con",
+      "di",
+      "tion"
+    ],
+    "syllableTypes": [
+      "schwa",
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "前缀 con- 弱化 /ə/",
+        "syllableIndex": 0,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "-tion 前主重音 /ɪ/",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "ti",
+        "phonemeId": "sh",
+        "ruleLabel": "ti 读 /ʃ/",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "sh"
+    ],
+    "audioFile": "/audio/us/words/condition.mp3"
+  },
+  {
+    "id": "together",
+    "word": "together",
+    "accent": "us",
+    "ipa": "/təˈɡɛðɚ/",
+    "zh": "一起",
+    "world": 6,
+    "syllables": [
+      "to",
+      "ge",
+      "ther"
+    ],
+    "syllableTypes": [
+      "schwa",
+      "closed",
+      "r_controlled"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "词首弱化 Schwa /ə/",
+        "syllableIndex": 0,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "g",
+        "phonemeId": "g",
+        "ruleLabel": "硬音 g",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "主重音短 e",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "th",
+        "phonemeId": "th_voiced",
+        "ruleLabel": "词中浊齿间 /ð/",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "er",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾弱读 /ɚ/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "th_voiced",
+      "axr"
+    ],
+    "audioFile": "/audio/us/words/together.mp3"
+  },
+  {
+    "id": "remember",
+    "word": "remember",
+    "accent": "us",
+    "ipa": "/ɹɪˈmɛmbɚ/",
+    "zh": "记得",
+    "world": 6,
+    "syllables": [
+      "re",
+      "mem",
+      "ber"
+    ],
+    "syllableTypes": [
+      "open",
+      "closed",
+      "r_controlled"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "ih",
+        "ruleLabel": "前缀 re- 弱读 /ɪ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "主重音短 e",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "er",
+        "phonemeId": "axr",
+        "ruleLabel": "词尾弱读 /ɚ/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "axr",
+      "eh"
+    ],
+    "audioFile": "/audio/us/words/remember.mp3"
+  },
+  {
+    "id": "important",
+    "word": "important",
+    "accent": "us",
+    "ipa": "/ɪmˈpɔrtənt/",
+    "zh": "重要的",
+    "world": 6,
+    "syllables": [
+      "im",
+      "por",
+      "tant"
+    ],
+    "syllableTypes": [
+      "closed",
+      "r_controlled",
+      "schwa"
+    ],
+    "stress": [
+      1
+    ],
+    "segments": [
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短 i",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "or",
+        "phonemeId": "or",
+        "ruleLabel": "主重音 R 控 /ɔr/",
+        "syllableIndex": 1,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "美音常喉塞化 t",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "词尾轻 t",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "or"
+    ],
+    "audioFile": "/audio/us/words/important.mp3",
+    "usFeature": "Glottal Stop T"
+  },
+  {
+    "id": "problem",
+    "word": "problem",
+    "accent": "us",
+    "ipa": "/ˈpɹɑːbləm/",
+    "zh": "问题",
+    "world": 6,
+    "syllables": [
+      "prob",
+      "lem"
+    ],
+    "syllableTypes": [
+      "closed",
+      "schwa"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "主重音美式 /ɑː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "词尾闭唇 m",
+        "syllableIndex": 1
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "aa"
+    ],
+    "audioFile": "/audio/us/words/problem.mp3"
+  },
+  {
+    "id": "table",
+    "word": "table",
+    "accent": "us",
+    "ipa": "/ˈteɪbəl/",
+    "zh": "桌子",
+    "world": 6,
+    "syllables": [
+      "ta",
+      "ble"
+    ],
+    "syllableTypes": [
+      "open",
+      "consonant_le"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ey",
+        "ruleLabel": "开音节长 a /eɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "辅音+le 暗音节 /əl/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "辅音+le 静音 e",
+        "syllableIndex": 1,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ey",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/table.mp3",
+    "tip": "遇到词尾“辅音+le”，从倒数第三个字母前直接切开！"
+  },
+  {
+    "id": "apple",
+    "word": "apple",
+    "accent": "us",
+    "ipa": "/ˈæpəl/",
+    "zh": "苹果",
+    "world": 6,
+    "syllables": [
+      "ap",
+      "ple"
+    ],
+    "syllableTypes": [
+      "closed",
+      "consonant_le"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "闭音节梅花音",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "双写保留前音节短音",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": null,
+        "ruleLabel": "双写 p 合并",
+        "syllableIndex": 1,
+        "isSilent": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "辅音+le 音节 /əl/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "辅音+le 静音 e",
+        "syllableIndex": 1,
+        "isSilent": true
+      }
+    ],
+    "focusPhonemeIds": [
+      "ae",
+      "l"
+    ],
+    "audioFile": "/audio/us/words/apple.mp3"
+  },
+  {
+    "id": "animal",
+    "word": "animal",
+    "accent": "us",
+    "ipa": "/ˈænəməl/",
+    "zh": "动物",
+    "world": 6,
+    "syllables": [
+      "an",
+      "i",
+      "mal"
+    ],
+    "syllableTypes": [
+      "closed",
+      "schwa",
+      "schwa"
+    ],
+    "stress": [
+      0
+    ],
+    "segments": [
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "主重音梅花音",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "双唇鼻音 m",
+        "syllableIndex": 2
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa /ə/",
+        "syllableIndex": 2,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "词尾 Dark L",
+        "syllableIndex": 2
+      }
+    ],
+    "focusPhonemeIds": [
+      "schwa",
+      "ae"
+    ],
+    "audioFile": "/audio/us/words/animal.mp3"
+  }
+]

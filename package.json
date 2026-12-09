@@ -1,0 +1,55 @@
+{
+  "name": "phono44",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "用 44 个美语音素，重塑你的英语语音地基 — 交互式音标星图、动态口腔剖面、自然拼读、最小对立对与美/英双腔离线 PWA。",
+  "homepage": "https://github.com/netkn001/phono44#readme",
+  "bugs": {
+    "url": "https://github.com/netkn001/phono44/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/netkn001/phono44.git"
+  },
+  "keywords": [
+    "phonics",
+    "ipa",
+    "phonetics",
+    "pronunciation",
+    "english-learning",
+    "american-english",
+    "minimal-pairs",
+    "speech-to-print",
+    "fsrs",
+    "pwa",
+    "react",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "node --import tsx --test src/tests/*.test.ts",
+    "gen:audio": "node --import tsx scripts/gen-audio.mjs",
+    "build:dataset": "node --import tsx scripts/build-dataset.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ts-fsrs": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.3"
+  }
+}

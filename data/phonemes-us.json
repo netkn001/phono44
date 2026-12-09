@@ -1,0 +1,2635 @@
+[
+  {
+    "id": "iy",
+    "accent": "us",
+    "ipa": "/iː/",
+    "label": "Long E",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "front",
+    "vowelCoord": {
+      "x": 10,
+      "y": 12
+    },
+    "confusableWith": "ih",
+    "anchorWord": "sheep",
+    "anchorIpa": "/ʃiːp/",
+    "anchorZh": "绵羊",
+    "shortDesc": "紧张拉展的高前元音",
+    "articulationSteps": [
+      "嘴角向两侧用力拉开，呈“微笑紧绷”状态",
+      "舌前部抬高紧贴硬腭前部，口腔通道极窄",
+      "声带震动，气流稳定拉长输出"
+    ],
+    "cnTrap": "容易和 /ɪ/ 混为一谈：区分关键不仅是“长短”，更是肌肉是否紧绷、舌位是否够高。",
+    "graphemes": [
+      {
+        "pattern": "ee",
+        "frequency": "core",
+        "examples": [
+          "sheep",
+          "tree",
+          "keep"
+        ]
+      },
+      {
+        "pattern": "ea",
+        "frequency": "core",
+        "examples": [
+          "seat",
+          "leave",
+          "beach"
+        ]
+      },
+      {
+        "pattern": "e_e",
+        "frequency": "common",
+        "examples": [
+          "these",
+          "theme"
+        ]
+      },
+      {
+        "pattern": "ie / y",
+        "frequency": "common",
+        "examples": [
+          "piece",
+          "happy"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 20,
+      "tongueTipY": 62,
+      "tongueBodyX": 25,
+      "tongueBodyY": 18,
+      "jawOpen": 16,
+      "lipRound": 5,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      280,
+      2250,
+      2900
+    ]
+  },
+  {
+    "id": "ih",
+    "accent": "us",
+    "ipa": "/ɪ/",
+    "label": "Short I",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "front",
+    "vowelCoord": {
+      "x": 24,
+      "y": 27
+    },
+    "confusableWith": "iy",
+    "anchorWord": "ship",
+    "anchorIpa": "/ʃɪp/",
+    "anchorZh": "船",
+    "shortDesc": "放松短促的次高前元音",
+    "articulationSteps": [
+      "嘴唇与面部肌肉完全放松，不要刻意咧嘴",
+      "舌面比 /iː/ 明显更低、略微靠后，下颌微降",
+      "短促干脆地从喉咙送出声音"
+    ],
+    "cnTrap": "中文没有这个松元音，很多人只是把汉语“衣”缩短来发，结果仍像 /iː/（把 ship 读成 sheep）。记住：彻底放松嘴角！",
+    "graphemes": [
+      {
+        "pattern": "i",
+        "frequency": "core",
+        "examples": [
+          "ship",
+          "sit",
+          "live",
+          "bit"
+        ]
+      },
+      {
+        "pattern": "y",
+        "frequency": "common",
+        "examples": [
+          "gym",
+          "myth",
+          "system"
+        ]
+      },
+      {
+        "pattern": "ui",
+        "frequency": "rare",
+        "examples": [
+          "build",
+          "guilt"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 26,
+      "tongueTipY": 66,
+      "tongueBodyX": 33,
+      "tongueBodyY": 34,
+      "jawOpen": 30,
+      "lipRound": 20,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      400,
+      1950,
+      2550
+    ]
+  },
+  {
+    "id": "eh",
+    "accent": "us",
+    "ipa": "/ɛ/",
+    "label": "Short E",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "front",
+    "vowelCoord": {
+      "x": 24,
+      "y": 60
+    },
+    "confusableWith": "ae",
+    "anchorWord": "bed",
+    "anchorIpa": "/bɛd/",
+    "anchorZh": "床",
+    "shortDesc": "自然张口的中低前元音",
+    "articulationSteps": [
+      "上下齿自然分开约一指宽，嘴唇自然放松",
+      "舌尖轻抵下齿背，舌前部处于中等偏低高度",
+      "声音短促清晰，不滑动"
+    ],
+    "cnTrap": "与 /æ/ 极易混淆（bed vs bad）：发 /ɛ/ 时口腔只需张开约一指，不要像 /æ/ 那样刻意压低舌根、拉大下巴。",
+    "graphemes": [
+      {
+        "pattern": "e",
+        "frequency": "core",
+        "examples": [
+          "bed",
+          "pen",
+          "met",
+          "red"
+        ]
+      },
+      {
+        "pattern": "ea",
+        "frequency": "common",
+        "examples": [
+          "bread",
+          "head",
+          "sweat"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 24,
+      "tongueTipY": 70,
+      "tongueBodyX": 34,
+      "tongueBodyY": 56,
+      "jawOpen": 50,
+      "lipRound": 15,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      550,
+      1770,
+      2490
+    ]
+  },
+  {
+    "id": "ae",
+    "accent": "us",
+    "ipa": "/æ/",
+    "label": "Short A",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "front",
+    "vowelCoord": {
+      "x": 26,
+      "y": 86
+    },
+    "confusableWith": "eh",
+    "anchorWord": "bad",
+    "anchorIpa": "/bæd/",
+    "anchorZh": "坏的",
+    "shortDesc": "大开口压舌的梅花音",
+    "articulationSteps": [
+      "下颌明显下沉张大（约两指宽），同时嘴角向两侧略微牵拉",
+      "舌尖抵住下齿背，舌前部用力向下压平",
+      "美音中常略带饱满响亮的口腔共鸣"
+    ],
+    "cnTrap": "国内常把 /æ/ 念得嘴张不够大（退化成 /ɛ/，导致 bad 和 bed 不分），或者张嘴太大且舌位太靠后（退化成汉语“啊”）。",
+    "graphemes": [
+      {
+        "pattern": "a",
+        "frequency": "core",
+        "examples": [
+          "bad",
+          "cat",
+          "man",
+          "pan",
+          "flash"
+        ]
+      },
+      {
+        "pattern": "au",
+        "frequency": "rare",
+        "examples": [
+          "laugh",
+          "aunt"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 22,
+      "tongueTipY": 78,
+      "tongueBodyX": 36,
+      "tongueBodyY": 80,
+      "jawOpen": 82,
+      "lipRound": 8,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      690,
+      1660,
+      2490
+    ]
+  },
+  {
+    "id": "uw",
+    "accent": "us",
+    "ipa": "/uː/",
+    "label": "Long OO",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "back",
+    "vowelCoord": {
+      "x": 88,
+      "y": 12
+    },
+    "confusableWith": "uh",
+    "anchorWord": "fool",
+    "anchorIpa": "/fuːl/",
+    "anchorZh": "傻瓜",
+    "shortDesc": "紧缩圆唇的高后元音",
+    "articulationSteps": [
+      "双唇用力向前撅起并收紧成小圆孔（像吹蜡烛）",
+      "舌后部明显抬高靠近软腭，肌肉保持紧绷",
+      "声带震动，音长饱满稳定"
+    ],
+    "cnTrap": "与 /ʊ/ 混淆的根源在嘴唇懒得收紧：发 /uː/ 必须把嘴唇真正收小前突，而不是松垮地发出模糊的“乌”。",
+    "graphemes": [
+      {
+        "pattern": "oo",
+        "frequency": "core",
+        "examples": [
+          "fool",
+          "food",
+          "pool",
+          "moon"
+        ]
+      },
+      {
+        "pattern": "u_e / u",
+        "frequency": "core",
+        "examples": [
+          "rule",
+          "flu",
+          "tune"
+        ]
+      },
+      {
+        "pattern": "ew / ue",
+        "frequency": "common",
+        "examples": [
+          "new",
+          "blue",
+          "crew"
+        ]
+      },
+      {
+        "pattern": "ou",
+        "frequency": "rare",
+        "examples": [
+          "soup",
+          "group"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 46,
+      "tongueTipY": 70,
+      "tongueBodyX": 78,
+      "tongueBodyY": 20,
+      "jawOpen": 18,
+      "lipRound": 95,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      310,
+      870,
+      2250
+    ]
+  },
+  {
+    "id": "uh",
+    "accent": "us",
+    "ipa": "/ʊ/",
+    "label": "Short OO",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "back",
+    "vowelCoord": {
+      "x": 74,
+      "y": 29
+    },
+    "confusableWith": "uw",
+    "anchorWord": "full",
+    "anchorIpa": "/fʊl/",
+    "anchorZh": "满的",
+    "shortDesc": "松弛微圆的次高后元音",
+    "articulationSteps": [
+      "双唇自然放松微微聚拢，不要像 /uː/ 那样用力撅嘴",
+      "舌后部位置比 /uː/ 略低更靠中，口腔更放松",
+      "短促输出，听感介于松散的“乌”与“呃”之间"
+    ],
+    "cnTrap": "容易误用汉语“乌”替代（把 full 读成 fool、pull 读成 pool、good 拖长）。关键是缩短且放松双唇！",
+    "graphemes": [
+      {
+        "pattern": "oo",
+        "frequency": "core",
+        "examples": [
+          "book",
+          "good",
+          "look",
+          "foot"
+        ]
+      },
+      {
+        "pattern": "u",
+        "frequency": "core",
+        "examples": [
+          "full",
+          "pull",
+          "push",
+          "put"
+        ]
+      },
+      {
+        "pattern": "oul",
+        "frequency": "common",
+        "examples": [
+          "could",
+          "would",
+          "should"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 42,
+      "tongueTipY": 68,
+      "tongueBodyX": 68,
+      "tongueBodyY": 36,
+      "jawOpen": 32,
+      "lipRound": 55,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      450,
+      1030,
+      2380
+    ]
+  },
+  {
+    "id": "aa",
+    "accent": "us",
+    "ipa": "/ɑː/",
+    "label": "Short O (US)",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "back",
+    "vowelCoord": {
+      "x": 76,
+      "y": 88
+    },
+    "confusableWith": "ao",
+    "anchorWord": "cot",
+    "anchorIpa": "/kɑːt/",
+    "anchorZh": "行军床",
+    "shortDesc": "大开口不圆唇的低后元音",
+    "articulationSteps": [
+      "下颌垂直张大（像看牙医时张嘴说“啊”）",
+      "双唇保持完全自然不收圆，舌身整体向后下压平",
+      "声音深沉开阔，从口腔后部发出"
+    ],
+    "cnTrap": "学过英式音标的同学常把美音 hot / box / cot 发成圆唇的 /ɒ/；标准美音中字母 o 的短音通常是张大嘴、不圆唇的 /ɑː/。",
+    "graphemes": [
+      {
+        "pattern": "o",
+        "frequency": "core",
+        "examples": [
+          "cot",
+          "hot",
+          "not",
+          "stop",
+          "box"
+        ]
+      },
+      {
+        "pattern": "a",
+        "frequency": "common",
+        "examples": [
+          "father",
+          "calm",
+          "palm"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 44,
+      "tongueTipY": 82,
+      "tongueBodyX": 74,
+      "tongueBodyY": 84,
+      "jawOpen": 88,
+      "lipRound": 12,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      710,
+      1100,
+      2540
+    ]
+  },
+  {
+    "id": "ao",
+    "accent": "us",
+    "ipa": "/ɔː/",
+    "label": "AW Sound",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 1,
+    "place": "back",
+    "vowelCoord": {
+      "x": 88,
+      "y": 62
+    },
+    "confusableWith": "aa",
+    "anchorWord": "caught",
+    "anchorIpa": "/kɔːt/",
+    "anchorZh": "抓住(过去式)",
+    "shortDesc": "圆唇深沉的中低后元音",
+    "articulationSteps": [
+      "下颌打开到中等偏大，双唇明显向前收成椭圆形",
+      "舌后部后缩且略高于 /ɑː/，喉咙后部空间打开",
+      "发出圆润深沉的长元音"
+    ],
+    "cnTrap": "常把 law / walk / caught 念成汉语的“奥”或“哦”（发成了双元音 /oʊ/）。注意全程嘴唇保持固定圆型，不要滑动闭合！",
+    "graphemes": [
+      {
+        "pattern": "aw / au",
+        "frequency": "core",
+        "examples": [
+          "law",
+          "saw",
+          "caught",
+          "cause"
+        ]
+      },
+      {
+        "pattern": "al / all",
+        "frequency": "core",
+        "examples": [
+          "walk",
+          "talk",
+          "call",
+          "ball"
+        ]
+      },
+      {
+        "pattern": "ough",
+        "frequency": "common",
+        "examples": [
+          "thought",
+          "bought",
+          "brought"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 48,
+      "tongueTipY": 76,
+      "tongueBodyX": 80,
+      "tongueBodyY": 60,
+      "jawOpen": 64,
+      "lipRound": 76,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      590,
+      880,
+      2540
+    ]
+  },
+  {
+    "id": "ah",
+    "accent": "us",
+    "ipa": "/ʌ/",
+    "label": "Short U",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 2,
+    "place": "central",
+    "vowelCoord": {
+      "x": 54,
+      "y": 66
+    },
+    "confusableWith": "aa",
+    "anchorWord": "cup",
+    "anchorIpa": "/kʌp/",
+    "anchorZh": "杯子",
+    "shortDesc": "短促有力的重读央元音",
+    "articulationSteps": [
+      "口腔与双唇自然放松，微微张开",
+      "舌头平放在口腔中央偏后略低处",
+      "腹部轻送气流，短促清晰发声"
+    ],
+    "cnTrap": "容易发成口张太大的“啊”，实际比 /ɑː/ 嘴小得多、更短促。",
+    "graphemes": [
+      {
+        "pattern": "u",
+        "frequency": "core",
+        "examples": [
+          "cup",
+          "bus",
+          "sun",
+          "luck"
+        ]
+      },
+      {
+        "pattern": "o",
+        "frequency": "common",
+        "examples": [
+          "love",
+          "come",
+          "son"
+        ]
+      },
+      {
+        "pattern": "ou",
+        "frequency": "common",
+        "examples": [
+          "touch",
+          "young"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 72,
+      "tongueBodyX": 54,
+      "tongueBodyY": 64,
+      "jawOpen": 52,
+      "lipRound": 15,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      640,
+      1190,
+      2390
+    ]
+  },
+  {
+    "id": "schwa",
+    "accent": "us",
+    "ipa": "/ə/",
+    "label": "Schwa",
+    "group": "vowel_monophthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 6,
+    "place": "central",
+    "vowelCoord": {
+      "x": 52,
+      "y": 48
+    },
+    "confusableWith": "ah",
+    "anchorWord": "about",
+    "anchorIpa": "/əˈbaʊt/",
+    "anchorZh": "关于",
+    "shortDesc": "英语最高频的懒人弱读音",
+    "articulationSteps": [
+      "嘴唇、舌头、下颌全部处于最省力的静止放松态",
+      "不要刻意做任何口型，极轻极短地吐出一个模糊弱音",
+      "只出现在非重读音节中，衬托主重音的响亮"
+    ],
+    "cnTrap": "中国学生最容易忽略的音！习惯按字母表把 a/e/i/o/u 全念饱满，导致失去英语强弱节奏。",
+    "graphemes": [
+      {
+        "pattern": "a / e / i / o / u",
+        "frequency": "core",
+        "examples": [
+          "about",
+          "taken",
+          "pencil",
+          "memory",
+          "supply"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 66,
+      "tongueBodyX": 52,
+      "tongueBodyY": 50,
+      "jawOpen": 34,
+      "lipRound": 20,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      500,
+      1500,
+      2500
+    ]
+  },
+  {
+    "id": "ey",
+    "accent": "us",
+    "ipa": "/eɪ/",
+    "label": "Long A",
+    "group": "vowel_diphthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 3,
+    "place": "front",
+    "vowelCoord": {
+      "x": 14,
+      "y": 42
+    },
+    "confusableWith": "eh",
+    "anchorWord": "cake",
+    "anchorIpa": "/keɪk/",
+    "anchorZh": "蛋糕",
+    "shortDesc": "从 /e/ 滑向 /ɪ/ 的长 A 音",
+    "articulationSteps": [
+      "起点舌位在中前部，嘴角微展",
+      "发音过程中下颌略微收拢，舌面向上滑向 /ɪ/",
+      "保证有清晰的滑动过程，而非单一短元音"
+    ],
+    "cnTrap": "容易丢掉收尾的 /ɪ/ 滑动，导致 late 听起来像 let。",
+    "graphemes": [
+      {
+        "pattern": "a_e",
+        "frequency": "core",
+        "examples": [
+          "cake",
+          "make",
+          "late"
+        ]
+      },
+      {
+        "pattern": "ai / ay",
+        "frequency": "core",
+        "examples": [
+          "rain",
+          "day",
+          "play"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 22,
+      "tongueTipY": 64,
+      "tongueBodyX": 28,
+      "tongueBodyY": 38,
+      "jawOpen": 36,
+      "lipRound": 10,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      460,
+      2000,
+      2650
+    ]
+  },
+  {
+    "id": "ay",
+    "accent": "us",
+    "ipa": "/aɪ/",
+    "label": "Long I",
+    "group": "vowel_diphthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 3,
+    "place": "front",
+    "vowelCoord": {
+      "x": 40,
+      "y": 80
+    },
+    "anchorWord": "bike",
+    "anchorIpa": "/baɪk/",
+    "anchorZh": "自行车",
+    "shortDesc": "大开口滑向高前位的双元音",
+    "articulationSteps": [
+      "下颌充分张开起音于低元音 /a/",
+      "舌前部迅速向上抬起滑向 /ɪ/",
+      "前响后轻，滑动饱满流畅"
+    ],
+    "cnTrap": "口腔张度不够会导致听感发扁；美音在清辅音前（如 night）滑动较快。",
+    "graphemes": [
+      {
+        "pattern": "i_e",
+        "frequency": "core",
+        "examples": [
+          "bike",
+          "time",
+          "line"
+        ]
+      },
+      {
+        "pattern": "igh",
+        "frequency": "core",
+        "examples": [
+          "light",
+          "night",
+          "high"
+        ]
+      },
+      {
+        "pattern": "y / ie",
+        "frequency": "common",
+        "examples": [
+          "sky",
+          "pie"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 28,
+      "tongueTipY": 76,
+      "tongueBodyX": 46,
+      "tongueBodyY": 74,
+      "jawOpen": 74,
+      "lipRound": 10,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      680,
+      1400,
+      2500
+    ]
+  },
+  {
+    "id": "oy",
+    "accent": "us",
+    "ipa": "/ɔɪ/",
+    "label": "OI / OY",
+    "group": "vowel_diphthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 4,
+    "place": "back",
+    "vowelCoord": {
+      "x": 64,
+      "y": 56
+    },
+    "anchorWord": "boy",
+    "anchorIpa": "/bɔɪ/",
+    "anchorZh": "男孩",
+    "shortDesc": "圆唇后位滑向前高位的双元音",
+    "articulationSteps": [
+      "双唇先收圆发出 /ɔ/",
+      "随即嘴角向两侧展开，舌面迅速前移滑向 /ɪ/",
+      "注意圆唇到展唇的动态切换"
+    ],
+    "cnTrap": "收尾不要发成过重的汉语“衣”，轻滑到松元音 /ɪ/ 即可。",
+    "graphemes": [
+      {
+        "pattern": "oi",
+        "frequency": "core",
+        "examples": [
+          "coin",
+          "voice",
+          "point"
+        ]
+      },
+      {
+        "pattern": "oy",
+        "frequency": "core",
+        "examples": [
+          "boy",
+          "toy",
+          "enjoy"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 70,
+      "tongueBodyX": 68,
+      "tongueBodyY": 54,
+      "jawOpen": 52,
+      "lipRound": 68,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      540,
+      1100,
+      2450
+    ]
+  },
+  {
+    "id": "ow",
+    "accent": "us",
+    "ipa": "/oʊ/",
+    "label": "Long O",
+    "group": "vowel_diphthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 3,
+    "place": "back",
+    "vowelCoord": {
+      "x": 86,
+      "y": 42
+    },
+    "confusableWith": "ao",
+    "anchorWord": "go",
+    "anchorIpa": "/ɡoʊ/",
+    "anchorZh": "去",
+    "shortDesc": "由中圆唇收紧为小圆唇的 O 音",
+    "articulationSteps": [
+      "双唇中等收圆起音于 /o/",
+      "发音尾声双唇进一步向前收小成 /ʊ/",
+      "全过程保持圆唇动态收束"
+    ],
+    "cnTrap": "常错发成汉语单韵母“欧”或静止的“喔”，忘了尾声收紧嘴唇导致不够地道。",
+    "graphemes": [
+      {
+        "pattern": "o_e",
+        "frequency": "core",
+        "examples": [
+          "home",
+          "note",
+          "stone"
+        ]
+      },
+      {
+        "pattern": "oa / ow",
+        "frequency": "core",
+        "examples": [
+          "boat",
+          "road",
+          "snow"
+        ]
+      },
+      {
+        "pattern": "o",
+        "frequency": "common",
+        "examples": [
+          "go",
+          "open"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 46,
+      "tongueTipY": 70,
+      "tongueBodyX": 76,
+      "tongueBodyY": 44,
+      "jawOpen": 42,
+      "lipRound": 82,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      480,
+      960,
+      2400
+    ]
+  },
+  {
+    "id": "aw",
+    "accent": "us",
+    "ipa": "/aʊ/",
+    "label": "OU / OW",
+    "group": "vowel_diphthong",
+    "isVowel": true,
+    "voiced": true,
+    "world": 4,
+    "place": "back",
+    "vowelCoord": {
+      "x": 60,
+      "y": 80
+    },
+    "anchorWord": "now",
+    "anchorIpa": "/naʊ/",
+    "anchorZh": "现在",
+    "shortDesc": "大开口滑向圆唇后位的双元音",
+    "articulationSteps": [
+      "下颌大张起音于饱满的低元音 /a/",
+      "迅速向前收圆双唇滑向 /ʊ/",
+      "口腔由极开到极圆的变化要明显"
+    ],
+    "cnTrap": "起音嘴张得不够大或收尾嘴唇没收圆，会让 house 听起来含糊发闷。",
+    "graphemes": [
+      {
+        "pattern": "ou",
+        "frequency": "core",
+        "examples": [
+          "house",
+          "sound",
+          "cloud"
+        ]
+      },
+      {
+        "pattern": "ow",
+        "frequency": "core",
+        "examples": [
+          "now",
+          "down",
+          "brown"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 78,
+      "tongueBodyX": 58,
+      "tongueBodyY": 76,
+      "jawOpen": 74,
+      "lipRound": 42,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      690,
+      1180,
+      2450
+    ]
+  },
+  {
+    "id": "er",
+    "accent": "us",
+    "ipa": "/ɝː/",
+    "label": "Stressed ER",
+    "group": "vowel_r_controlled",
+    "isVowel": true,
+    "voiced": true,
+    "world": 4,
+    "place": "central",
+    "vowelCoord": {
+      "x": 46,
+      "y": 36
+    },
+    "anchorWord": "bird",
+    "anchorIpa": "/bɝːd/",
+    "anchorZh": "鸟",
+    "shortDesc": "美音标志性重读卷舌央元音",
+    "articulationSteps": [
+      "双唇略微向前收拢呈微方形",
+      "舌中部向上拱起、舌尖悬空向后轻卷（不碰上颚）",
+      "舌两侧轻触上排臼齿，发出浑厚共鸣的卷舌音"
+    ],
+    "cnTrap": "切忌用普通话儿化音把舌尖死卷顶住上颚，美音卷舌更靠舌体后缩微拱。",
+    "graphemes": [
+      {
+        "pattern": "ir / ur / er",
+        "frequency": "core",
+        "examples": [
+          "bird",
+          "turn",
+          "her"
+        ]
+      },
+      {
+        "pattern": "wor / ear",
+        "frequency": "common",
+        "examples": [
+          "work",
+          "learn"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 52,
+      "tongueTipY": 42,
+      "tongueBodyX": 54,
+      "tongueBodyY": 44,
+      "jawOpen": 34,
+      "lipRound": 48,
+      "retroflex": true,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      480,
+      1340,
+      1680
+    ]
+  },
+  {
+    "id": "axr",
+    "accent": "us",
+    "ipa": "/ɚ/",
+    "label": "Unstressed ER",
+    "group": "vowel_r_controlled",
+    "isVowel": true,
+    "voiced": true,
+    "world": 4,
+    "place": "central",
+    "vowelCoord": {
+      "x": 56,
+      "y": 40
+    },
+    "confusableWith": "er",
+    "anchorWord": "teacher",
+    "anchorIpa": "/ˈtiːtʃɚ/",
+    "anchorZh": "老师",
+    "shortDesc": "词尾轻短的弱读卷舌音",
+    "articulationSteps": [
+      "口型比 /ɝː/ 更放松省力",
+      "舌体轻轻后缩带出轻微 r 化色彩",
+      "短促轻带而过，不要重读词尾 -er"
+    ],
+    "cnTrap": "词尾 -er / -or / -ar 容易读得过重过长，破坏前面主重音的突出感。",
+    "graphemes": [
+      {
+        "pattern": "er / or / ar",
+        "frequency": "core",
+        "examples": [
+          "teacher",
+          "doctor",
+          "dollar"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 48,
+      "tongueTipY": 50,
+      "tongueBodyX": 54,
+      "tongueBodyY": 50,
+      "jawOpen": 28,
+      "lipRound": 35,
+      "retroflex": true,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      490,
+      1380,
+      1750
+    ]
+  },
+  {
+    "id": "ar",
+    "accent": "us",
+    "ipa": "/ɑr/",
+    "label": "AR Sound",
+    "group": "vowel_r_controlled",
+    "isVowel": true,
+    "voiced": true,
+    "world": 4,
+    "place": "back",
+    "vowelCoord": {
+      "x": 68,
+      "y": 74
+    },
+    "anchorWord": "car",
+    "anchorIpa": "/kɑr/",
+    "anchorZh": "汽车",
+    "shortDesc": "大开口 /ɑ/ 衔接美式卷舌",
+    "articulationSteps": [
+      "先张口发出开阔的 /ɑ/",
+      "随即舌体后缩微卷过渡到美式 /ɹ/",
+      "保持顺滑过渡，不生硬断开"
+    ],
+    "cnTrap": "受英音影响容易漏掉末尾的卷舌，或卷得过于僵硬。",
+    "graphemes": [
+      {
+        "pattern": "ar",
+        "frequency": "core",
+        "examples": [
+          "car",
+          "star",
+          "park",
+          "hard"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 54,
+      "tongueTipY": 60,
+      "tongueBodyX": 70,
+      "tongueBodyY": 70,
+      "jawOpen": 68,
+      "lipRound": 28,
+      "retroflex": true,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      650,
+      1150,
+      1850
+    ]
+  },
+  {
+    "id": "or",
+    "accent": "us",
+    "ipa": "/ɔr/",
+    "label": "OR Sound",
+    "group": "vowel_r_controlled",
+    "isVowel": true,
+    "voiced": true,
+    "world": 4,
+    "place": "back",
+    "vowelCoord": {
+      "x": 78,
+      "y": 52
+    },
+    "anchorWord": "fork",
+    "anchorIpa": "/fɔrk/",
+    "anchorZh": "叉子",
+    "shortDesc": "圆唇 /ɔ/ 衔接美式卷舌",
+    "articulationSteps": [
+      "双唇收圆起音于 /ɔ/",
+      "保持圆唇同时舌体后缩卷起衔接 /ɹ/",
+      "声音圆润饱满"
+    ],
+    "cnTrap": "不要漏掉唇部收圆，否则容易与 /ɑr/（far vs for）混听。",
+    "graphemes": [
+      {
+        "pattern": "or / ore",
+        "frequency": "core",
+        "examples": [
+          "fork",
+          "more",
+          "store"
+        ]
+      },
+      {
+        "pattern": "oar / our",
+        "frequency": "common",
+        "examples": [
+          "board",
+          "four"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 54,
+      "tongueTipY": 52,
+      "tongueBodyX": 76,
+      "tongueBodyY": 54,
+      "jawOpen": 50,
+      "lipRound": 72,
+      "retroflex": true,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      540,
+      950,
+      1800
+    ]
+  },
+  {
+    "id": "air",
+    "accent": "us",
+    "ipa": "/ɛr/",
+    "label": "AIR / ARE",
+    "group": "vowel_r_controlled",
+    "isVowel": true,
+    "voiced": true,
+    "world": 4,
+    "place": "front",
+    "vowelCoord": {
+      "x": 34,
+      "y": 52
+    },
+    "anchorWord": "care",
+    "anchorIpa": "/kɛr/",
+    "anchorZh": "关心",
+    "shortDesc": "前元音 /ɛ/ 衔接美式卷舌",
+    "articulationSteps": [
+      "自然微张起音于 /ɛ/",
+      "舌体平滑后缩卷起过渡到 /ɹ/",
+      "避免拉扯成双音节"
+    ],
+    "cnTrap": "容易拆成“爱-尔”两个音节，美音里是一气呵成的单音节。",
+    "graphemes": [
+      {
+        "pattern": "air / are",
+        "frequency": "core",
+        "examples": [
+          "hair",
+          "chair",
+          "care",
+          "share"
+        ]
+      },
+      {
+        "pattern": "ear / ere",
+        "frequency": "common",
+        "examples": [
+          "bear",
+          "where",
+          "there"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 46,
+      "tongueTipY": 56,
+      "tongueBodyX": 42,
+      "tongueBodyY": 52,
+      "jawOpen": 46,
+      "lipRound": 24,
+      "retroflex": true,
+      "voiced": true,
+      "airflow": "vowel"
+    },
+    "formants": [
+      520,
+      1650,
+      1900
+    ]
+  },
+  {
+    "id": "p",
+    "accent": "us",
+    "ipa": "/p/",
+    "label": "Voiceless P",
+    "group": "consonant_plosive",
+    "isVowel": false,
+    "voiced": false,
+    "world": 2,
+    "place": "bilabial",
+    "consonantCoord": {
+      "col": 0,
+      "row": 0
+    },
+    "confusableWith": "b",
+    "anchorWord": "pen",
+    "anchorIpa": "/pɛn/",
+    "anchorZh": "钢笔",
+    "shortDesc": "双唇清爆破音（纯送气，无声带震动）",
+    "articulationSteps": [
+      "双唇紧闭蓄积口腔气压",
+      "突然松开双唇爆发出一股清脆气流",
+      "声带完全不震动，严禁尾随 /ə/ 拖音"
+    ],
+    "cnTrap": "拼读时常误发成汉语拼音“坡(pō)”，在词尾（如 map）也不要多余加出“额”音。",
+    "graphemes": [
+      {
+        "pattern": "p / pp",
+        "frequency": "core",
+        "examples": [
+          "pen",
+          "map",
+          "happy"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 34,
+      "tongueTipY": 66,
+      "tongueBodyX": 50,
+      "tongueBodyY": 56,
+      "jawOpen": 8,
+      "lipRound": 25,
+      "lipContact": "bilabial",
+      "voiced": false,
+      "airflow": "plosive"
+    }
+  },
+  {
+    "id": "b",
+    "accent": "us",
+    "ipa": "/b/",
+    "label": "Voiced B",
+    "group": "consonant_plosive",
+    "isVowel": false,
+    "voiced": true,
+    "world": 2,
+    "place": "bilabial",
+    "consonantCoord": {
+      "col": 0,
+      "row": 0
+    },
+    "confusableWith": "p",
+    "anchorWord": "bat",
+    "anchorIpa": "/bæt/",
+    "anchorZh": "蝙蝠",
+    "shortDesc": "双唇浊爆破音（声带震动）",
+    "articulationSteps": [
+      "双唇闭合蓄力，口型与 /p/ 完全一致",
+      "冲开双唇瞬间声带明显震动（手摸喉结可感到震感）",
+      "气流比 /p/ 弱得多，干脆收束"
+    ],
+    "cnTrap": "汉语拼音 b 是不送气清音而非真正浊音；英语 /b/ 需要真声带震动。",
+    "graphemes": [
+      {
+        "pattern": "b / bb",
+        "frequency": "core",
+        "examples": [
+          "bat",
+          "bed",
+          "rabbit"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 34,
+      "tongueTipY": 66,
+      "tongueBodyX": 50,
+      "tongueBodyY": 56,
+      "jawOpen": 8,
+      "lipRound": 25,
+      "lipContact": "bilabial",
+      "voiced": true,
+      "airflow": "plosive"
+    }
+  },
+  {
+    "id": "t",
+    "accent": "us",
+    "ipa": "/t/",
+    "label": "Voiceless T",
+    "group": "consonant_plosive",
+    "isVowel": false,
+    "voiced": false,
+    "world": 2,
+    "place": "alveolar",
+    "consonantCoord": {
+      "col": 3,
+      "row": 0
+    },
+    "confusableWith": "d",
+    "anchorWord": "top",
+    "anchorIpa": "/tɑːp/",
+    "anchorZh": "顶部",
+    "shortDesc": "齿龈清爆破音",
+    "articulationSteps": [
+      "舌尖紧抵上齿龈（上牙后的小凸起）阻断气流",
+      "迅速弹开舌尖释放清脆爆破气流",
+      "声带不震动，词尾不拖元音"
+    ],
+    "cnTrap": "美音中两元音之间的非重读 t（如 water / better）常闪音化近似轻快的 /d/。",
+    "graphemes": [
+      {
+        "pattern": "t / tt",
+        "frequency": "core",
+        "examples": [
+          "top",
+          "cat",
+          "better"
+        ]
+      },
+      {
+        "pattern": "-ed",
+        "frequency": "common",
+        "examples": [
+          "walked",
+          "stopped"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 22,
+      "tongueTipY": 22,
+      "tongueBodyX": 46,
+      "tongueBodyY": 48,
+      "jawOpen": 22,
+      "lipRound": 15,
+      "voiced": false,
+      "airflow": "plosive"
+    }
+  },
+  {
+    "id": "d",
+    "accent": "us",
+    "ipa": "/d/",
+    "label": "Voiced D",
+    "group": "consonant_plosive",
+    "isVowel": false,
+    "voiced": true,
+    "world": 2,
+    "place": "alveolar",
+    "consonantCoord": {
+      "col": 3,
+      "row": 0
+    },
+    "confusableWith": "t",
+    "anchorWord": "dog",
+    "anchorIpa": "/dɔːɡ/",
+    "anchorZh": "狗",
+    "shortDesc": "齿龈浊爆破音",
+    "articulationSteps": [
+      "舌尖抵住上齿龈，与 /t/ 位置相同",
+      "释放气流时同步开启声带震动",
+      "词尾的 /d/ 会让前面的元音显著拉长"
+    ],
+    "cnTrap": "词尾浊辅音容易清化导致 bad 听起来像 bat：牢记词尾浊辅音要拉长前面的元音！",
+    "graphemes": [
+      {
+        "pattern": "d / dd",
+        "frequency": "core",
+        "examples": [
+          "dog",
+          "bad",
+          "middle"
+        ]
+      },
+      {
+        "pattern": "-ed",
+        "frequency": "common",
+        "examples": [
+          "played",
+          "loved"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 22,
+      "tongueTipY": 22,
+      "tongueBodyX": 46,
+      "tongueBodyY": 48,
+      "jawOpen": 22,
+      "lipRound": 15,
+      "voiced": true,
+      "airflow": "plosive"
+    }
+  },
+  {
+    "id": "k",
+    "accent": "us",
+    "ipa": "/k/",
+    "label": "Voiceless K",
+    "group": "consonant_plosive",
+    "isVowel": false,
+    "voiced": false,
+    "world": 2,
+    "place": "velar",
+    "consonantCoord": {
+      "col": 6,
+      "row": 0
+    },
+    "confusableWith": "g",
+    "anchorWord": "cat",
+    "anchorIpa": "/kæt/",
+    "anchorZh": "猫",
+    "shortDesc": "软腭清爆破音",
+    "articulationSteps": [
+      "舌后部抬高紧贴软腭阻断气流",
+      "突然下降舌后部送出清脆爆破音",
+      "声带不震动"
+    ],
+    "cnTrap": "词尾 /k/（如 book / back）常被多余加上“克”的元音尾音。",
+    "graphemes": [
+      {
+        "pattern": "c / k / ck",
+        "frequency": "core",
+        "examples": [
+          "cat",
+          "keep",
+          "back"
+        ]
+      },
+      {
+        "pattern": "ch / qu",
+        "frequency": "common",
+        "examples": [
+          "school",
+          "queen"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 66,
+      "tongueBodyX": 74,
+      "tongueBodyY": 16,
+      "jawOpen": 28,
+      "lipRound": 15,
+      "voiced": false,
+      "airflow": "plosive"
+    }
+  },
+  {
+    "id": "g",
+    "accent": "us",
+    "ipa": "/ɡ/",
+    "label": "Voiced G",
+    "group": "consonant_plosive",
+    "isVowel": false,
+    "voiced": true,
+    "world": 2,
+    "place": "velar",
+    "consonantCoord": {
+      "col": 6,
+      "row": 0
+    },
+    "confusableWith": "k",
+    "anchorWord": "go",
+    "anchorIpa": "/ɡoʊ/",
+    "anchorZh": "去",
+    "shortDesc": "软腭浊爆破音",
+    "articulationSteps": [
+      "舌后部贴紧软腭，位置与 /k/ 相同",
+      "释放瞬间震动声带",
+      "气流柔和干脆"
+    ],
+    "cnTrap": "词尾如 bag 切勿念成“掰格”，短促轻震收尾即可。",
+    "graphemes": [
+      {
+        "pattern": "g / gg / gu",
+        "frequency": "core",
+        "examples": [
+          "go",
+          "bag",
+          "guess"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 66,
+      "tongueBodyX": 74,
+      "tongueBodyY": 16,
+      "jawOpen": 28,
+      "lipRound": 15,
+      "voiced": true,
+      "airflow": "plosive"
+    }
+  },
+  {
+    "id": "f",
+    "accent": "us",
+    "ipa": "/f/",
+    "label": "Voiceless F",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": false,
+    "world": 2,
+    "place": "labiodental",
+    "consonantCoord": {
+      "col": 1,
+      "row": 1
+    },
+    "confusableWith": "v",
+    "anchorWord": "fan",
+    "anchorIpa": "/fæn/",
+    "anchorZh": "风扇",
+    "shortDesc": "上齿轻触下唇的清摩擦音",
+    "articulationSteps": [
+      "上排门牙轻轻搭在下嘴唇内缘",
+      "气流从唇齿缝隙持续吹出摩擦声",
+      "声带完全不震动"
+    ],
+    "cnTrap": "注意不要用双唇吹气，必须清晰完成“上齿轻触下唇”。",
+    "graphemes": [
+      {
+        "pattern": "f / ff",
+        "frequency": "core",
+        "examples": [
+          "fan",
+          "leaf",
+          "off"
+        ]
+      },
+      {
+        "pattern": "ph / gh",
+        "frequency": "common",
+        "examples": [
+          "phone",
+          "laugh"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 34,
+      "tongueTipY": 66,
+      "tongueBodyX": 50,
+      "tongueBodyY": 56,
+      "jawOpen": 16,
+      "lipRound": 15,
+      "lipContact": "labiodental",
+      "voiced": false,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "v",
+    "accent": "us",
+    "ipa": "/v/",
+    "label": "Voiced V",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": true,
+    "world": 1,
+    "place": "labiodental",
+    "consonantCoord": {
+      "col": 1,
+      "row": 1
+    },
+    "confusableWith": "w",
+    "anchorWord": "vine",
+    "anchorIpa": "/vaɪn/",
+    "anchorZh": "藤蔓",
+    "shortDesc": "唇齿震动的浊摩擦音",
+    "articulationSteps": [
+      "上排门牙清晰轻咬下唇内缘（与 /f/ 口腔动作完全相同）",
+      "开启声带震动，同时气流从唇齿缝挤出，下唇能感到微微发麻",
+      "绝对不要把双唇撅圆"
+    ],
+    "cnTrap": "中文普通话没有 /v/，绝大多数学习者会不自觉用 /w/ 代替（把 very 念成 wery、vine 念成 wine）。记住：**先咬下唇再发声**！",
+    "graphemes": [
+      {
+        "pattern": "v / ve",
+        "frequency": "core",
+        "examples": [
+          "vine",
+          "vest",
+          "very",
+          "live",
+          "love"
+        ]
+      },
+      {
+        "pattern": "f",
+        "frequency": "rare",
+        "examples": [
+          "of"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 34,
+      "tongueTipY": 66,
+      "tongueBodyX": 50,
+      "tongueBodyY": 56,
+      "jawOpen": 16,
+      "lipRound": 12,
+      "lipContact": "labiodental",
+      "voiced": true,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "th_unvoiced",
+    "accent": "us",
+    "ipa": "/θ/",
+    "label": "Voiceless TH",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": false,
+    "world": 1,
+    "place": "dental",
+    "consonantCoord": {
+      "col": 2,
+      "row": 1
+    },
+    "confusableWith": "s",
+    "anchorWord": "think",
+    "anchorIpa": "/θɪŋk/",
+    "anchorZh": "思考",
+    "shortDesc": "轻咬舌尖的清齿间摩擦音",
+    "articulationSteps": [
+      "把舌尖轻轻伸出约 2–3 毫米，轻放在上下门牙之间（别咬死）",
+      "让气流柔和地从舌尖与上齿的缝隙吹出，像轻吹羽毛",
+      "全程声带不震动，发完立刻将舌尖抽回接下一个音"
+    ],
+    "cnTrap": "全中国最高频的发音坑：舌头懒得伸出来就退化成 /s/（think → sink、thank → sank、mouth → mouse）。宁可初期夸张露舌尖，绝不偷懒缩回牙后！",
+    "graphemes": [
+      {
+        "pattern": "th",
+        "frequency": "core",
+        "examples": [
+          "think",
+          "thank",
+          "thin",
+          "bath",
+          "math"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 4,
+      "tongueTipY": 42,
+      "tongueBodyX": 34,
+      "tongueBodyY": 52,
+      "jawOpen": 18,
+      "lipRound": 10,
+      "dentalContact": true,
+      "voiced": false,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "th_voiced",
+    "accent": "us",
+    "ipa": "/ð/",
+    "label": "Voiced TH",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": true,
+    "world": 1,
+    "place": "dental",
+    "consonantCoord": {
+      "col": 2,
+      "row": 1
+    },
+    "confusableWith": "z",
+    "anchorWord": "breathe",
+    "anchorIpa": "/briːð/",
+    "anchorZh": "呼吸",
+    "shortDesc": "轻咬舌尖带震动的浊齿间音",
+    "articulationSteps": [
+      "舌尖轻放在上下门牙之间，位置与 /θ/ 完全一致",
+      "开启声带震动，同时送出柔和气流，舌尖会感到明显的震动发麻",
+      "最常见于功能词（the, this, that, they）与词中/词尾"
+    ],
+    "cnTrap": "常被替换成 /z/ 或 /d/（把 they 念成 zey/dey、breathe 念成 breeze）。手摸喉咙确认震动 + 照镜子确认看见舌尖！",
+    "graphemes": [
+      {
+        "pattern": "th",
+        "frequency": "core",
+        "examples": [
+          "this",
+          "that",
+          "they",
+          "mother",
+          "weather"
+        ]
+      },
+      {
+        "pattern": "the",
+        "frequency": "common",
+        "examples": [
+          "breathe",
+          "bathe",
+          "clothe"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 4,
+      "tongueTipY": 42,
+      "tongueBodyX": 34,
+      "tongueBodyY": 52,
+      "jawOpen": 18,
+      "lipRound": 10,
+      "dentalContact": true,
+      "voiced": true,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "s",
+    "accent": "us",
+    "ipa": "/s/",
+    "label": "Voiceless S",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": false,
+    "world": 1,
+    "place": "alveolar",
+    "consonantCoord": {
+      "col": 3,
+      "row": 1
+    },
+    "confusableWith": "th_unvoiced",
+    "anchorWord": "sink",
+    "anchorIpa": "/sɪŋk/",
+    "anchorZh": "下沉 / 水槽",
+    "shortDesc": "舌尖藏于牙后的清嘶嘶音",
+    "articulationSteps": [
+      "上下齿自然靠拢，舌尖绝对藏在牙后、靠近上齿龈（不触碰牙齿）",
+      "舌尖与齿龈间留出极细窄沟槽，送出尖锐集中的“嘶”气流",
+      "声带不震动"
+    ],
+    "cnTrap": "单独发 /s/ 不难，难在与 /θ/ 连续切换（如 sixth, this thing），需要刻意训练舌尖在“牙后”与“齿间”的精准位移。",
+    "graphemes": [
+      {
+        "pattern": "s / ss",
+        "frequency": "core",
+        "examples": [
+          "sink",
+          "sun",
+          "pass",
+          "bus"
+        ]
+      },
+      {
+        "pattern": "c (前于 e/i/y)",
+        "frequency": "core",
+        "examples": [
+          "city",
+          "cent",
+          "face"
+        ]
+      },
+      {
+        "pattern": "ce / se",
+        "frequency": "common",
+        "examples": [
+          "nice",
+          "house"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 20,
+      "tongueTipY": 30,
+      "tongueBodyX": 42,
+      "tongueBodyY": 46,
+      "jawOpen": 14,
+      "lipRound": 8,
+      "voiced": false,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "z",
+    "accent": "us",
+    "ipa": "/z/",
+    "label": "Voiced Z",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": true,
+    "world": 1,
+    "place": "alveolar",
+    "consonantCoord": {
+      "col": 3,
+      "row": 1
+    },
+    "confusableWith": "th_voiced",
+    "anchorWord": "breeze",
+    "anchorIpa": "/briːz/",
+    "anchorZh": "微风",
+    "shortDesc": "舌尖藏于牙后的浊嗡嗡音",
+    "articulationSteps": [
+      "舌尖藏在上齿龈后方，口型与 /s/ 完全一致（绝不伸出牙齿）",
+      "开启声带震动，发出如蜜蜂飞舞般的持续“嗡嗡”摩擦声",
+      "大量复数/三单词尾 -s 实际都发 /z/（如 dogs, plays, is）"
+    ],
+    "cnTrap": "不仅容易和 /ð/ 混淆，中国学生更常忽略英语中高频的词尾浊化（把 is, his, eyes 全部清化成 /s/）。",
+    "graphemes": [
+      {
+        "pattern": "z / zz / ze",
+        "frequency": "core",
+        "examples": [
+          "zoo",
+          "buzz",
+          "breeze",
+          "prize"
+        ]
+      },
+      {
+        "pattern": "s / se",
+        "frequency": "core",
+        "examples": [
+          "is",
+          "rose",
+          "close",
+          "dogs"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 20,
+      "tongueTipY": 30,
+      "tongueBodyX": 42,
+      "tongueBodyY": 46,
+      "jawOpen": 14,
+      "lipRound": 8,
+      "voiced": true,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "sh",
+    "accent": "us",
+    "ipa": "/ʃ/",
+    "label": "SH Sound",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": false,
+    "world": 5,
+    "place": "postalveolar",
+    "consonantCoord": {
+      "col": 4,
+      "row": 1
+    },
+    "confusableWith": "zh",
+    "anchorWord": "she",
+    "anchorIpa": "/ʃiː/",
+    "anchorZh": "她",
+    "shortDesc": "圆唇宽气流的清嘘声",
+    "articulationSteps": [
+      "双唇明显向前微撅呈方形圆口（像让人安静时的“嘘”）",
+      "舌叶抬起靠近齿龈后部，舌尖不要卷起",
+      "声带不震动，送出宽厚柔和的摩擦气流"
+    ],
+    "cnTrap": "不要用汉语卷舌音 sh 替代，英语 /ʃ/ 靠双唇前突和舌叶平抬，舌尖并不后卷。",
+    "graphemes": [
+      {
+        "pattern": "sh",
+        "frequency": "core",
+        "examples": [
+          "sheep",
+          "ship",
+          "wish"
+        ]
+      },
+      {
+        "pattern": "ti / ci / si",
+        "frequency": "core",
+        "examples": [
+          "nation",
+          "special",
+          "mission"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 30,
+      "tongueTipY": 30,
+      "tongueBodyX": 44,
+      "tongueBodyY": 36,
+      "jawOpen": 18,
+      "lipRound": 65,
+      "voiced": false,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "zh",
+    "accent": "us",
+    "ipa": "/ʒ/",
+    "label": "ZH Sound",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": true,
+    "world": 5,
+    "place": "postalveolar",
+    "consonantCoord": {
+      "col": 4,
+      "row": 1
+    },
+    "confusableWith": "sh",
+    "anchorWord": "vision",
+    "anchorIpa": "/ˈvɪʒən/",
+    "anchorZh": "视力 / 愿景",
+    "shortDesc": "圆唇宽气流的浊摩擦音",
+    "articulationSteps": [
+      "口型与 /ʃ/ 完全一致，双唇前突",
+      "开启声带震动，气流持续摩擦",
+      "常出现在词中 -sion / -sure 组合里"
+    ],
+    "cnTrap": "容易误发成汉语卷舌 r（把 usually 念成“油若里”），保持舌尖放平、双唇前撅即可。",
+    "graphemes": [
+      {
+        "pattern": "si / su",
+        "frequency": "core",
+        "examples": [
+          "vision",
+          "decision",
+          "measure",
+          "usually"
+        ]
+      },
+      {
+        "pattern": "ge",
+        "frequency": "rare",
+        "examples": [
+          "garage",
+          "beige"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 30,
+      "tongueTipY": 30,
+      "tongueBodyX": 44,
+      "tongueBodyY": 36,
+      "jawOpen": 18,
+      "lipRound": 65,
+      "voiced": true,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "h",
+    "accent": "us",
+    "ipa": "/h/",
+    "label": "H Sound",
+    "group": "consonant_fricative",
+    "isVowel": false,
+    "voiced": false,
+    "world": 2,
+    "place": "glottal",
+    "consonantCoord": {
+      "col": 7,
+      "row": 1
+    },
+    "anchorWord": "hat",
+    "anchorIpa": "/hæt/",
+    "anchorZh": "帽子",
+    "shortDesc": "声门轻呼气的清擦音",
+    "articulationSteps": [
+      "口腔提前摆好后面元音的口型",
+      "从喉咙深处轻轻哈出一口气（像冬天往镜片哈气）",
+      "不要让舌根摩擦软腭发出粗重“喝”声"
+    ],
+    "cnTrap": "汉语拼音 h 是舌根擦音（摩擦感太强），英语 /h/ 是更轻盈的纯声门呼气。",
+    "graphemes": [
+      {
+        "pattern": "h",
+        "frequency": "core",
+        "examples": [
+          "hat",
+          "home",
+          "happy"
+        ]
+      },
+      {
+        "pattern": "wh",
+        "frequency": "common",
+        "examples": [
+          "who",
+          "whole"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 66,
+      "tongueBodyX": 54,
+      "tongueBodyY": 56,
+      "jawOpen": 36,
+      "lipRound": 15,
+      "voiced": false,
+      "airflow": "fricative"
+    }
+  },
+  {
+    "id": "ch",
+    "accent": "us",
+    "ipa": "/tʃ/",
+    "label": "CH Sound",
+    "group": "consonant_affricate",
+    "isVowel": false,
+    "voiced": false,
+    "world": 5,
+    "place": "postalveolar",
+    "consonantCoord": {
+      "col": 4,
+      "row": 2
+    },
+    "confusableWith": "jh",
+    "anchorWord": "chair",
+    "anchorIpa": "/tʃɛr/",
+    "anchorZh": "椅子",
+    "shortDesc": "清破擦音（/t/ + /ʃ/ 瞬间合一）",
+    "articulationSteps": [
+      "双唇前突，舌尖/舌叶紧贴齿龈后部阻断气流",
+      "爆破释放为 /ʃ/ 摩擦气流",
+      "声带不震动"
+    ],
+    "cnTrap": "词尾 /tʃ/（如 watch / much）不要加多余元音，也不要把舌尖过度后卷成汉语“吃”。",
+    "graphemes": [
+      {
+        "pattern": "ch / tch",
+        "frequency": "core",
+        "examples": [
+          "chair",
+          "much",
+          "watch"
+        ]
+      },
+      {
+        "pattern": "tu",
+        "frequency": "common",
+        "examples": [
+          "nature",
+          "future"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 28,
+      "tongueTipY": 22,
+      "tongueBodyX": 44,
+      "tongueBodyY": 36,
+      "jawOpen": 16,
+      "lipRound": 62,
+      "voiced": false,
+      "airflow": "affricate"
+    }
+  },
+  {
+    "id": "jh",
+    "accent": "us",
+    "ipa": "/dʒ/",
+    "label": "J / Soft G",
+    "group": "consonant_affricate",
+    "isVowel": false,
+    "voiced": true,
+    "world": 5,
+    "place": "postalveolar",
+    "consonantCoord": {
+      "col": 4,
+      "row": 2
+    },
+    "confusableWith": "ch",
+    "anchorWord": "jump",
+    "anchorIpa": "/dʒʌmp/",
+    "anchorZh": "跳跃",
+    "shortDesc": "浊破擦音（/d/ + /ʒ/ 瞬间合一）",
+    "articulationSteps": [
+      "双唇微撅，口腔阻塞位置与 /tʃ/ 相同",
+      "释放爆破摩擦瞬间声带强力震动",
+      "避免退化成汉语拼音 j（过扁）或 zh（过卷）"
+    ],
+    "cnTrap": "词尾 -ge / -dge（如 page / bridge）容易漏震动清化成 /tʃ/。",
+    "graphemes": [
+      {
+        "pattern": "j",
+        "frequency": "core",
+        "examples": [
+          "jump",
+          "job",
+          "joy"
+        ]
+      },
+      {
+        "pattern": "g / ge / dge",
+        "frequency": "core",
+        "examples": [
+          "gym",
+          "page",
+          "bridge"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 28,
+      "tongueTipY": 22,
+      "tongueBodyX": 44,
+      "tongueBodyY": 36,
+      "jawOpen": 16,
+      "lipRound": 62,
+      "voiced": true,
+      "airflow": "affricate"
+    }
+  },
+  {
+    "id": "m",
+    "accent": "us",
+    "ipa": "/m/",
+    "label": "M Sound",
+    "group": "consonant_nasal",
+    "isVowel": false,
+    "voiced": true,
+    "world": 2,
+    "place": "bilabial",
+    "consonantCoord": {
+      "col": 0,
+      "row": 3
+    },
+    "anchorWord": "map",
+    "anchorIpa": "/mæp/",
+    "anchorZh": "地图",
+    "shortDesc": "双唇闭合的鼻腔共鸣音",
+    "articulationSteps": [
+      "双唇自然紧闭堵住口腔出口",
+      "软腭下垂打开鼻腔通道，声带震动让声音从鼻腔流出",
+      "词尾的 /m/（如 time, home）一定要闭紧双唇！"
+    ],
+    "cnTrap": "极容易在词尾偷懒不闭嘴（把 time 念成 tin、home 念成 ho）。收尾必须闭唇哼出鼻音！",
+    "graphemes": [
+      {
+        "pattern": "m / mm",
+        "frequency": "core",
+        "examples": [
+          "map",
+          "time",
+          "summer"
+        ]
+      },
+      {
+        "pattern": "mb / mn",
+        "frequency": "common",
+        "examples": [
+          "thumb",
+          "autumn"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 36,
+      "tongueTipY": 66,
+      "tongueBodyX": 50,
+      "tongueBodyY": 56,
+      "jawOpen": 6,
+      "lipRound": 20,
+      "lipContact": "bilabial",
+      "velumOpen": true,
+      "voiced": true,
+      "airflow": "nasal"
+    }
+  },
+  {
+    "id": "n",
+    "accent": "us",
+    "ipa": "/n/",
+    "label": "N Sound",
+    "group": "consonant_nasal",
+    "isVowel": false,
+    "voiced": true,
+    "world": 2,
+    "place": "alveolar",
+    "consonantCoord": {
+      "col": 3,
+      "row": 3
+    },
+    "confusableWith": "ng",
+    "anchorWord": "net",
+    "anchorIpa": "/nɛt/",
+    "anchorZh": "网",
+    "shortDesc": "舌尖抵上齿龈的前鼻音",
+    "articulationSteps": [
+      "舌尖紧贴上齿龈封住口腔气流",
+      "声音通过鼻腔共鸣传出",
+      "词尾 /n/ 舌尖必须顶到位，别含糊带过"
+    ],
+    "cnTrap": "南方母语者常与 /l/ 混淆（night/light），以及词尾 /n/ 与 /ŋ/（sin/sing）不分。",
+    "graphemes": [
+      {
+        "pattern": "n / nn",
+        "frequency": "core",
+        "examples": [
+          "net",
+          "sun",
+          "dinner"
+        ]
+      },
+      {
+        "pattern": "kn / gn",
+        "frequency": "common",
+        "examples": [
+          "knight",
+          "know",
+          "sign"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 22,
+      "tongueTipY": 22,
+      "tongueBodyX": 46,
+      "tongueBodyY": 48,
+      "jawOpen": 22,
+      "lipRound": 14,
+      "velumOpen": true,
+      "voiced": true,
+      "airflow": "nasal"
+    }
+  },
+  {
+    "id": "ng",
+    "accent": "us",
+    "ipa": "/ŋ/",
+    "label": "NG Sound",
+    "group": "consonant_nasal",
+    "isVowel": false,
+    "voiced": true,
+    "world": 5,
+    "place": "velar",
+    "consonantCoord": {
+      "col": 6,
+      "row": 3
+    },
+    "confusableWith": "n",
+    "anchorWord": "sing",
+    "anchorIpa": "/sɪŋ/",
+    "anchorZh": "唱歌",
+    "shortDesc": "舌后部贴软腭的后鼻音",
+    "articulationSteps": [
+      "舌尖放松平放于下齿后，舌后部高抬紧贴软腭",
+      "声音完全从鼻腔深处共鸣传出",
+      "注意词尾 -ng 只发 /ŋ/，不要额外爆破出 /ɡ/（sing ≠ sing-g）"
+    ],
+    "cnTrap": "常错把词尾 -ng 念成前鼻音 /n/（thing → thin），或额外蹦出“格”音。",
+    "graphemes": [
+      {
+        "pattern": "ng",
+        "frequency": "core",
+        "examples": [
+          "sing",
+          "king",
+          "long",
+          "doing"
+        ]
+      },
+      {
+        "pattern": "n (前于 k/c)",
+        "frequency": "core",
+        "examples": [
+          "think",
+          "sink",
+          "bank"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 38,
+      "tongueTipY": 68,
+      "tongueBodyX": 74,
+      "tongueBodyY": 16,
+      "jawOpen": 28,
+      "lipRound": 15,
+      "velumOpen": true,
+      "voiced": true,
+      "airflow": "nasal"
+    }
+  },
+  {
+    "id": "l",
+    "accent": "us",
+    "ipa": "/l/",
+    "label": "L Sound",
+    "group": "consonant_approximant",
+    "isVowel": false,
+    "voiced": true,
+    "world": 1,
+    "place": "alveolar",
+    "consonantCoord": {
+      "col": 3,
+      "row": 4
+    },
+    "confusableWith": "r",
+    "anchorWord": "light",
+    "anchorIpa": "/laɪt/",
+    "anchorZh": "光 / 轻的",
+    "shortDesc": "舌尖抵齿龈的边音（含清晰 L 与暗 L）",
+    "articulationSteps": [
+      "舌尖稳稳顶住上齿龈（上排门牙正后方的凸起）",
+      "声带震动，气流从舌头两侧绕出",
+      "词尾的 Dark L（如 cool, full）舌后部略微抬高带出浑厚感，舌尖依然上抬！"
+    ],
+    "cnTrap": "两大痛点：1) 词首与 /ɹ/ 混淆（light/right）；2) 词尾 Dark L 直接丢掉或发成“欧”（把 feel 念成 fio、world 漏掉 l）。",
+    "graphemes": [
+      {
+        "pattern": "l / ll",
+        "frequency": "core",
+        "examples": [
+          "light",
+          "lead",
+          "feel",
+          "full",
+          "call"
+        ]
+      },
+      {
+        "pattern": "-le",
+        "frequency": "common",
+        "examples": [
+          "table",
+          "apple",
+          "little"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 20,
+      "tongueTipY": 22,
+      "tongueBodyX": 52,
+      "tongueBodyY": 58,
+      "jawOpen": 30,
+      "lipRound": 18,
+      "voiced": true,
+      "airflow": "approximant"
+    }
+  },
+  {
+    "id": "r",
+    "accent": "us",
+    "ipa": "/ɹ/",
+    "label": "American R",
+    "group": "consonant_approximant",
+    "isVowel": false,
+    "voiced": true,
+    "world": 1,
+    "place": "postalveolar",
+    "consonantCoord": {
+      "col": 4,
+      "row": 4
+    },
+    "confusableWith": "l",
+    "anchorWord": "right",
+    "anchorIpa": "/ɹaɪt/",
+    "anchorZh": "右边 / 正确",
+    "shortDesc": "双唇微撅、舌尖悬空后缩的美式 R",
+    "articulationSteps": [
+      "双唇自然向前微微收圆突起（像准备亲吻，这是美音 R 浑厚的关键）",
+      "舌体整体向后微缩、舌尖悬空略微上翘——绝不碰触口腔顶部任何位置！",
+      "声带震动，气流顺畅通过舌面中央"
+    ],
+    "cnTrap": "切忌用汉语拼音 r（带明显摩擦声）替代，也不要让舌尖碰到齿龈变成 /l/（right vs light）。记住口诀：**撅嘴 + 舌悬空**！",
+    "graphemes": [
+      {
+        "pattern": "r / rr",
+        "frequency": "core",
+        "examples": [
+          "right",
+          "read",
+          "red",
+          "carry"
+        ]
+      },
+      {
+        "pattern": "wr",
+        "frequency": "common",
+        "examples": [
+          "write",
+          "wrong",
+          "wrap"
+        ]
+      },
+      {
+        "pattern": "rh",
+        "frequency": "rare",
+        "examples": [
+          "rhythm",
+          "rhyme"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 48,
+      "tongueTipY": 38,
+      "tongueBodyX": 56,
+      "tongueBodyY": 42,
+      "jawOpen": 28,
+      "lipRound": 62,
+      "retroflex": true,
+      "voiced": true,
+      "airflow": "approximant"
+    }
+  },
+  {
+    "id": "w",
+    "accent": "us",
+    "ipa": "/w/",
+    "label": "W Sound",
+    "group": "consonant_approximant",
+    "isVowel": false,
+    "voiced": true,
+    "world": 1,
+    "place": "bilabial",
+    "consonantCoord": {
+      "col": 0,
+      "row": 4
+    },
+    "confusableWith": "v",
+    "anchorWord": "wine",
+    "anchorIpa": "/waɪn/",
+    "anchorZh": "葡萄酒",
+    "shortDesc": "双唇紧收小圆孔的半元音",
+    "articulationSteps": [
+      "双唇用力向前撅起收成极小圆孔（上下牙齿完全不碰嘴唇！）",
+      "舌后部抬高靠近软腭，声带震动",
+      "迅速滑开嘴唇衔接后面的元音"
+    ],
+    "cnTrap": "常与 /v/ 串台，甚至出现“过度矫正”把 we / water 咬下唇念成 ve / vater！严格区分：**W 撅圆唇不碰牙，V 咬下唇不撅嘴**。",
+    "graphemes": [
+      {
+        "pattern": "w",
+        "frequency": "core",
+        "examples": [
+          "wine",
+          "west",
+          "water",
+          "we"
+        ]
+      },
+      {
+        "pattern": "wh",
+        "frequency": "core",
+        "examples": [
+          "what",
+          "when",
+          "white"
+        ]
+      },
+      {
+        "pattern": "u (在 q/g 后)",
+        "frequency": "common",
+        "examples": [
+          "quick",
+          "language"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 46,
+      "tongueTipY": 68,
+      "tongueBodyX": 78,
+      "tongueBodyY": 22,
+      "jawOpen": 16,
+      "lipRound": 96,
+      "voiced": true,
+      "airflow": "approximant"
+    }
+  },
+  {
+    "id": "y",
+    "accent": "us",
+    "ipa": "/j/",
+    "label": "Y Sound",
+    "group": "consonant_approximant",
+    "isVowel": false,
+    "voiced": true,
+    "world": 2,
+    "place": "palatal",
+    "consonantCoord": {
+      "col": 5,
+      "row": 4
+    },
+    "anchorWord": "yes",
+    "anchorIpa": "/jɛs/",
+    "anchorZh": "是的",
+    "shortDesc": "舌前高拱滑开的硬腭近音",
+    "articulationSteps": [
+      "嘴角微展，舌前部高抬靠近硬腭（类似 /iː/ 的起始位置）",
+      "声带震动，瞬间滑向后续元音",
+      "常隐身于字母 u 的长音 /juː/ 中（如 use, music）"
+    ],
+    "cnTrap": "遇到 year / ear、yet / jet 时要保证起音清晰的舌面抬升，不要漏掉 /j/。",
+    "graphemes": [
+      {
+        "pattern": "y",
+        "frequency": "core",
+        "examples": [
+          "yes",
+          "you",
+          "year",
+          "yellow"
+        ]
+      },
+      {
+        "pattern": "u / ew / eu",
+        "frequency": "common",
+        "examples": [
+          "use",
+          "music",
+          "few"
+        ]
+      }
+    ],
+    "pose": {
+      "tongueTipX": 24,
+      "tongueTipY": 58,
+      "tongueBodyX": 34,
+      "tongueBodyY": 18,
+      "jawOpen": 20,
+      "lipRound": 8,
+      "voiced": true,
+      "airflow": "approximant"
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "name": "Phono44 Open English Phonetics, Phonics & Connected Speech Dataset",
+  "version": "1.2.0",
+  "accents": [
+    "en-US (General American)",
+    "en-GB (Received Pronunciation)"
+  ],
+  "license": "MIT",
+  "generatedAt": "2026-12-09T10:27:15.423Z",
+  "stats": {
+    "totalPhonemes": 44,
+    "vowels": 20,
+    "consonants": 24,
+    "world1Phonemes": 16,
+    "coveredPhonemesInWords": 44,
+    "totalRules": 108,
+    "totalWords": 132,
+    "multiSyllableWords": 35,
+    "minimalPairGroups": 16,
+    "minimalPairItems": 64,
+    "nonsenseWords": 30,
+    "connectedSpeechPhrases": 24,
+    "decodableStories": 6,
+    "storySentences": 24,
+    "ukPhonemeOverrides": 10,
+    "ukWordDiffs": 42
+  },
+  "files": [
+    "data/phonemes-us.json",
+    "data/rules-us.json",
+    "data/words-us.json",
+    "data/minimal-pairs-us.json",
+    "data/nonsense-words-us.json",
+    "data/accent-diffs-uk.json",
+    "data/connected-speech-us.json",
+    "data/stories-bilingual.json"
+  ]
+}

@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "sheeb",
+    "word": "sheeb",
+    "accent": "us",
+    "ipa": "/ʃiːb/",
+    "applePhon": "S1IYb",
+    "world": 1,
+    "syllables": [
+      "sheeb"
+    ],
+    "segments": [
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "组合 sh",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ee",
+        "phonemeId": "iy",
+        "ruleLabel": "长元音 ee",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/ʃɪb/",
+      "/tʃiːb/",
+      "/siːb/"
+    ],
+    "audioFile": "/audio/us/nonsense/sheeb.mp3",
+    "decodeExplain": "sh 发 /ʃ/，ee 稳定发长紧元音 /iː/，词尾浊音 b 发 /b/。"
+  },
+  {
+    "id": "shib",
+    "word": "shib",
+    "accent": "us",
+    "ipa": "/ʃɪb/",
+    "applePhon": "S1IHb",
+    "world": 1,
+    "syllables": [
+      "shib"
+    ],
+    "segments": [
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "组合 sh",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "闭音节短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/ʃiːb/",
+      "/ʃaɪb/",
+      "/tʃɪb/"
+    ],
+    "audioFile": "/audio/us/nonsense/shib.mp3",
+    "decodeExplain": "单个 i 夹在辅音闭音节内，发放松短音 /ɪ/。"
+  },
+  {
+    "id": "thip",
+    "word": "thip",
+    "accent": "us",
+    "ipa": "/θɪp/",
+    "applePhon": "T1IHp",
+    "world": 1,
+    "syllables": [
+      "thip"
+    ],
+    "segments": [
+      {
+        "grapheme": "th",
+        "phonemeId": "th_unvoiced",
+        "ruleLabel": "清齿间 th",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "闭音节短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/sɪp/",
+      "/θiːp/",
+      "/ðɪp/"
+    ],
+    "audioFile": "/audio/us/nonsense/thip.mp3",
+    "decodeExplain": "词首实词模式 th 发清齿间 /θ/，闭音节 i 发 /ɪ/。"
+  },
+  {
+    "id": "vash",
+    "word": "vash",
+    "accent": "us",
+    "ipa": "/væʃ/",
+    "applePhon": "v1AES",
+    "world": 1,
+    "syllables": [
+      "vash"
+    ],
+    "segments": [
+      {
+        "grapheme": "v",
+        "phonemeId": "v",
+        "ruleLabel": "咬下唇 v",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "闭音节梅花音 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "词尾 sh",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/wæʃ/",
+      "/vɛʃ/",
+      "/veɪʃ/"
+    ],
+    "audioFile": "/audio/us/nonsense/vash.mp3",
+    "decodeExplain": "v 咬下唇发 /v/，闭音节单字母 a 发大开口 /æ/。"
+  },
+  {
+    "id": "wesh",
+    "word": "wesh",
+    "accent": "us",
+    "ipa": "/wɛʃ/",
+    "applePhon": "w1EHS",
+    "world": 1,
+    "syllables": [
+      "wesh"
+    ],
+    "segments": [
+      {
+        "grapheme": "w",
+        "phonemeId": "w",
+        "ruleLabel": "圆唇 w",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "闭音节短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "词尾 sh",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/vɛʃ/",
+      "/wæʃ/",
+      "/wiːʃ/"
+    ],
+    "audioFile": "/audio/us/nonsense/wesh.mp3",
+    "decodeExplain": "w 圆唇发 /w/，闭音节单字母 e 发自然短音 /ɛ/。"
+  },
+  {
+    "id": "roop",
+    "word": "roop",
+    "accent": "us",
+    "ipa": "/ɹuːp/",
+    "applePhon": "r1UWp",
+    "world": 1,
+    "syllables": [
+      "roop"
+    ],
+    "segments": [
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式悬空 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oo",
+        "phonemeId": "uw",
+        "ruleLabel": "长元音 oo",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/luːp/",
+      "/ɹʊp/",
+      "/ɹoʊp/"
+    ],
+    "audioFile": "/audio/us/nonsense/roop.mp3",
+    "decodeExplain": "词首 r 撅嘴悬空发 /ɹ/，oo 在 p 前典型发紧圆长音 /uː/。"
+  },
+  {
+    "id": "brip",
+    "word": "brip",
+    "accent": "us",
+    "ipa": "/bɹɪp/",
+    "applePhon": "br1IHp",
+    "world": 2,
+    "syllables": [
+      "brip"
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "辅音丛 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "闭音节短 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/blɪp/",
+      "/bɹiːp/",
+      "/pɹɪp/"
+    ],
+    "audioFile": "/audio/us/nonsense/brip.mp3",
+    "decodeExplain": "辅音丛 br 紧连不加元音，闭音节 i 发 /ɪ/。"
+  },
+  {
+    "id": "crump",
+    "word": "crump",
+    "accent": "us",
+    "ipa": "/kɹʌmp/",
+    "applePhon": "kr1UXmp",
+    "world": 2,
+    "syllables": [
+      "crump"
+    ],
+    "segments": [
+      {
+        "grapheme": "c",
+        "phonemeId": "k",
+        "ruleLabel": "硬音 c",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "辅音丛 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "闭音节短 u",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/kɹuːmp/",
+      "/kɹʊmp/",
+      "/ɡɹʌmp/"
+    ],
+    "audioFile": "/audio/us/nonsense/crump.mp3",
+    "decodeExplain": "c 在辅音前发 /k/，闭音节短 u 发 /ʌ/，收尾 mp 闭唇轻爆。"
+  },
+  {
+    "id": "glast",
+    "word": "glast",
+    "accent": "us",
+    "ipa": "/ɡlæst/",
+    "applePhon": "gl1AEst",
+    "world": 2,
+    "syllables": [
+      "glast"
+    ],
+    "segments": [
+      {
+        "grapheme": "g",
+        "phonemeId": "g",
+        "ruleLabel": "硬音 g",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "美音闭音节梅花音",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/ɡɹæst/",
+      "/ɡlɛst/",
+      "/ɡleɪst/"
+    ],
+    "audioFile": "/audio/us/nonsense/glast.mp3",
+    "decodeExplain": "美音在 st 辅音丛前字母 a 仍保持地道梅花音 /æ/。"
+  },
+  {
+    "id": "plond",
+    "word": "plond",
+    "accent": "us",
+    "ipa": "/plɑːnd/",
+    "applePhon": "pl1AAnd",
+    "world": 2,
+    "syllables": [
+      "plond"
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "aa",
+        "ruleLabel": "美音短 o /ɑː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/ploʊnd/",
+      "/plʌnd/",
+      "/blɑːnd/"
+    ],
+    "audioFile": "/audio/us/nonsense/plond.mp3",
+    "decodeExplain": "美音闭音节短 o 发大开口不圆唇 /ɑː/。"
+  },
+  {
+    "id": "frent",
+    "word": "frent",
+    "accent": "us",
+    "ipa": "/fɹɛnt/",
+    "applePhon": "fr1EHnt",
+    "world": 2,
+    "syllables": [
+      "frent"
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "辅音丛 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "闭音节短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/fɹænt/",
+      "/fɹiːnt/",
+      "/flɛnt/"
+    ],
+    "audioFile": "/audio/us/nonsense/frent.mp3",
+    "decodeExplain": "闭音节 e 在 nt 前稳定发短音 /ɛ/。"
+  },
+  {
+    "id": "plake",
+    "word": "plake",
+    "accent": "us",
+    "ipa": "/pleɪk/",
+    "applePhon": "pl1EYk",
+    "world": 3,
+    "syllables": [
+      "plake"
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ey",
+        "ruleLabel": "Magic-E 长 a",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E 静音",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "distractorIpas": [
+      "/plæk/",
+      "/plɛk/",
+      "/pleɪkiː/"
+    ],
+    "audioFile": "/audio/us/nonsense/plake.mp3",
+    "decodeExplain": "典型 Magic-E（a_e）：末尾 e 静音并把前面 a 推成长双元音 /eɪ/。"
+  },
+  {
+    "id": "stright",
+    "word": "stright",
+    "accent": "us",
+    "ipa": "/stɹaɪt/",
+    "applePhon": "str1AYt",
+    "world": 3,
+    "syllables": [
+      "stright"
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "不送气 t",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "三辅音丛 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "igh",
+        "phonemeId": "ay",
+        "ruleLabel": "三字母长 i igh",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/stɹɪt/",
+      "/stɹiːt/",
+      "/stɹeɪt/"
+    ],
+    "audioFile": "/audio/us/nonsense/stright.mp3",
+    "decodeExplain": "三辅音丛 str + igh 发长 /aɪ/（gh 静音），和 bright / light 完全同构！"
+  },
+  {
+    "id": "spreek",
+    "word": "spreek",
+    "accent": "us",
+    "ipa": "/spɹiːk/",
+    "applePhon": "spr1IYk",
+    "world": 3,
+    "syllables": [
+      "spreek"
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "不送气 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "三辅音丛 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ee",
+        "phonemeId": "iy",
+        "ruleLabel": "长元音组合 ee",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/spɹɪk/",
+      "/spɹeɪk/",
+      "/splɪk/"
+    ],
+    "audioFile": "/audio/us/nonsense/spreek.mp3",
+    "decodeExplain": "三辅音丛 spr 一气呵成 + ee 稳定发长紧音 /iː/。"
+  },
+  {
+    "id": "droam",
+    "word": "droam",
+    "accent": "us",
+    "ipa": "/dɹoʊm/",
+    "applePhon": "dr1OWm",
+    "world": 3,
+    "syllables": [
+      "droam"
+    ],
+    "segments": [
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oa",
+        "phonemeId": "ow",
+        "ruleLabel": "词中 oa 发 /oʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "闭唇鼻音 m",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/dɹɔːm/",
+      "/dɹɑːm/",
+      "/dɹaʊm/"
+    ],
+    "audioFile": "/audio/us/nonsense/droam.mp3",
+    "decodeExplain": "词中元音战队 oa 稳定发动态收圆双元音 /oʊ/，词尾闭唇收 /m/。"
+  },
+  {
+    "id": "flube",
+    "word": "flube",
+    "accent": "us",
+    "ipa": "/fluːb/",
+    "applePhon": "fl1UWb",
+    "world": 3,
+    "syllables": [
+      "flube"
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "uw",
+        "ruleLabel": "Magic-E 长 u",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "Magic-E 静音",
+        "syllableIndex": 0,
+        "isSilent": true
+      }
+    ],
+    "distractorIpas": [
+      "/flʌb/",
+      "/flʊb/",
+      "/fljuːb/"
+    ],
+    "audioFile": "/audio/us/nonsense/flube.mp3",
+    "decodeExplain": "l 后的 Magic-E u_e 在美音中直接发紧圆长音 /uː/（不带 /j/）。"
+  },
+  {
+    "id": "blighten",
+    "word": "blighten",
+    "accent": "us",
+    "ipa": "/ˈblaɪtən/",
+    "applePhon": "bl1AYtAXn",
+    "world": 3,
+    "syllables": [
+      "bligh",
+      "ten"
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "igh",
+        "phonemeId": "ay",
+        "ruleLabel": "三字母长 i igh",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "schwa",
+        "ruleLabel": "词尾弱化 Schwa",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 1
+      }
+    ],
+    "distractorIpas": [
+      "/ˈblɪtən/",
+      "/ˈbleɪtən/",
+      "/ˈblɑːtən/"
+    ],
+    "audioFile": "/audio/us/nonsense/blighten.mp3",
+    "decodeExplain": "igh 发 /aɪ/（gh 静音），尾音节 -ten 弱化为 /tən/。"
+  },
+  {
+    "id": "flound",
+    "word": "flound",
+    "accent": "us",
+    "ipa": "/flaʊnd/",
+    "applePhon": "fl1AWnd",
+    "world": 4,
+    "syllables": [
+      "flound"
+    ],
+    "segments": [
+      {
+        "grapheme": "f",
+        "phonemeId": "f",
+        "ruleLabel": "清擦 f",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ou",
+        "phonemeId": "aw",
+        "ruleLabel": "词中双元音 ou",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/floʊnd/",
+      "/fluːnd/",
+      "/flʌnd/"
+    ],
+    "audioFile": "/audio/us/nonsense/flound.mp3",
+    "decodeExplain": "nd 前的 ou 典型发大开口滑圆双元音 /aʊ/（同 sound / found）。"
+  },
+  {
+    "id": "smerp",
+    "word": "smerp",
+    "accent": "us",
+    "ipa": "/smɝːp/",
+    "applePhon": "sm1UXrp",
+    "world": 4,
+    "syllables": [
+      "smerp"
+    ],
+    "segments": [
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "er",
+        "phonemeId": "er",
+        "ruleLabel": "重读 R 控 er /ɝː/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/smɛp/",
+      "/smɑrp/",
+      "/smɔrp/"
+    ],
+    "audioFile": "/audio/us/nonsense/smerp.mp3",
+    "decodeExplain": "单音节重读 er 恒发美式卷舌央元音 /ɝː/。"
+  },
+  {
+    "id": "glorst",
+    "word": "glorst",
+    "accent": "us",
+    "ipa": "/ɡlɔrst/",
+    "applePhon": "gl1AOrst",
+    "world": 4,
+    "syllables": [
+      "glorst"
+    ],
+    "segments": [
+      {
+        "grapheme": "g",
+        "phonemeId": "g",
+        "ruleLabel": "硬音 g",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "or",
+        "phonemeId": "or",
+        "ruleLabel": "圆唇 R 控 or /ɔr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "s",
+        "phonemeId": "s",
+        "ruleLabel": "清擦 s",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "t",
+        "phonemeId": "t",
+        "ruleLabel": "清爆破 t",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/ɡlɑrst/",
+      "/ɡlɝːst/",
+      "/ɡloʊst/"
+    ],
+    "audioFile": "/audio/us/nonsense/glorst.mp3",
+    "decodeExplain": "重读 or 发圆唇卷舌 /ɔr/（同 storm / sport）。"
+  },
+  {
+    "id": "broin",
+    "word": "broin",
+    "accent": "us",
+    "ipa": "/bɹɔɪn/",
+    "applePhon": "br1OYn",
+    "world": 4,
+    "syllables": [
+      "broin"
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oi",
+        "phonemeId": "oy",
+        "ruleLabel": "双元音 oi /ɔɪ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/bɹoʊn/",
+      "/bɹaɪn/",
+      "/bɹaʊn/"
+    ],
+    "audioFile": "/audio/us/nonsense/broin.mp3",
+    "decodeExplain": "词中双元音 oi 稳定发 /ɔɪ/（同 coin / join）。"
+  },
+  {
+    "id": "shair",
+    "word": "shair",
+    "accent": "us",
+    "ipa": "/ʃɛr/",
+    "applePhon": "S1EHr",
+    "world": 4,
+    "syllables": [
+      "shair"
+    ],
+    "segments": [
+      {
+        "grapheme": "sh",
+        "phonemeId": "sh",
+        "ruleLabel": "组合 sh",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "air",
+        "phonemeId": "air",
+        "ruleLabel": "R 控 air /ɛr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      }
+    ],
+    "distractorIpas": [
+      "/ʃiːr/",
+      "/ʃɑr/",
+      "/tʃɛr/"
+    ],
+    "audioFile": "/audio/us/nonsense/shair.mp3",
+    "decodeExplain": "air 组合稳定发美式卷舌 /ɛr/（同 chair / hair）。"
+  },
+  {
+    "id": "knarp",
+    "word": "knarp",
+    "accent": "us",
+    "ipa": "/nɑrp/",
+    "applePhon": "n1AArp",
+    "world": 5,
+    "syllables": [
+      "knarp"
+    ],
+    "segments": [
+      {
+        "grapheme": "kn",
+        "phonemeId": "n",
+        "ruleLabel": "静音 k 组合 kn",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ar",
+        "phonemeId": "ar",
+        "ruleLabel": "美式 R 控 ar /ɑr/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/knɑrp/",
+      "/nɔrp/",
+      "/nɝːp/"
+    ],
+    "audioFile": "/audio/us/nonsense/knarp.mp3",
+    "decodeExplain": "词首 kn 中 k 完全静音，ar 发大开口卷舌 /ɑr/。"
+  },
+  {
+    "id": "wroath",
+    "word": "wroath",
+    "accent": "us",
+    "ipa": "/ɹoʊθ/",
+    "applePhon": "r1OWT",
+    "world": 5,
+    "syllables": [
+      "wroath"
+    ],
+    "segments": [
+      {
+        "grapheme": "wr",
+        "phonemeId": "r",
+        "ruleLabel": "静音 w 组合 wr",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "oa",
+        "phonemeId": "ow",
+        "ruleLabel": "词中 oa 发 /oʊ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "th",
+        "phonemeId": "th_unvoiced",
+        "ruleLabel": "词尾清齿间 th",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/wɹoʊθ/",
+      "/ɹɔːθ/",
+      "/ɹoʊs/"
+    ],
+    "audioFile": "/audio/us/nonsense/wroath.mp3",
+    "decodeExplain": "词首 wr 中 w 静音只读 /ɹ/，oa 发 /oʊ/，词尾 th 清齿间收尾。"
+  },
+  {
+    "id": "phlink",
+    "word": "phlink",
+    "accent": "us",
+    "ipa": "/flɪŋk/",
+    "applePhon": "fl1IHNk",
+    "world": 5,
+    "syllables": [
+      "phlink"
+    ],
+    "segments": [
+      {
+        "grapheme": "ph",
+        "phonemeId": "f",
+        "ruleLabel": "组合 ph 发 /f/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "边音 l",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "i",
+        "phonemeId": "ih",
+        "ruleLabel": "短松 i",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "ng",
+        "ruleLabel": "k 前后鼻音 /ŋ/",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "k",
+        "phonemeId": "k",
+        "ruleLabel": "清爆破 k",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/plɪŋk/",
+      "/flɪnk/",
+      "/fliːŋk/"
+    ],
+    "audioFile": "/audio/us/nonsense/phlink.mp3",
+    "decodeExplain": "三重规则叠加：ph→/f/、闭音节 i→/ɪ/、k 前 n 同化为后鼻音 /ŋ/！"
+  },
+  {
+    "id": "chumb",
+    "word": "chumb",
+    "accent": "us",
+    "ipa": "/tʃʌm/",
+    "applePhon": "C1UXm",
+    "world": 5,
+    "syllables": [
+      "chumb"
+    ],
+    "segments": [
+      {
+        "grapheme": "ch",
+        "phonemeId": "ch",
+        "ruleLabel": "清破擦 ch",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "闭音节短 u",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "mb",
+        "phonemeId": "m",
+        "ruleLabel": "词尾静音 b 组合 mb",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/tʃʌmb/",
+      "/ʃʌm/",
+      "/tʃuːm/"
+    ],
+    "audioFile": "/audio/us/nonsense/chumb.mp3",
+    "decodeExplain": "词尾 mb 中 b 完全不发音，闭唇收尾 /m/（同 thumb）。"
+  },
+  {
+    "id": "jedge",
+    "word": "jedge",
+    "accent": "us",
+    "ipa": "/dʒɛdʒ/",
+    "applePhon": "J1EHJ",
+    "world": 5,
+    "syllables": [
+      "jedge"
+    ],
+    "segments": [
+      {
+        "grapheme": "j",
+        "phonemeId": "jh",
+        "ruleLabel": "浊破擦 j",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": "eh",
+        "ruleLabel": "闭音节短 e",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "dge",
+        "phonemeId": "jh",
+        "ruleLabel": "短元音后 dge 发 /dʒ/",
+        "syllableIndex": 0
+      }
+    ],
+    "distractorIpas": [
+      "/dʒiːdʒ/",
+      "/tʃɛtʃ/",
+      "/dʒɛdɡ/"
+    ],
+    "audioFile": "/audio/us/nonsense/jedge.mp3",
+    "decodeExplain": "短元音后用 dge 锁定短音并收浊破擦音 /dʒ/（同 edge / bridge）。"
+  },
+  {
+    "id": "chundle",
+    "word": "chundle",
+    "accent": "us",
+    "ipa": "/ˈtʃʌndəl/",
+    "applePhon": "C1UXndAXl",
+    "world": 6,
+    "syllables": [
+      "chun",
+      "dle"
+    ],
+    "segments": [
+      {
+        "grapheme": "ch",
+        "phonemeId": "ch",
+        "ruleLabel": "清破擦 ch",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "u",
+        "phonemeId": "ah",
+        "ruleLabel": "闭音节短 u",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "d",
+        "phonemeId": "d",
+        "ruleLabel": "浊爆破 d",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "辅音+le 暗音节",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "辅音+le 静音 e",
+        "syllableIndex": 1,
+        "isSilent": true
+      }
+    ],
+    "distractorIpas": [
+      "/ˈtʃuːndəl/",
+      "/ˈʃʌndəl/",
+      "/tʃʌnˈdiːl/"
+    ],
+    "audioFile": "/audio/us/nonsense/chundle.mp3",
+    "decodeExplain": "遇到词尾 dle 从倒数第三字母前切分：chun（闭音节重读）+ dle（弱读 /dəl/）。"
+  },
+  {
+    "id": "bantion",
+    "word": "bantion",
+    "accent": "us",
+    "ipa": "/ˈbænʃən/",
+    "applePhon": "b1AEnSAXn",
+    "world": 6,
+    "syllables": [
+      "ban",
+      "tion"
+    ],
+    "segments": [
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "-tion 前主重音 /æ/",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "ti",
+        "phonemeId": "sh",
+        "ruleLabel": "ti 读 /ʃ/",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "o",
+        "phonemeId": "schwa",
+        "ruleLabel": "弱化 Schwa",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "n",
+        "phonemeId": "n",
+        "ruleLabel": "前鼻音 n",
+        "syllableIndex": 1
+      }
+    ],
+    "distractorIpas": [
+      "/bænˈtaɪən/",
+      "/ˈbeɪnʃən/",
+      "/ˈbæntʃən/"
+    ],
+    "audioFile": "/audio/us/nonsense/bantion.mp3",
+    "decodeExplain": "-tion 恒读 /ʃən/ 且把主重音锁定在前面的闭音节 ban 上。"
+  },
+  {
+    "id": "pramble",
+    "word": "pramble",
+    "accent": "us",
+    "ipa": "/ˈpɹæmbəl/",
+    "applePhon": "pr1AEmbAXl",
+    "world": 6,
+    "syllables": [
+      "pram",
+      "ble"
+    ],
+    "segments": [
+      {
+        "grapheme": "p",
+        "phonemeId": "p",
+        "ruleLabel": "清爆破 p",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "r",
+        "phonemeId": "r",
+        "ruleLabel": "美式 R",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "a",
+        "phonemeId": "ae",
+        "ruleLabel": "主重音梅花音",
+        "syllableIndex": 0,
+        "isStressed": true
+      },
+      {
+        "grapheme": "m",
+        "phonemeId": "m",
+        "ruleLabel": "鼻音 m",
+        "syllableIndex": 0
+      },
+      {
+        "grapheme": "b",
+        "phonemeId": "b",
+        "ruleLabel": "浊爆破 b",
+        "syllableIndex": 1
+      },
+      {
+        "grapheme": "l",
+        "phonemeId": "l",
+        "ruleLabel": "辅音+le 音节",
+        "syllableIndex": 1,
+        "isSchwa": true
+      },
+      {
+        "grapheme": "e",
+        "phonemeId": null,
+        "ruleLabel": "辅音+le 静音 e",
+        "syllableIndex": 1,
+        "isSilent": true
+      }
+    ],
+    "distractorIpas": [
+      "/ˈpɹeɪmbəl/",
+      "/pɹæmˈbiːl/",
+      "/ˈplæmbəl/"
+    ],
+    "audioFile": "/audio/us/nonsense/pramble.mp3",
+    "decodeExplain": "倒数第三字母前切出 ble 音节，前闭音节 pram 稳稳发梅花音 /æ/。"
+  }
+]
