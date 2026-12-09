@@ -18,8 +18,11 @@ import {
   Upload,
   Sparkles,
   Share2,
+  MoreHorizontal,
+  ArrowDown,
 } from 'lucide-react';
 import { US_PHONEMES, PHONEME_MAP } from './data/phonemes.us';
+import { getDisplayPhonemeIpa } from './data/accentDiffs.uk';
 import { MINIMAL_PAIR_GROUPS } from './data/minimalPairs.us';
 import {
   computeAccuracy,
@@ -138,6 +141,7 @@ export function App() {
   const [duelGroupId, setDuelGroupId] = useState<string | null>(null);
   const [sfxOn, setSfxOn] = useState<boolean>(true);
   const [shareOpen, setShareOpen] = useState<boolean>(false);
+  const [toolsOpen, setToolsOpen] = useState<boolean>(false);
   const [toast, setToast] = useState<string | null>(null);
   const [themePref, setThemePref] = useState<ThemePreference>(() =>
     loadThemePreference(),
@@ -148,6 +152,53 @@ export function App() {
   const resolvedTheme = resolveTheme(themePref, systemPrefersDark);
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const toolsRef = useRef<HTMLDivElement | null>(null);
+  const inspectorRef = useRef<HTMLDivElement | null>(null);
+  const subNavRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    if (!toolsOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (toolsRef.current && !toolsRef.current.contains(e.target as Node)) {
+        setToolsOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setToolsOpen(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      document.removeEventListener('keydown', onKeyDown);
+    };
+  }, [toolsOpen]);
+
+  const scrollActiveSubTab = useCallback((nav: HTMLElement | null) => {
+    if (!nav) return;
+    const active = nav.querySelector<HTMLElement>('[aria-current="page"]');
+    if (!active) return;
+    const navRect = nav.getBoundingClientRect();
+    const activeRect = active.getBoundingClientRect();
+    const delta =
+      activeRect.left - navRect.left - (navRect.width - activeRect.width) / 2;
+    nav.scrollLeft = Math.max(0, nav.scrollLeft + delta);
+  }, []);
+
+  const attachSubNav = useCallback(
+    (el: HTMLElement | null) => {
+      subNavRef.current = el;
+      if (el) {
+        requestAnimationFrame(() => scrollActiveSubTab(el));
+      }
+    },
+    [scrollActiveSubTab],
+  );
+
+  useEffect(() => {
+    const raf = requestAnimationFrame(() => scrollActiveSubTab(subNavRef.current));
+    return () => cancelAnimationFrame(raf);
+  }, [primaryNav, arcadeSub, studioSub, scrollActiveSubTab]);
 
   useEffect(() => {
     applyThemeToDocument(themePref, systemPrefersDark);
@@ -452,23 +503,23 @@ export function App() {
         跳至主内容
       </a>
 
-      {/* 极简收口顶栏：仅 4 大主入口 */}
-      <header className="theme-header sticky top-0 z-30 border-b border-slate-800/80 backdrop-blur-md">
-        <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+      {/* 极简收口顶栏：桌面单行含主导航，移动端收口为 56px 单行顶栏 + 底部 4 Tab 栏 */}
+      <header className="theme-header-glass safe-top-header sticky top-0 z-30 border-b border-slate-800/80">
+        <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-2 px-3 py-2 sm:gap-3 sm:px-6 sm:py-2.5">
           {/* 品牌与口音双模切换 */}
-          <div className="flex items-center gap-2.5">
+          <div className="flex min-w-0 items-center gap-2 sm:gap-2.5">
             <img
               src={`${import.meta.env.BASE_URL}favicon.svg`}
               alt=""
-              className="theme-glow-brand h-9 w-9 rounded-xl"
+              className="theme-glow-brand h-8 w-8 shrink-0 rounded-xl sm:h-9 sm:w-9"
             />
-            <div>
-              <div className="flex items-center gap-2">
-                <h1 className="text-base font-bold tracking-tight text-slate-50">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <h1 className="hidden text-sm font-bold tracking-tight text-slate-50 min-[360px]:block sm:text-base">
                   Phono44
                 </h1>
                 <div
-                  className="inline-flex rounded-lg border border-slate-800 bg-slate-950 p-0.5 text-[11px]"
+                  className="inline-flex shrink-0 rounded-lg border border-slate-800 bg-slate-950 p-0.5 text-[11px]"
                   role="group"
                   aria-label="英语口音体系切换"
                 >
@@ -476,36 +527,45 @@ export function App() {
                     type="button"
                     onClick={() => handleSwitchAccent('us')}
                     aria-pressed={userState.accent === 'us'}
-                    className={`rounded-md px-2 py-0.5 font-semibold transition-colors ${
+                    className={`min-h-7 rounded-md px-1.5 py-0.5 font-semibold transition-colors sm:px-2 ${
                       userState.accent === 'us'
                         ? 'bg-amber-400/20 text-amber-200'
                         : 'text-slate-400 hover:text-slate-200'
                     }`}
                   >
-                    🇺🇸 美音
+                    <span aria-hidden="true" className="hidden min-[380px]:inline">
+                      🇺🇸
+                    </span>
+                    <span className="min-[380px]:ml-0.5">美音</span>
                   </button>
                   <button
                     type="button"
                     onClick={() => handleSwitchAccent('uk')}
                     aria-pressed={userState.accent === 'uk'}
-                    className={`rounded-md px-2 py-0.5 font-semibold transition-colors ${
+                    className={`min-h-7 rounded-md px-1.5 py-0.5 font-semibold transition-colors sm:px-2 ${
                       userState.accent === 'uk'
                         ? 'bg-indigo-400/25 text-indigo-200'
                         : 'text-slate-400 hover:text-slate-200'
                     }`}
                   >
-                    🇬🇧 英音
+                    <span aria-hidden="true" className="hidden min-[380px]:inline">
+                      🇬🇧
+                    </span>
+                    <span className="min-[380px]:ml-0.5">英音</span>
                   </button>
                 </div>
               </div>
-              <p className="hidden text-[11px] text-slate-400 md:block">
+              <p className="hidden text-[11px] text-slate-400 lg:block">
                 用 44 个音素，重塑你的英语语音地基
               </p>
             </div>
           </div>
 
-          {/* 4 大主导航入口（语义 nav + aria-current="page" + 边框下划线指示） */}
-          <nav aria-label="主导航" className="nav-strip flex items-center gap-1">
+          {/* 4 大主导航入口：单一语义 <nav>，移动端固定底部拇指栏，桌面端内联居中 */}
+          <nav
+            aria-label="主导航"
+            className="mobile-bottom-nav theme-header fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-slate-800/80 pt-1 backdrop-blur-md md:static md:z-auto md:flex md:items-center md:gap-1 md:border-0 md:bg-transparent md:pt-0 md:backdrop-blur-none"
+          >
             {(
               [
                 ['today', '今日', CalendarCheck2],
@@ -522,24 +582,28 @@ export function App() {
                   if (key !== 'today') setShowDiagnostic(false);
                 }}
                 aria-current={primaryNav === key ? 'page' : undefined}
-                className="nav-item inline-flex min-h-10 flex-none items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-400 transition-colors hover:bg-slate-900 hover:text-slate-100"
+                className="nav-item inline-flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl px-1.5 py-1.5 text-[11px] font-semibold text-slate-400 transition-colors hover:bg-slate-900 hover:text-slate-100 md:min-h-10 md:flex-none md:flex-row md:gap-1.5 md:px-3.5 md:py-2 md:text-xs"
               >
                 <Icon className="h-4 w-4" aria-hidden="true" />
-                {label}
+                <span>{label}</span>
               </button>
             ))}
           </nav>
 
-          {/* 右侧星图战绩卡与工具按钮 */}
-          <div className="flex items-center gap-1.5">
+          {/* 右侧星图战绩卡与工具按钮（移动端次要工具收进更多菜单） */}
+          <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
             <button
               type="button"
               onClick={() => setShareOpen(true)}
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-xl border border-amber-400/40 bg-amber-400/12 px-2.5 py-1.5 text-xs font-semibold text-amber-200 hover:bg-amber-400/20"
+              aria-label={`打开 44 音素星图战绩分享卡，已点亮 ${stats.totalLit} 个`}
+              className="inline-flex min-h-9 items-center gap-1 rounded-xl border border-amber-400/40 bg-amber-400/12 px-2 py-1.5 text-xs font-semibold text-amber-200 hover:bg-amber-400/20 sm:gap-1.5 sm:px-2.5"
             >
-              <Sparkles className="h-3.5 w-3.5 text-amber-300" aria-hidden="true" />
+              <Sparkles
+                className="hidden h-3.5 w-3.5 text-amber-300 min-[360px]:inline"
+                aria-hidden="true"
+              />
               <span className="font-mono">{stats.totalLit}/44</span>
-              <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+              <Share2 className="hidden h-3.5 w-3.5 sm:inline" aria-hidden="true" />
             </button>
 
             <ThemeSwitcher
@@ -549,41 +613,114 @@ export function App() {
               onSelect={handleSelectTheme}
             />
 
-            <button
-              type="button"
-              onClick={() => {
-                const next = !sfxOn;
-                setSfxOn(next);
-                soundEngine.setSfxEnabled(next);
-              }}
-              aria-pressed={sfxOn}
-              aria-label={sfxOn ? '关闭界面交互音效' : '开启界面交互音效'}
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600"
-            >
-              {sfxOn ? (
-                <Volume2 className="h-4 w-4 text-amber-300" aria-hidden="true" />
-              ) : (
-                <VolumeX className="h-4 w-4 text-slate-500" aria-hidden="true" />
+            {/* 桌面端直接平铺音效与导入/导出按钮 */}
+            <div className="hidden items-center gap-1.5 md:flex">
+              <button
+                type="button"
+                onClick={() => {
+                  const next = !sfxOn;
+                  setSfxOn(next);
+                  soundEngine.setSfxEnabled(next);
+                }}
+                aria-pressed={sfxOn}
+                aria-label={sfxOn ? '关闭界面交互音效' : '开启界面交互音效'}
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600"
+              >
+                {sfxOn ? (
+                  <Volume2 className="h-4 w-4 text-amber-300" aria-hidden="true" />
+                ) : (
+                  <VolumeX className="h-4 w-4 text-slate-500" aria-hidden="true" />
+                )}
+              </button>
+
+              <button
+                type="button"
+                onClick={handleExportBackup}
+                aria-label="导出本地学习进度备份"
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600"
+              >
+                <Download className="h-4 w-4" aria-hidden="true" />
+              </button>
+
+              <button
+                type="button"
+                onClick={() => fileInputRef.current?.click()}
+                aria-label="导入本地学习进度备份"
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600"
+              >
+                <Upload className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+
+            {/* 移动端折叠工具菜单：音效 + 导出 + 导入 */}
+            <div ref={toolsRef} className="relative md:hidden">
+              <button
+                type="button"
+                onClick={() => setToolsOpen((v) => !v)}
+                aria-haspopup="menu"
+                aria-expanded={toolsOpen}
+                aria-label="更多工具（音效与进度备份）"
+                className={`flex h-9 w-9 items-center justify-center rounded-xl border transition-colors ${
+                  toolsOpen
+                    ? 'border-amber-400/70 bg-amber-400/15 text-amber-200'
+                    : 'border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600'
+                }`}
+              >
+                <MoreHorizontal className="h-4 w-4" aria-hidden="true" />
+              </button>
+
+              {toolsOpen && (
+                <div
+                  role="menu"
+                  aria-label="更多工具"
+                  className="theme-dialog absolute right-0 z-50 mt-2 w-52 max-w-[calc(100dvw-1.5rem)] rounded-2xl border border-slate-700/80 p-1.5 shadow-2xl"
+                >
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => {
+                      const next = !sfxOn;
+                      setSfxOn(next);
+                      soundEngine.setSfxEnabled(next);
+                      setToolsOpen(false);
+                    }}
+                    className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-xs font-medium text-slate-200 hover:bg-slate-900"
+                  >
+                    {sfxOn ? (
+                      <Volume2 className="h-4 w-4 text-amber-300" aria-hidden="true" />
+                    ) : (
+                      <VolumeX className="h-4 w-4 text-slate-500" aria-hidden="true" />
+                    )}
+                    <span>{sfxOn ? '交互音效：已开启' : '交互音效：已关闭'}</span>
+                  </button>
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => {
+                      setToolsOpen(false);
+                      handleExportBackup();
+                    }}
+                    className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-xs font-medium text-slate-200 hover:bg-slate-900"
+                  >
+                    <Download className="h-4 w-4 text-slate-400" aria-hidden="true" />
+                    <span>导出本地进度备份</span>
+                  </button>
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => {
+                      setToolsOpen(false);
+                      fileInputRef.current?.click();
+                    }}
+                    className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-xs font-medium text-slate-200 hover:bg-slate-900"
+                  >
+                    <Upload className="h-4 w-4 text-slate-400" aria-hidden="true" />
+                    <span>导入本地进度备份</span>
+                  </button>
+                </div>
               )}
-            </button>
+            </div>
 
-            <button
-              type="button"
-              onClick={handleExportBackup}
-              aria-label="导出本地学习进度备份"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600"
-            >
-              <Download className="h-4 w-4" aria-hidden="true" />
-            </button>
-
-            <button
-              type="button"
-              onClick={() => fileInputRef.current?.click()}
-              aria-label="导入本地学习进度备份"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600"
-            >
-              <Upload className="h-4 w-4" aria-hidden="true" />
-            </button>
             <input
               ref={fileInputRef}
               type="file"
@@ -600,7 +737,7 @@ export function App() {
       <main
         id="main-content"
         tabIndex={-1}
-        className="mx-auto w-full max-w-[1400px] flex-1 px-4 py-6 outline-none sm:px-6"
+        className="mx-auto w-full max-w-[1400px] flex-1 px-3 py-4 outline-none sm:px-6 sm:py-6"
       >
         <Suspense fallback={<PanelFallback />}>
           {/* 1. 今日 5 分钟旅程 / 首次 60 秒耳朵摸底 */}
@@ -632,37 +769,87 @@ export function App() {
 
           {/* 2. 44 音素星图 */}
           {primaryNav === 'map' && (
-            <div className="grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_410px]">
-              <SoundMap
-                accent={userState.accent}
-                selectedId={selectedId}
-                compareId={compareId}
-                compareMode={compareMode}
-                progress={userState.progress}
-                onSelectPhoneme={handleSelectPhoneme}
-                onToggleCompareMode={() => setCompareMode((m) => !m)}
-              />
-              <div className="xl:sticky xl:top-20">
-                <PhonemeInspector
-                  accent={userState.accent}
-                  phoneme={selectedPhoneme}
-                  comparePhoneme={comparePhoneme}
-                  progress={userState.progress[selectedPhoneme.id]}
-                  onCompareWith={(id) => setCompareId(id)}
-                  onJumpToSynth={handleJumpToSynth}
-                  onJumpToDuel={handleJumpToDuelByPhoneme}
-                  onToggleManualLight={handleToggleManualLight}
-                />
+            <div className="space-y-4">
+              {/* 移动端快捷定位条：选中任意音素后一键跳至下方口腔剖面详情 */}
+              <div className="theme-panel flex items-center justify-between gap-2 rounded-2xl border border-amber-400/35 px-3 py-2 text-xs xl:hidden">
+                <div className="flex min-w-0 items-center gap-2">
+                  <span className="font-ipa shrink-0 rounded-lg bg-amber-400/15 px-2 py-0.5 text-sm font-bold text-amber-300">
+                    {getDisplayPhonemeIpa(selectedPhoneme, userState.accent)}
+                  </span>
+                  <span className="truncate text-slate-300">
+                    <strong lang="en-US" className="text-slate-100">
+                      {selectedPhoneme.anchorWord}
+                    </strong>{' '}
+                    · {selectedPhoneme.anchorZh}
+                  </span>
+                </div>
+                <div className="flex shrink-0 items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      void soundEngine.playPhoneme(
+                        selectedPhoneme.id,
+                        1.0,
+                        true,
+                        userState.accent,
+                      )
+                    }
+                    className="inline-flex min-h-9 items-center gap-1 rounded-xl bg-amber-400 px-2.5 py-1 text-xs font-semibold text-slate-950"
+                  >
+                    <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                    听音
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      inspectorRef.current?.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start',
+                      })
+                    }
+                    className="inline-flex min-h-9 items-center gap-1 rounded-xl border border-slate-700 bg-slate-900 px-2.5 py-1 text-xs font-medium text-slate-200"
+                  >
+                    口腔详情
+                    <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
+
+              <div className="grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_410px]">
+                <div className="min-w-0">
+                  <SoundMap
+                    accent={userState.accent}
+                    selectedId={selectedId}
+                    compareId={compareId}
+                    compareMode={compareMode}
+                    progress={userState.progress}
+                    onSelectPhoneme={handleSelectPhoneme}
+                    onToggleCompareMode={() => setCompareMode((m) => !m)}
+                  />
+                </div>
+                <div ref={inspectorRef} className="min-w-0 xl:sticky xl:top-20">
+                  <PhonemeInspector
+                    accent={userState.accent}
+                    phoneme={selectedPhoneme}
+                    comparePhoneme={comparePhoneme}
+                    progress={userState.progress[selectedPhoneme.id]}
+                    onCompareWith={(id) => setCompareId(id)}
+                    onJumpToSynth={handleJumpToSynth}
+                    onJumpToDuel={handleJumpToDuelByPhoneme}
+                    onToggleManualLight={handleToggleManualLight}
+                  />
+                </div>
               </div>
             </div>
           )}
 
           {/* 3. 训练场（单行横滑子导航：5 大硬核音形游戏） */}
           {primaryNav === 'arcade' && (
-            <div className="space-y-5">
+            <div className="space-y-4 sm:space-y-5">
               <nav
+                ref={attachSubNav}
                 aria-label="训练场子模式"
-                className="sub-strip flex items-center gap-1.5 overflow-x-auto rounded-2xl border border-slate-800/80 bg-slate-900/55 p-1.5"
+                className="sub-strip flex items-center gap-1 rounded-2xl border border-slate-800/80 bg-slate-900/55 p-1 sm:gap-1.5 sm:p-1.5"
               >
                 {(
                   [
@@ -678,7 +865,7 @@ export function App() {
                     type="button"
                     onClick={() => setArcadeSub(sub)}
                     aria-current={arcadeSub === sub ? 'page' : undefined}
-                    className="sub-item inline-flex min-h-10 flex-none items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-400 transition-colors hover:bg-slate-800/80 hover:text-slate-100"
+                    className="sub-item inline-flex min-h-10 flex-none items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-semibold text-slate-400 transition-colors hover:bg-slate-800/80 hover:text-slate-100 sm:px-3.5"
                   >
                     <Icon className="h-3.5 w-3.5" aria-hidden="true" />
                     {label}
@@ -714,16 +901,17 @@ export function App() {
 
           {/* 4. 实战馆（单行横滑子导航：真实语流 / 微故事 / 声镜 2.0） */}
           {primaryNav === 'studio' && (
-            <div className="space-y-5">
+            <div className="space-y-4 sm:space-y-5">
               <nav
+                ref={attachSubNav}
                 aria-label="实战馆子模式"
-                className="sub-strip flex items-center gap-1.5 overflow-x-auto rounded-2xl border border-slate-800/80 bg-slate-900/55 p-1.5"
+                className="sub-strip flex items-center gap-1 rounded-2xl border border-slate-800/80 bg-slate-900/55 p-1 sm:gap-1.5 sm:p-1.5"
               >
                 {(
                   [
-                    ['speech', 'World 7 真实语流', Radio],
-                    ['stories', '可解码微故事剧场', BookOpen],
-                    ['mirror', '声镜 2.0 纠音对比', Waves],
+                    ['speech', '真实语流', Radio],
+                    ['stories', '微故事剧场', BookOpen],
+                    ['mirror', '声镜 2.0 纠音', Waves],
                   ] as const
                 ).map(([sub, label, Icon]) => (
                   <button
@@ -731,7 +919,7 @@ export function App() {
                     type="button"
                     onClick={() => setStudioSub(sub)}
                     aria-current={studioSub === sub ? 'page' : undefined}
-                    className="sub-item inline-flex min-h-10 flex-none items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-400 transition-colors hover:bg-slate-800/80 hover:text-slate-100"
+                    className="sub-item inline-flex min-h-10 flex-none items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-semibold text-slate-400 transition-colors hover:bg-slate-800/80 hover:text-slate-100 sm:px-3.5"
                   >
                     <Icon className="h-3.5 w-3.5" aria-hidden="true" />
                     {label}
@@ -771,19 +959,19 @@ export function App() {
         </Suspense>
       </main>
 
-      {/* 全局 Toast 提示 */}
+      {/* 全局 Toast 提示（移动端避开底部导航栏） */}
       {toast && (
         <div
           role="status"
           aria-live="polite"
-          className="fixed right-5 bottom-5 z-50 rounded-xl border border-amber-400/40 bg-slate-900/95 px-4 py-2.5 text-xs font-medium text-amber-200 shadow-xl"
+          className="fixed right-3 bottom-20 left-3 z-50 rounded-xl border border-amber-400/40 bg-slate-900/95 px-4 py-2.5 text-center text-xs font-medium text-amber-200 shadow-xl sm:right-5 sm:bottom-5 sm:left-auto sm:text-left"
         >
           {toast}
         </div>
       )}
 
-      {/* 页脚 */}
-      <footer className="theme-footer border-t border-slate-800/80 py-4 text-center text-[11px] text-slate-500">
+      {/* 页脚（移动端预留底部导航栏高度与安全区） */}
+      <footer className="theme-footer border-t border-slate-800/80 px-4 pt-4 pb-24 text-center text-[11px] text-slate-500 md:py-4">
         Phono44 · 音素44 · v1.2 离线 PWA 版（US GA / UK RP）· 44 音素 × 7 大世界 · MIT 开源
       </footer>
     </div>

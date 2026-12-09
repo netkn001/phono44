@@ -236,18 +236,22 @@ export function MinimalPairDuel({
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-1.5" role="group" aria-label="对立音组选择">
+        <div
+          className="h-scroll-strip flex flex-nowrap gap-1.5 pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0"
+          role="group"
+          aria-label="对立音组选择"
+        >
           <button
             type="button"
             onClick={() => setSelectedGroupId('all')}
             aria-pressed={selectedGroupId === 'all'}
-            className={`min-h-8 rounded-lg px-2.5 py-1 text-xs font-medium transition-colors ${
+            className={`min-h-9 shrink-0 rounded-lg px-2.5 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
               selectedGroupId === 'all'
                 ? 'bg-sky-400/20 text-sky-200 ring-1 ring-sky-400/60'
                 : 'bg-slate-950/70 text-slate-400 hover:text-slate-200'
             }`}
           >
-            全 {MINIMAL_PAIR_GROUPS.length} 组混合盲听 (FSRS 智能加权)
+            全 {MINIMAL_PAIR_GROUPS.length} 组混合盲听
           </button>
           {MINIMAL_PAIR_GROUPS.map((g) => (
             <button
@@ -255,7 +259,7 @@ export function MinimalPairDuel({
               type="button"
               onClick={() => setSelectedGroupId(g.id)}
               aria-pressed={selectedGroupId === g.id}
-              className={`font-ipa min-h-8 rounded-lg px-2.5 py-1 text-xs font-medium transition-colors ${
+              className={`font-ipa min-h-9 shrink-0 rounded-lg px-2.5 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
                 selectedGroupId === g.id
                   ? 'bg-amber-400/20 text-amber-200 ring-1 ring-amber-400/60'
                   : 'bg-slate-950/70 text-slate-400 hover:text-slate-200'
@@ -269,7 +273,7 @@ export function MinimalPairDuel({
 
       {/* 主对战舞台 */}
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_350px]">
-        <section className="space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/80 p-5 sm:p-7">
+        <section className="min-w-0 space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/80 p-4 sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
             <span>
               当前音组：

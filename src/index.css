@@ -998,6 +998,17 @@
   }
 }
 
+html {
+  scroll-padding-top: calc(4.5rem + env(safe-area-inset-top, 0px));
+  scroll-padding-bottom: 1.5rem;
+}
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 html,
 body {
   background-color: var(--bg-canvas);
@@ -1008,7 +1019,70 @@ body {
     'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
     'Microsoft YaHei', sans-serif;
   -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
   min-height: 100dvh;
+}
+
+img,
+video {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
+}
+
+@media (pointer: coarse) {
+  :where(button, select, input:not([type='checkbox'], [type='radio'])) {
+    touch-action: manipulation;
+  }
+}
+
+/* 移动端顶部刘海与底部手势条安全区适配 */
+.safe-top-header {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.mobile-bottom-nav {
+  padding-bottom: max(0.375rem, env(safe-area-inset-bottom, 0px));
+  padding-inline: max(0.5rem, env(safe-area-inset-left, 0px))
+    max(0.5rem, env(safe-area-inset-right, 0px));
+}
+
+@media (min-width: 768px) {
+  .mobile-bottom-nav {
+    padding-bottom: 0;
+    padding-inline: 0;
+  }
+}
+
+/* 紧凑横滑条：保留原生手势滑动并隐藏厚重滚动条轨道 */
+.h-scroll-strip {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: inline proximity;
+  scrollbar-width: none;
+}
+
+.h-scroll-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.matrix-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
 }
 
 ::selection {
@@ -1026,6 +1100,22 @@ body {
 
 .theme-header {
   background-color: var(--bg-header);
+}
+
+/* 将 backdrop-filter 隔离在伪元素上，避免为内部 fixed 底部导航创建 containing block */
+.theme-header-glass {
+  isolation: isolate;
+}
+
+.theme-header-glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--bg-header);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  pointer-events: none;
 }
 
 .theme-footer {
@@ -1124,7 +1214,14 @@ dialog::backdrop {
 .nav-strip,
 .sub-strip {
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   scroll-snap-type: inline proximity;
+  scrollbar-width: none;
+}
+
+.nav-strip::-webkit-scrollbar,
+.sub-strip::-webkit-scrollbar {
+  display: none;
 }
 
 .nav-item,

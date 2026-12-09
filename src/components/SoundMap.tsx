@@ -103,7 +103,7 @@ export function SoundMap({
   const showConsonants = catFilter !== 'vowels';
 
   return (
-    <div className="space-y-4">
+    <div className="min-w-0 space-y-4">
       {/* 6 大语音世界通关进度条带 */}
       <section className="rounded-2xl border border-slate-800/90 bg-slate-950/75 p-4">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
@@ -229,7 +229,17 @@ export function SoundMap({
             </div>
           </div>
 
-          <div className="acoustic-grid relative h-[360px] w-full overflow-hidden rounded-xl border border-slate-800/80 sm:h-[400px]">
+          <div className="mb-1.5 flex items-center justify-between text-[11px] text-slate-400 sm:hidden">
+            <span>← 左右滑动查看完整 20 个元音舌位 →</span>
+          </div>
+
+          <div
+            role="region"
+            aria-label="元音舌位星图画布"
+            tabIndex={0}
+            className="matrix-scroll rounded-xl border border-slate-800/80"
+          >
+            <div className="acoustic-grid relative h-[340px] min-w-[540px] w-full overflow-hidden sm:h-[400px] sm:min-w-0">
             <svg
               aria-hidden="true"
               viewBox="0 0 100 100"
@@ -339,6 +349,7 @@ export function SoundMap({
                 </button>
               );
             })}
+            </div>
           </div>
         </section>
       )}
@@ -360,7 +371,16 @@ export function SoundMap({
             </div>
           </div>
 
-          <div className="overflow-x-auto pb-1">
+          <div className="mb-1.5 text-[11px] text-slate-400 sm:hidden">
+            ← 左右滑动查看全部 8 个发音部位 →
+          </div>
+
+          <div
+            role="region"
+            aria-label="辅音双子星矩阵"
+            tabIndex={0}
+            className="matrix-scroll pb-1"
+          >
             <div className="min-w-[660px]">
               <div className="mb-2 grid grid-cols-[72px_repeat(8,minmax(0,1fr))] gap-1.5 text-center text-[11px] font-medium text-slate-400">
                 <div className="text-left text-slate-500">方式 \ 部位</div>

@@ -273,10 +273,10 @@ export function StoryTheater({
               <div className="text-[10px] font-semibold text-amber-300">
                 {st.id.startsWith('story-ai-') ? 'AI 定制' : `World ${st.world}`}
               </div>
-              <div lang="en-US" className="mt-0.5 truncate text-xs font-bold">
+              <div lang="en-US" className="mt-0.5 text-xs leading-snug font-bold">
                 {st.title}
               </div>
-              <div className="truncate text-[11px] text-slate-400">{st.titleZh}</div>
+              <div className="mt-0.5 text-[11px] text-slate-400">{st.titleZh}</div>
             </button>
           ))}
         </div>
@@ -427,7 +427,7 @@ export function StoryTheater({
 
       {/* 主阅读舞台 + 右侧单词 X-Ray 透视面板 */}
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_360px]">
-        <article className="space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/85 p-5 sm:p-7">
+        <article className="min-w-0 space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/85 p-4 sm:p-7">
           <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-800/80 pb-4">
             <div>
               <span className="rounded-md bg-amber-400/15 px-2 py-0.5 text-[11px] font-medium text-amber-300">

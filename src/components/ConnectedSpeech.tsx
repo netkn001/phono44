@@ -187,13 +187,18 @@ export function ConnectedSpeech({ onSolveSpeech }: ConnectedSpeechProps) {
           </div>
 
           {/* 语流视觉连读解剖画布 */}
-          <div className="acoustic-grid space-y-6 rounded-2xl border border-slate-800/80 px-4 py-8 text-center">
-            {/* 词块 + 连读弧线 */}
-            <div className="flex flex-wrap items-center justify-center gap-y-4">
+          <div className="acoustic-grid space-y-5 rounded-2xl border border-slate-800/80 px-3 py-6 text-center sm:space-y-6 sm:px-4 sm:py-8">
+            {/* 词块 + 连读弧线（移动端单行横滑保持连读链路不断裂） */}
+            <div
+              role="region"
+              aria-label="语流连读拆解链"
+              tabIndex={0}
+              className="h-scroll-strip flex flex-nowrap items-center justify-start gap-y-4 px-1 py-1 sm:flex-wrap sm:justify-center sm:overflow-visible"
+            >
               {current.tokens.map((tok, tIdx) => (
-                <div key={tIdx} className="flex items-center">
+                <div key={tIdx} className="flex shrink-0 items-center">
                   <div
-                    className={`flex flex-col items-center rounded-2xl border px-4 py-3 ${
+                    className={`flex flex-col items-center rounded-2xl border px-3 py-2.5 sm:px-4 sm:py-3 ${
                       tok.isWeak
                         ? 'border-sky-500/35 bg-sky-500/10 text-sky-200'
                         : tok.hasElision
@@ -210,7 +215,7 @@ export function ConnectedSpeech({ onSolveSpeech }: ConnectedSpeechProps) {
                     </span>
                     <span
                       lang="en-US"
-                      className={`mt-0.5 text-2xl font-bold sm:text-3xl ${
+                      className={`mt-0.5 text-xl font-bold sm:text-3xl ${
                         tok.isWeak ? 'opacity-80' : ''
                       }`}
                     >

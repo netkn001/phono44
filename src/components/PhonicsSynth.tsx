@@ -181,7 +181,7 @@ export function PhonicsSynth({
   return (
     <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_360px]">
       {/* 左侧：声波拼读台主舞台 */}
-      <section className="space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/80 p-5 sm:p-6">
+      <section className="min-w-0 space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/80 p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="flex items-center gap-2 text-base font-semibold text-slate-100">
@@ -289,23 +289,23 @@ export function PhonicsSynth({
 
         {/* 核心交互区：横向滑奏音素积木轨道 */}
         <div
-          className="synth-track acoustic-grid rounded-2xl border border-slate-800/90 p-5 sm:p-7"
+          className="synth-track acoustic-grid rounded-2xl border border-slate-800/90 p-4 sm:p-7"
           onPointerMove={handlePointerMoveOnTrack}
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerUp}
           onPointerLeave={handlePointerUp}
         >
-          <div className="mb-4 flex items-center justify-between text-xs text-slate-400">
+          <div className="mb-4 flex items-center justify-between gap-2 text-xs text-slate-400">
             <span className="inline-flex items-center gap-1.5">
-              <Hand className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
+              <Hand className="h-3.5 w-3.5 shrink-0 text-amber-400" aria-hidden="true" />
               按住并横向滑过积木连读，或点击单块试听
             </span>
-            <span>
+            <span className="shrink-0 font-mono whitespace-nowrap">
               {wordIndex + 1} / {filteredWords.length}
             </span>
           </div>
 
-          <div className="flex flex-wrap items-stretch justify-center gap-3">
+          <div className="h-scroll-strip flex flex-nowrap items-stretch gap-2 pb-1 sm:flex-wrap sm:justify-center sm:gap-3 sm:overflow-visible sm:pb-0">
             {currentWord.segments.map((seg, idx) => {
               const phoneme = seg.phonemeId ? PHONEME_MAP[seg.phonemeId] : null;
               const isActive = activeSegIdx === idx;
@@ -323,7 +323,7 @@ export function PhonicsSynth({
                   onClick={() => {
                     if (!isDraggingRef.current) triggerSegment(idx, false);
                   }}
-                  className={`relative flex min-h-32 min-w-[84px] flex-1 flex-col items-center justify-between rounded-2xl border px-3 py-3.5 transition-colors sm:max-w-[140px] ${
+                  className={`relative flex min-h-28 min-w-[74px] flex-1 flex-col items-center justify-between rounded-2xl border px-2 py-3 transition-colors sm:min-h-32 sm:min-w-[88px] sm:max-w-[140px] sm:px-3 sm:py-3.5 ${
                     seg.isSilent
                       ? 'border-dashed border-slate-700/80 bg-slate-950/60 text-slate-500'
                       : isActive

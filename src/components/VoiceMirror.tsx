@@ -260,7 +260,7 @@ export function VoiceMirror({ accent, theme, onRecordedPractice }: VoiceMirrorPr
 
   return (
     <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_360px]">
-      <section className="space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/80 p-5 sm:p-6">
+      <section className="min-w-0 space-y-5 rounded-2xl border border-slate-800/90 bg-slate-950/80 p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="flex items-center gap-2 text-base font-semibold text-slate-100">
@@ -390,8 +390,12 @@ export function VoiceMirror({ accent, theme, onRecordedPractice }: VoiceMirrorPr
           </form>
         )}
 
-        {/* 16 组最小对立对切换 */}
-        <div className="flex flex-wrap gap-1.5">
+        {/* 16 组最小对立对切换（移动端单行横滑，释放首屏操作空间） */}
+        <div
+          className="h-scroll-strip flex flex-nowrap gap-1.5 pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0"
+          role="group"
+          aria-label="最小对立对音组选择"
+        >
           {MINIMAL_PAIR_GROUPS.map((g, idx) => (
             <button
               key={g.id}
@@ -402,7 +406,7 @@ export function VoiceMirror({ accent, theme, onRecordedPractice }: VoiceMirrorPr
                 setAssessment(null);
               }}
               aria-pressed={groupIdx === idx}
-              className={`font-ipa min-h-8 rounded-lg px-2.5 py-1 text-xs font-medium ${
+              className={`font-ipa min-h-9 shrink-0 rounded-lg px-2.5 py-1 text-xs font-medium whitespace-nowrap ${
                 groupIdx === idx
                   ? 'bg-amber-400/20 text-amber-200 ring-1 ring-amber-400/60'
                   : 'bg-slate-900 text-slate-400 hover:text-slate-200'
@@ -468,13 +472,13 @@ export function VoiceMirror({ accent, theme, onRecordedPractice }: VoiceMirrorPr
 
         {/* 实时波形与录音控制区 */}
         <div className="theme-well rounded-2xl border border-slate-800/90 p-4">
-          <div className="mb-2 flex items-center justify-between text-xs text-slate-400">
+          <div className="mb-2 flex items-center justify-between gap-2 text-xs text-slate-400">
             <span>
               {recording
                 ? `正在录制：请连读 "${item.wordA} ... ${item.wordB}"`
                 : '按下录音，清晰连读这对词，松开即自动输出物理声学分析'}
             </span>
-            <span className="font-mono text-amber-300">
+            <span className="shrink-0 font-mono whitespace-nowrap text-amber-300">
               {recording ? `${durationSec.toFixed(1)}s` : recordedUrl ? '已录制' : '待录制'}
             </span>
           </div>

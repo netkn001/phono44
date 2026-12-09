@@ -132,7 +132,7 @@ export function ThemeSwitcher({
           role="menu"
           aria-label="选择界面主题"
           onKeyDown={handleMenuKeyDown}
-          className="theme-dialog absolute right-0 z-50 mt-2 w-72 rounded-2xl border border-slate-700/80 p-1.5 shadow-2xl"
+          className="theme-dialog absolute right-0 z-50 mt-2 w-72 max-w-[calc(100dvw-1.5rem)] rounded-2xl border border-slate-700/80 p-1.5 shadow-2xl"
         >
           <div className="px-2.5 py-1.5 text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
             外观主题

@@ -80,7 +80,7 @@ export function TodayView({
   return (
     <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_350px]">
       {/* 左侧：今日 5 分钟微旅程 */}
-      <div className="space-y-5">
+      <div className="min-w-0 space-y-5">
         {/* 顶部今日状态总览卡 */}
         <section className="acoustic-grid flex flex-wrap items-center justify-between gap-5 rounded-3xl border border-slate-800/90 bg-slate-950/85 p-5 sm:p-6">
           <div className="flex items-center gap-5">
