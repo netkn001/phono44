@@ -1,5 +1,5 @@
-const CACHE_NAME = 'phono44-cache-v1.3';
-const AUDIO_CACHE = 'phono44-audio-v1.3';
+const CACHE_NAME = 'phono44-cache-v1.5';
+const AUDIO_CACHE = 'phono44-audio-v1.5';
 const BASE_PATH = new URL('./', self.registration.scope).pathname;
 const SHELL_ASSETS = [
   BASE_PATH,

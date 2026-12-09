@@ -141,6 +141,7 @@ for (const [id, ipaUs] of Object.entries(PHONEME_IPA_US)) {
   tasks.push({
     accent: 'us',
     kind: 'phoneme',
+    phonemeId: id,
     text: `[[ ${ipaUs} ]]`,
     out: resolve(root, `public/audio/us/phonemes/${id}.mp3`),
   });
@@ -148,6 +149,7 @@ for (const [id, ipaUs] of Object.entries(PHONEME_IPA_US)) {
   tasks.push({
     accent: 'uk',
     kind: 'phoneme',
+    phonemeId: id,
     text: `[[ ${ipaUk} ]]`,
     out: resolve(root, `public/audio/uk/phonemes/${id}.mp3`),
   });
