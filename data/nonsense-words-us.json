@@ -198,7 +198,7 @@
     "id": "roop",
     "word": "roop",
     "accent": "us",
-    "ipa": "/ɹuːp/",
+    "ipa": "/ruːp/",
     "applePhon": "r1UWp",
     "world": 1,
     "syllables": [
@@ -227,17 +227,17 @@
     ],
     "distractorIpas": [
       "/luːp/",
-      "/ɹʊp/",
-      "/ɹoʊp/"
+      "/rʊp/",
+      "/roʊp/"
     ],
     "audioFile": "/audio/us/nonsense/roop.mp3",
-    "decodeExplain": "词首 r 撅嘴悬空发 /ɹ/，oo 在 p 前典型发紧圆长音 /uː/。"
+    "decodeExplain": "词首 r 撅嘴悬空发 /r/，oo 在 p 前典型发紧圆长音 /uː/。"
   },
   {
     "id": "brip",
     "word": "brip",
     "accent": "us",
-    "ipa": "/bɹɪp/",
+    "ipa": "/brɪp/",
     "applePhon": "br1IHp",
     "world": 2,
     "syllables": [
@@ -272,8 +272,8 @@
     ],
     "distractorIpas": [
       "/blɪp/",
-      "/bɹiːp/",
-      "/pɹɪp/"
+      "/briːp/",
+      "/prɪp/"
     ],
     "audioFile": "/audio/us/nonsense/brip.mp3",
     "decodeExplain": "辅音丛 br 紧连不加元音，闭音节 i 发 /ɪ/。"
@@ -282,7 +282,7 @@
     "id": "crump",
     "word": "crump",
     "accent": "us",
-    "ipa": "/kɹʌmp/",
+    "ipa": "/krʌmp/",
     "applePhon": "kr1UXmp",
     "world": 2,
     "syllables": [
@@ -322,9 +322,9 @@
       }
     ],
     "distractorIpas": [
-      "/kɹuːmp/",
-      "/kɹʊmp/",
-      "/ɡɹʌmp/"
+      "/kruːmp/",
+      "/krʊmp/",
+      "/ɡrʌmp/"
     ],
     "audioFile": "/audio/us/nonsense/crump.mp3",
     "decodeExplain": "c 在辅音前发 /k/，闭音节短 u 发 /ʌ/，收尾 mp 闭唇轻爆。"
@@ -373,7 +373,7 @@
       }
     ],
     "distractorIpas": [
-      "/ɡɹæst/",
+      "/ɡræst/",
       "/ɡlɛst/",
       "/ɡleɪst/"
     ],
@@ -435,7 +435,7 @@
     "id": "frent",
     "word": "frent",
     "accent": "us",
-    "ipa": "/fɹɛnt/",
+    "ipa": "/frɛnt/",
     "applePhon": "fr1EHnt",
     "world": 2,
     "syllables": [
@@ -475,8 +475,8 @@
       }
     ],
     "distractorIpas": [
-      "/fɹænt/",
-      "/fɹiːnt/",
+      "/frænt/",
+      "/friːnt/",
       "/flɛnt/"
     ],
     "audioFile": "/audio/us/nonsense/frent.mp3",
@@ -538,7 +538,7 @@
     "id": "stright",
     "word": "stright",
     "accent": "us",
-    "ipa": "/stɹaɪt/",
+    "ipa": "/straɪt/",
     "applePhon": "str1AYt",
     "world": 3,
     "syllables": [
@@ -578,9 +578,9 @@
       }
     ],
     "distractorIpas": [
-      "/stɹɪt/",
-      "/stɹiːt/",
-      "/stɹeɪt/"
+      "/strɪt/",
+      "/striːt/",
+      "/streɪt/"
     ],
     "audioFile": "/audio/us/nonsense/stright.mp3",
     "decodeExplain": "三辅音丛 str + igh 发长 /aɪ/（gh 静音），和 bright / light 完全同构！"
@@ -589,7 +589,7 @@
     "id": "spreek",
     "word": "spreek",
     "accent": "us",
-    "ipa": "/spɹiːk/",
+    "ipa": "/spriːk/",
     "applePhon": "spr1IYk",
     "world": 3,
     "syllables": [
@@ -629,8 +629,8 @@
       }
     ],
     "distractorIpas": [
-      "/spɹɪk/",
-      "/spɹeɪk/",
+      "/sprɪk/",
+      "/spreɪk/",
       "/splɪk/"
     ],
     "audioFile": "/audio/us/nonsense/spreek.mp3",
@@ -640,7 +640,7 @@
     "id": "droam",
     "word": "droam",
     "accent": "us",
-    "ipa": "/dɹoʊm/",
+    "ipa": "/droʊm/",
     "applePhon": "dr1OWm",
     "world": 3,
     "syllables": [
@@ -674,9 +674,9 @@
       }
     ],
     "distractorIpas": [
-      "/dɹɔːm/",
-      "/dɹɑːm/",
-      "/dɹaʊm/"
+      "/drɔːm/",
+      "/drɑːm/",
+      "/draʊm/"
     ],
     "audioFile": "/audio/us/nonsense/droam.mp3",
     "decodeExplain": "词中元音战队 oa 稳定发动态收圆双元音 /oʊ/，词尾闭唇收 /m/。"
@@ -943,7 +943,7 @@
     "id": "broin",
     "word": "broin",
     "accent": "us",
-    "ipa": "/bɹɔɪn/",
+    "ipa": "/brɔɪn/",
     "applePhon": "br1OYn",
     "world": 4,
     "syllables": [
@@ -977,9 +977,9 @@
       }
     ],
     "distractorIpas": [
-      "/bɹoʊn/",
-      "/bɹaɪn/",
-      "/bɹaʊn/"
+      "/broʊn/",
+      "/braɪn/",
+      "/braʊn/"
     ],
     "audioFile": "/audio/us/nonsense/broin.mp3",
     "decodeExplain": "词中双元音 oi 稳定发 /ɔɪ/（同 coin / join）。"
@@ -1060,7 +1060,7 @@
     "id": "wroath",
     "word": "wroath",
     "accent": "us",
-    "ipa": "/ɹoʊθ/",
+    "ipa": "/roʊθ/",
     "applePhon": "r1OWT",
     "world": 5,
     "syllables": [
@@ -1088,12 +1088,12 @@
       }
     ],
     "distractorIpas": [
-      "/wɹoʊθ/",
-      "/ɹɔːθ/",
-      "/ɹoʊs/"
+      "/wroʊθ/",
+      "/rɔːθ/",
+      "/roʊs/"
     ],
     "audioFile": "/audio/us/nonsense/wroath.mp3",
-    "decodeExplain": "词首 wr 中 w 静音只读 /ɹ/，oa 发 /oʊ/，词尾 th 清齿间收尾。"
+    "decodeExplain": "词首 wr 中 w 静音只读 /r/，oa 发 /oʊ/，词尾 th 清齿间收尾。"
   },
   {
     "id": "phlink",
@@ -1347,7 +1347,7 @@
     "id": "pramble",
     "word": "pramble",
     "accent": "us",
-    "ipa": "/ˈpɹæmbəl/",
+    "ipa": "/ˈpræmbəl/",
     "applePhon": "pr1AEmbAXl",
     "world": 6,
     "syllables": [
@@ -1402,8 +1402,8 @@
       }
     ],
     "distractorIpas": [
-      "/ˈpɹeɪmbəl/",
-      "/pɹæmˈbiːl/",
+      "/ˈpreɪmbəl/",
+      "/præmˈbiːl/",
       "/ˈplæmbəl/"
     ],
     "audioFile": "/audio/us/nonsense/pramble.mp3",

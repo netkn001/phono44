@@ -105,7 +105,7 @@ export const US_PHONICS_RULES: PhonicsRule[] = [
   { id: 'r-cons-m', accent: 'us', phonemeId: 'm', grapheme: 'm / mm', world: 2, category: 'single_consonant', frequency: 'core', summary: '双唇鼻音 /m/（词尾务必闭唇）', examples: ['map', 'man', 'memory', 'summer'] },
   { id: 'r-cons-n', accent: 'us', phonemeId: 'n', grapheme: 'n / nn', world: 2, category: 'single_consonant', frequency: 'core', summary: '齿龈前鼻音 /n/', examples: ['net', 'not', 'vine', 'dinner'] },
   { id: 'r-cons-l', accent: 'us', phonemeId: 'l', grapheme: 'l / ll', world: 1, category: 'single_consonant', frequency: 'core', summary: '词首清晰 L，词尾浑厚 Dark L', examples: ['light', 'lead', 'fool', 'full', 'pull'] },
-  { id: 'r-cons-r', accent: 'us', phonemeId: 'r', grapheme: 'r / rr', world: 1, category: 'single_consonant', frequency: 'core', summary: '双唇微撅、舌尖悬空的美式 /ɹ/', examples: ['right', 'read', 'rock', 'grass', 'carry'] },
+  { id: 'r-cons-r', accent: 'us', phonemeId: 'r', grapheme: 'r / rr', world: 1, category: 'single_consonant', frequency: 'core', summary: '双唇微撅、舌尖悬空的美式 /r/', examples: ['right', 'read', 'rock', 'grass', 'carry'] },
   { id: 'r-cons-w', accent: 'us', phonemeId: 'w', grapheme: 'w / wh', world: 1, category: 'single_consonant', frequency: 'core', summary: '双唇小圆孔滑音 /w/（美音 wh 多直接读 /w/）', examples: ['wine', 'west', 'whale', 'walk', 'water'] },
   { id: 'r-cons-y', accent: 'us', phonemeId: 'y', grapheme: 'y', world: 2, category: 'single_consonant', frequency: 'core', summary: '词首硬腭近音 /j/', examples: ['yes', 'yellow', 'year', 'young'] },
 
@@ -124,7 +124,7 @@ export const US_PHONICS_RULES: PhonicsRule[] = [
 
   // ---- 高频静音字母 & 音节规律 (World 5 & 6) ----
   { id: 'r-silent-kn', accent: 'us', phonemeId: null, grapheme: 'kn (k静音)', world: 5, category: 'silent_letter', frequency: 'core', summary: '词首 kn 中 k 完全不发音，只读 /n/', examples: ['knight', 'know', 'knife', 'knee'] },
-  { id: 'r-silent-wr', accent: 'us', phonemeId: null, grapheme: 'wr (w静音)', world: 5, category: 'silent_letter', frequency: 'core', summary: '词首 wr 中 w 不发音，只读美式 /ɹ/', examples: ['write', 'wrong', 'wrap', 'wrist'] },
+  { id: 'r-silent-wr', accent: 'us', phonemeId: null, grapheme: 'wr (w静音)', world: 5, category: 'silent_letter', frequency: 'core', summary: '词首 wr 中 w 不发音，只读美式 /r/', examples: ['write', 'wrong', 'wrap', 'wrist'] },
   { id: 'r-silent-mb', accent: 'us', phonemeId: null, grapheme: 'mb (b静音)', world: 5, category: 'silent_letter', frequency: 'core', summary: '词尾 mb 中 b 不发音，以闭唇 /m/ 收尾', examples: ['thumb', 'climb', 'comb', 'crumb'] },
   { id: 'r-silent-gn', accent: 'us', phonemeId: null, grapheme: 'gn (g静音)', world: 5, category: 'silent_letter', frequency: 'common', summary: '词首/词尾 gn 中 g 静音，只读 /n/', examples: ['gnawed', 'sign', 'design', 'gnome'] },
   { id: 'r-syl-cle', accent: 'us', phonemeId: 'l', grapheme: '-le (辅音+le)', world: 6, category: 'syllable_pattern', frequency: 'core', summary: '词尾“辅音+le”自成独立弱读音节 /əl/', examples: ['table', 'apple', 'bubble', 'simple', 'jungle'] },

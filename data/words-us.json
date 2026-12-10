@@ -919,7 +919,7 @@
     "id": "breathe",
     "word": "breathe",
     "accent": "us",
-    "ipa": "/bɹiːð/",
+    "ipa": "/briːð/",
     "zh": "呼吸(动词)",
     "world": 1,
     "syllables": [
@@ -976,7 +976,7 @@
     "id": "breeze",
     "word": "breeze",
     "accent": "us",
-    "ipa": "/bɹiːz/",
+    "ipa": "/briːz/",
     "zh": "微风",
     "world": 1,
     "syllables": [
@@ -1070,7 +1070,7 @@
     "id": "zebra",
     "word": "zebra",
     "accent": "us",
-    "ipa": "/ˈziːbɹə/",
+    "ipa": "/ˈziːbrə/",
     "zh": "斑马",
     "world": 1,
     "syllables": [
@@ -1370,7 +1370,7 @@
     "id": "right",
     "word": "right",
     "accent": "us",
-    "ipa": "/ɹaɪt/",
+    "ipa": "/raɪt/",
     "zh": "正确 / 右边",
     "world": 1,
     "syllables": [
@@ -1456,7 +1456,7 @@
     "id": "read",
     "word": "read",
     "accent": "us",
-    "ipa": "/ɹiːd/",
+    "ipa": "/riːd/",
     "zh": "阅读",
     "world": 1,
     "syllables": [
@@ -2059,7 +2059,7 @@
     "id": "brick",
     "word": "brick",
     "accent": "us",
-    "ipa": "/bɹɪk/",
+    "ipa": "/brɪk/",
     "zh": "砖块",
     "world": 2,
     "syllables": [
@@ -2215,7 +2215,7 @@
     "id": "craft",
     "word": "craft",
     "accent": "us",
-    "ipa": "/kɹæft/",
+    "ipa": "/kræft/",
     "zh": "工艺",
     "world": 2,
     "syllables": [
@@ -2271,7 +2271,7 @@
     "id": "trust",
     "word": "trust",
     "accent": "us",
-    "ipa": "/tɹʌst/",
+    "ipa": "/trʌst/",
     "zh": "信任",
     "world": 2,
     "syllables": [
@@ -2375,7 +2375,7 @@
     "id": "rain",
     "word": "rain",
     "accent": "us",
-    "ipa": "/ɹeɪn/",
+    "ipa": "/reɪn/",
     "zh": "雨",
     "world": 3,
     "syllables": [
@@ -2913,7 +2913,7 @@
     "id": "rule",
     "word": "rule",
     "accent": "us",
-    "ipa": "/ɹuːl/",
+    "ipa": "/ruːl/",
     "zh": "规则",
     "world": 3,
     "syllables": [
@@ -3004,7 +3004,7 @@
     "id": "fruit",
     "word": "fruit",
     "accent": "us",
-    "ipa": "/fɹuːt/",
+    "ipa": "/fruːt/",
     "zh": "水果",
     "world": 3,
     "syllables": [
@@ -4431,7 +4431,7 @@
     "id": "bridge",
     "word": "bridge",
     "accent": "us",
-    "ipa": "/bɹɪdʒ/",
+    "ipa": "/brɪdʒ/",
     "zh": "桥梁",
     "world": 5,
     "syllables": [
@@ -4579,7 +4579,7 @@
     "id": "strong",
     "word": "strong",
     "accent": "us",
-    "ipa": "/stɹɔːŋ/",
+    "ipa": "/strɔːŋ/",
     "zh": "强壮的",
     "world": 5,
     "syllables": [
@@ -4715,7 +4715,7 @@
     "id": "write",
     "word": "write",
     "accent": "us",
-    "ipa": "/ɹaɪt/",
+    "ipa": "/raɪt/",
     "zh": "写作",
     "world": 5,
     "syllables": [
@@ -4765,7 +4765,7 @@
     "id": "wrong",
     "word": "wrong",
     "accent": "us",
-    "ipa": "/ɹɔːŋ/",
+    "ipa": "/rɔːŋ/",
     "zh": "错误的",
     "world": 5,
     "syllables": [
@@ -5110,7 +5110,7 @@
     "id": "photographer",
     "word": "photographer",
     "accent": "us",
-    "ipa": "/fəˈtɑːɡɹəfɚ/",
+    "ipa": "/fəˈtɑːɡrəfɚ/",
     "zh": "摄影师",
     "world": 6,
     "syllables": [
@@ -5275,7 +5275,7 @@
     "id": "memory",
     "word": "memory",
     "accent": "us",
-    "ipa": "/ˈmɛməɹiː/",
+    "ipa": "/ˈmɛməriː/",
     "zh": "记忆",
     "world": 6,
     "syllables": [
@@ -5640,7 +5640,7 @@
     "id": "tomorrow",
     "word": "tomorrow",
     "accent": "us",
-    "ipa": "/təˈmɑːɹoʊ/",
+    "ipa": "/təˈmɑːroʊ/",
     "zh": "明天",
     "world": 6,
     "syllables": [
@@ -5713,7 +5713,7 @@
     "id": "umbrella",
     "word": "umbrella",
     "accent": "us",
-    "ipa": "/ʌmˈbɹɛlə/",
+    "ipa": "/ʌmˈbrɛlə/",
     "zh": "雨伞",
     "world": 6,
     "syllables": [
@@ -6311,7 +6311,7 @@
     "id": "remember",
     "word": "remember",
     "accent": "us",
-    "ipa": "/ɹɪˈmɛmbɚ/",
+    "ipa": "/rɪˈmɛmbɚ/",
     "zh": "记得",
     "world": 6,
     "syllables": [
@@ -6462,7 +6462,7 @@
     "id": "problem",
     "word": "problem",
     "accent": "us",
-    "ipa": "/ˈpɹɑːbləm/",
+    "ipa": "/ˈprɑːbləm/",
     "zh": "问题",
     "world": 6,
     "syllables": [

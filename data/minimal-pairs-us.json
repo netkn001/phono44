@@ -329,10 +329,10 @@
         "phonemeA": "th_voiced",
         "phonemeB": "z",
         "wordA": "breathe",
-        "ipaA": "/bɹiːð/",
+        "ipaA": "/briːð/",
         "zhA": "呼吸",
         "wordB": "breeze",
-        "ipaB": "/bɹiːz/",
+        "ipaB": "/briːz/",
         "zhB": "微风",
         "hint": "breathe 词尾柔和厚重，breeze 词尾带金属般的高频嗡嗡声"
       },
@@ -443,7 +443,7 @@
   {
     "id": "l-r",
     "world": 1,
-    "title": "/l/ vs /ɹ/",
+    "title": "/l/ vs /r/",
     "subtitle": "舌尖抵齿龈 vs 撅嘴舌悬空",
     "phonemeA": "l",
     "phonemeB": "r",
@@ -458,7 +458,7 @@
         "ipaA": "/laɪt/",
         "zhA": "光线",
         "wordB": "right",
-        "ipaB": "/ɹaɪt/",
+        "ipaB": "/raɪt/",
         "zhB": "正确 / 右边",
         "hint": "light 清脆弹开，right 开头自带浑厚低沉的圆唇卷舌腔"
       },
@@ -471,9 +471,9 @@
         "ipaA": "/liːd/",
         "zhA": "带领",
         "wordB": "read",
-        "ipaB": "/ɹiːd/",
+        "ipaB": "/riːd/",
         "zhB": "阅读",
-        "hint": "听开头是亮脆的边音 /l/ 还是圆润浑厚的 /ɹ/"
+        "hint": "听开头是亮脆的边音 /l/ 还是圆润浑厚的 /r/"
       },
       {
         "id": "mp-lock-rock",
@@ -484,7 +484,7 @@
         "ipaA": "/lɑːk/",
         "zhA": "锁",
         "wordB": "rock",
-        "ipaB": "/ɹɑːk/",
+        "ipaB": "/rɑːk/",
         "zhB": "岩石 / 摇滚",
         "hint": "rock 开头有明显的后缩共鸣"
       },
@@ -497,9 +497,9 @@
         "ipaA": "/ɡlæs/",
         "zhA": "玻璃",
         "wordB": "grass",
-        "ipaB": "/ɡɹæs/",
+        "ipaB": "/ɡræs/",
         "zhB": "草地",
-        "hint": "辅音丛中的 /l/ vs /ɹ/ 是真功夫考验！"
+        "hint": "辅音丛中的 /l/ vs /r/ 是真功夫考验！"
       }
     ]
   },
@@ -557,10 +557,10 @@
         "phonemeA": "p",
         "phonemeB": "b",
         "wordA": "rope",
-        "ipaA": "/ɹoʊp/",
+        "ipaA": "/roʊp/",
         "zhA": "绳子",
         "wordB": "robe",
-        "ipaB": "/ɹoʊb/",
+        "ipaB": "/roʊb/",
         "zhB": "长袍",
         "hint": "robe 尾音浑厚且前面的 /oʊ/ 拉长"
       }
@@ -607,10 +607,10 @@
         "phonemeA": "t",
         "phonemeB": "d",
         "wordA": "wrote",
-        "ipaA": "/ɹoʊt/",
+        "ipaA": "/roʊt/",
         "zhA": "写(过去式)",
         "wordB": "road",
-        "ipaB": "/ɹoʊd/",
+        "ipaB": "/roʊd/",
         "zhB": "道路",
         "hint": "感受词尾浊辅音对 /oʊ/ 的拉长效应"
       },
@@ -683,10 +683,10 @@
         "phonemeA": "n",
         "phonemeB": "ng",
         "wordA": "ran",
-        "ipaA": "/ɹæn/",
+        "ipaA": "/ræn/",
         "zhA": "跑(过去式)",
         "wordB": "rang",
-        "ipaB": "/ɹæŋ/",
+        "ipaB": "/ræŋ/",
         "zhB": "响铃(过去式)",
         "hint": "听元音后面的鼻音共鸣腔位置"
       }
@@ -985,10 +985,10 @@
         "phonemeA": "ch",
         "phonemeB": "jh",
         "wordA": "rich",
-        "ipaA": "/ɹɪtʃ/",
+        "ipaA": "/rɪtʃ/",
         "zhA": "富有的",
         "wordB": "ridge",
-        "ipaB": "/ɹɪdʒ/",
+        "ipaB": "/rɪdʒ/",
         "zhB": "山脊",
         "hint": "ridge 的短 i 更舒展，收尾带浑厚浊震"
       },

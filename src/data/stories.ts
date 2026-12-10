@@ -13,7 +13,7 @@ export const DECODABLE_STORIES: DecodableStory[] = [
     titleZh: '夜航渡轮',
     themeTag: 'World 1 · 16 致命音素实战',
     targetPhonemeIds: ['iy', 'ih', 'ae', 'eh', 'uw', 'uh', 'th_unvoiced', 'th_voiced', 'v', 'w', 'l', 'r'],
-    decodabilityNote: '密集融合 /iː-ɪ/、/æ-ɛ/、/uː-ʊ/、/θ-s/、/ð-z/、/v-w/、/l-ɹ/ 八组核心音对，读完一篇胜过干练 50 张卡。',
+    decodabilityNote: '密集融合 /iː-ɪ/、/æ-ɛ/、/uː-ʊ/、/θ-s/、/ð-z/、/v-w/、/l-r/ 八组核心音对，读完一篇胜过干练 50 张卡。',
     sentences: [
       {
         id: 'w1-s1',

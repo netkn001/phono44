@@ -1481,7 +1481,7 @@
     "world": 1,
     "category": "single_consonant",
     "frequency": "core",
-    "summary": "双唇微撅、舌尖悬空的美式 /ɹ/",
+    "summary": "双唇微撅、舌尖悬空的美式 /r/",
     "examples": [
       "right",
       "read",
@@ -1731,7 +1731,7 @@
     "world": 5,
     "category": "silent_letter",
     "frequency": "core",
-    "summary": "词首 wr 中 w 不发音，只读美式 /ɹ/",
+    "summary": "词首 wr 中 w 不发音，只读美式 /r/",
     "examples": [
       "write",
       "wrong",

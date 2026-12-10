@@ -89,7 +89,7 @@ export const MINIMAL_PAIR_GROUPS: MinimalPairGroup[] = [
     phonemeB: 'z',
     cnWhyHard: '浊齿间音 /ð/ 在高频功能词中铺天盖地，舌位不到位极易退化成 /z/。',
     items: [
-      { id: 'mp-breathe-breeze', groupId: 'dh-z', phonemeA: 'th_voiced', phonemeB: 'z', wordA: 'breathe', ipaA: '/bɹiːð/', zhA: '呼吸', wordB: 'breeze', ipaB: '/bɹiːz/', zhB: '微风', hint: 'breathe 词尾柔和厚重，breeze 词尾带金属般的高频嗡嗡声' },
+      { id: 'mp-breathe-breeze', groupId: 'dh-z', phonemeA: 'th_voiced', phonemeB: 'z', wordA: 'breathe', ipaA: '/briːð/', zhA: '呼吸', wordB: 'breeze', ipaB: '/briːz/', zhB: '微风', hint: 'breathe 词尾柔和厚重，breeze 词尾带金属般的高频嗡嗡声' },
       { id: 'mp-clothe-close', groupId: 'dh-z', phonemeA: 'th_voiced', phonemeB: 'z', wordA: 'clothe', ipaA: '/kloʊð/', zhA: '给…穿衣', wordB: 'close', ipaB: '/kloʊz/', zhB: '关闭', hint: '听词尾浊擦音是闷暖的 /ð/ 还是尖亮的 /z/' },
       { id: 'mp-seethe-sees', groupId: 'dh-z', phonemeA: 'th_voiced', phonemeB: 'z', wordA: 'seethe', ipaA: '/siːð/', zhA: '沸腾 / 发怒', wordB: 'sees', ipaB: '/siːz/', zhB: '看见(三单)', hint: '注意最后收尾的摩擦频率' },
       { id: 'mp-bathe-bays', groupId: 'dh-z', phonemeA: 'th_voiced', phonemeB: 'z', wordA: 'bathe', ipaA: '/beɪð/', zhA: '沐浴', wordB: 'bays', ipaB: '/beɪz/', zhB: '海湾(复数)', hint: 'bathe 舌尖出齿柔和，bays 舌尖藏牙后尖振' },
@@ -113,16 +113,16 @@ export const MINIMAL_PAIR_GROUPS: MinimalPairGroup[] = [
   {
     id: 'l-r',
     world: 1,
-    title: '/l/ vs /ɹ/',
+    title: '/l/ vs /r/',
     subtitle: '舌尖抵齿龈 vs 撅嘴舌悬空',
     phonemeA: 'l',
     phonemeB: 'r',
     cnWhyHard: '亚洲学习者最经典的世纪难题：舌尖碰没碰上齿龈、双唇撅没撅起，决定了 light 和 right 的全部区别。',
     items: [
-      { id: 'mp-light-right', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'light', ipaA: '/laɪt/', zhA: '光线', wordB: 'right', ipaB: '/ɹaɪt/', zhB: '正确 / 右边', hint: 'light 清脆弹开，right 开头自带浑厚低沉的圆唇卷舌腔' },
-      { id: 'mp-lead-read', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'lead', ipaA: '/liːd/', zhA: '带领', wordB: 'read', ipaB: '/ɹiːd/', zhB: '阅读', hint: '听开头是亮脆的边音 /l/ 还是圆润浑厚的 /ɹ/' },
-      { id: 'mp-lock-rock', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'lock', ipaA: '/lɑːk/', zhA: '锁', wordB: 'rock', ipaB: '/ɹɑːk/', zhB: '岩石 / 摇滚', hint: 'rock 开头有明显的后缩共鸣' },
-      { id: 'mp-glass-grass', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'glass', ipaA: '/ɡlæs/', zhA: '玻璃', wordB: 'grass', ipaB: '/ɡɹæs/', zhB: '草地', hint: '辅音丛中的 /l/ vs /ɹ/ 是真功夫考验！' },
+      { id: 'mp-light-right', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'light', ipaA: '/laɪt/', zhA: '光线', wordB: 'right', ipaB: '/raɪt/', zhB: '正确 / 右边', hint: 'light 清脆弹开，right 开头自带浑厚低沉的圆唇卷舌腔' },
+      { id: 'mp-lead-read', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'lead', ipaA: '/liːd/', zhA: '带领', wordB: 'read', ipaB: '/riːd/', zhB: '阅读', hint: '听开头是亮脆的边音 /l/ 还是圆润浑厚的 /r/' },
+      { id: 'mp-lock-rock', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'lock', ipaA: '/lɑːk/', zhA: '锁', wordB: 'rock', ipaB: '/rɑːk/', zhB: '岩石 / 摇滚', hint: 'rock 开头有明显的后缩共鸣' },
+      { id: 'mp-glass-grass', groupId: 'l-r', phonemeA: 'l', phonemeB: 'r', wordA: 'glass', ipaA: '/ɡlæs/', zhA: '玻璃', wordB: 'grass', ipaB: '/ɡræs/', zhB: '草地', hint: '辅音丛中的 /l/ vs /r/ 是真功夫考验！' },
     ],
   },
 
@@ -139,7 +139,7 @@ export const MINIMAL_PAIR_GROUPS: MinimalPairGroup[] = [
       { id: 'mp-pat-bat', groupId: 'p-b', phonemeA: 'p', phonemeB: 'b', wordA: 'pat', ipaA: '/pæt/', zhA: '轻拍', wordB: 'bat', ipaB: '/bæt/', zhB: '蝙蝠', hint: 'pat 开头有明显送气喷流，bat 声带厚重震动' },
       { id: 'mp-pack-back', groupId: 'p-b', phonemeA: 'p', phonemeB: 'b', wordA: 'pack', ipaA: '/pæk/', zhA: '打包', wordB: 'back', ipaB: '/bæk/', zhB: '背部 / 返回', hint: '听开头气流的清脆度差异' },
       { id: 'mp-cap-cab', groupId: 'p-b', phonemeA: 'p', phonemeB: 'b', wordA: 'cap', ipaA: '/kæp/', zhA: '鸭舌帽', wordB: 'cab', ipaB: '/kæb/', zhB: '出租车', hint: '核心秘密：cab 的元音 /æ/ 比 cap 明显更长！' },
-      { id: 'mp-rope-robe', groupId: 'p-b', phonemeA: 'p', phonemeB: 'b', wordA: 'rope', ipaA: '/ɹoʊp/', zhA: '绳子', wordB: 'robe', ipaB: '/ɹoʊb/', zhB: '长袍', hint: 'robe 尾音浑厚且前面的 /oʊ/ 拉长' },
+      { id: 'mp-rope-robe', groupId: 'p-b', phonemeA: 'p', phonemeB: 'b', wordA: 'rope', ipaA: '/roʊp/', zhA: '绳子', wordB: 'robe', ipaB: '/roʊb/', zhB: '长袍', hint: 'robe 尾音浑厚且前面的 /oʊ/ 拉长' },
     ],
   },
   {
@@ -153,7 +153,7 @@ export const MINIMAL_PAIR_GROUPS: MinimalPairGroup[] = [
     items: [
       { id: 'mp-time-dime', groupId: 't-d', phonemeA: 't', phonemeB: 'd', wordA: 'time', ipaA: '/taɪm/', zhA: '时间', wordB: 'dime', ipaB: '/daɪm/', zhB: '一角硬币', hint: 'time 开头强烈送气，dime 沉稳浊音' },
       { id: 'mp-bet-bed', groupId: 't-d', phonemeA: 't', phonemeB: 'd', wordA: 'bet', ipaA: '/bɛt/', zhA: '打赌', wordB: 'bed', ipaB: '/bɛd/', zhB: '床', hint: 'bet 短促截断，bed 的 /ɛ/ 明显延展' },
-      { id: 'mp-wrote-road', groupId: 't-d', phonemeA: 't', phonemeB: 'd', wordA: 'wrote', ipaA: '/ɹoʊt/', zhA: '写(过去式)', wordB: 'road', ipaB: '/ɹoʊd/', zhB: '道路', hint: '感受词尾浊辅音对 /oʊ/ 的拉长效应' },
+      { id: 'mp-wrote-road', groupId: 't-d', phonemeA: 't', phonemeB: 'd', wordA: 'wrote', ipaA: '/roʊt/', zhA: '写(过去式)', wordB: 'road', ipaB: '/roʊd/', zhB: '道路', hint: '感受词尾浊辅音对 /oʊ/ 的拉长效应' },
       { id: 'mp-heart-hard', groupId: 't-d', phonemeA: 't', phonemeB: 'd', wordA: 'heart', ipaA: '/hɑrt/', zhA: '心脏', wordB: 'hard', ipaB: '/hɑrd/', zhB: '坚硬 / 努力', hint: 'hard 比 heart 的 /ɑr/ 明显更舒展饱满' },
     ],
   },
@@ -169,7 +169,7 @@ export const MINIMAL_PAIR_GROUPS: MinimalPairGroup[] = [
       { id: 'mp-sin-sing', groupId: 'n-ng', phonemeA: 'n', phonemeB: 'ng', wordA: 'sin', ipaA: '/sɪn/', zhA: '罪过', wordB: 'sing', ipaB: '/sɪŋ/', zhB: '唱歌', hint: 'sin 舌尖顶前清亮，sing 鼻音沉在喉咙后方' },
       { id: 'mp-thin-thing', groupId: 'n-ng', phonemeA: 'n', phonemeB: 'ng', wordA: 'thin', ipaA: '/θɪn/', zhA: '瘦 / 薄', wordB: 'thing', ipaB: '/θɪŋ/', zhB: '事物', hint: '叠加清齿间音 /θ/ 后的前后鼻音终极考验' },
       { id: 'mp-win-wing', groupId: 'n-ng', phonemeA: 'n', phonemeB: 'ng', wordA: 'win', ipaA: '/wɪn/', zhA: '赢', wordB: 'wing', ipaB: '/wɪŋ/', zhB: '翅膀', hint: 'wing 尾音自带软腭后部共鸣' },
-      { id: 'mp-ran-rang', groupId: 'n-ng', phonemeA: 'n', phonemeB: 'ng', wordA: 'ran', ipaA: '/ɹæn/', zhA: '跑(过去式)', wordB: 'rang', ipaB: '/ɹæŋ/', zhB: '响铃(过去式)', hint: '听元音后面的鼻音共鸣腔位置' },
+      { id: 'mp-ran-rang', groupId: 'n-ng', phonemeA: 'n', phonemeB: 'ng', wordA: 'ran', ipaA: '/ræn/', zhA: '跑(过去式)', wordB: 'rang', ipaB: '/ræŋ/', zhB: '响铃(过去式)', hint: '听元音后面的鼻音共鸣腔位置' },
     ],
   },
 
@@ -249,7 +249,7 @@ export const MINIMAL_PAIR_GROUPS: MinimalPairGroup[] = [
     items: [
       { id: 'mp-cheap-jeep', groupId: 'ch-jh', phonemeA: 'ch', phonemeB: 'jh', wordA: 'cheap', ipaA: '/tʃiːp/', zhA: '便宜的', wordB: 'jeep', ipaB: '/dʒiːp/', zhB: '吉普车', hint: 'cheap 清脆送气，jeep 喉咙震动浑厚' },
       { id: 'mp-choke-joke', groupId: 'ch-jh', phonemeA: 'ch', phonemeB: 'jh', wordA: 'choke', ipaA: '/tʃoʊk/', zhA: '窒息', wordB: 'joke', ipaB: '/dʒoʊk/', zhB: '笑话', hint: '注意开头声带是否震动' },
-      { id: 'mp-rich-ridge', groupId: 'ch-jh', phonemeA: 'ch', phonemeB: 'jh', wordA: 'rich', ipaA: '/ɹɪtʃ/', zhA: '富有的', wordB: 'ridge', ipaB: '/ɹɪdʒ/', zhB: '山脊', hint: 'ridge 的短 i 更舒展，收尾带浑厚浊震' },
+      { id: 'mp-rich-ridge', groupId: 'ch-jh', phonemeA: 'ch', phonemeB: 'jh', wordA: 'rich', ipaA: '/rɪtʃ/', zhA: '富有的', wordB: 'ridge', ipaB: '/rɪdʒ/', zhB: '山脊', hint: 'ridge 的短 i 更舒展，收尾带浑厚浊震' },
       { id: 'mp-chest-jest', groupId: 'ch-jh', phonemeA: 'ch', phonemeB: 'jh', wordA: 'chest', ipaA: '/tʃɛst/', zhA: '胸膛', wordB: 'jest', ipaB: '/dʒɛst/', zhB: '玩笑', hint: '清爆破 vs 浊爆破的直接对决' },
     ],
   },

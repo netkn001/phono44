@@ -688,7 +688,7 @@ export const US_PHONEMES: Phoneme[] = [
     shortDesc: '大开口 /ɑ/ 衔接美式卷舌',
     articulationSteps: [
       '先张口发出开阔的 /ɑ/',
-      '随即舌体后缩微卷过渡到美式 /ɹ/',
+      '随即舌体后缩微卷过渡到美式 /r/',
       '保持顺滑过渡，不生硬断开',
     ],
     cnTrap: '受英音影响容易漏掉末尾的卷舌，或卷得过于僵硬。',
@@ -725,7 +725,7 @@ export const US_PHONEMES: Phoneme[] = [
     shortDesc: '圆唇 /ɔ/ 衔接美式卷舌',
     articulationSteps: [
       '双唇收圆起音于 /ɔ/',
-      '保持圆唇同时舌体后缩卷起衔接 /ɹ/',
+      '保持圆唇同时舌体后缩卷起衔接 /r/',
       '声音圆润饱满',
     ],
     cnTrap: '不要漏掉唇部收圆，否则容易与 /ɑr/（far vs for）混听。',
@@ -763,7 +763,7 @@ export const US_PHONEMES: Phoneme[] = [
     shortDesc: '前元音 /ɛ/ 衔接美式卷舌',
     articulationSteps: [
       '自然微张起音于 /ɛ/',
-      '舌体平滑后缩卷起过渡到 /ɹ/',
+      '舌体平滑后缩卷起过渡到 /r/',
       '避免拉扯成双音节',
     ],
     cnTrap: '容易拆成“爱-尔”两个音节，美音里是一气呵成的单音节。',
@@ -1548,7 +1548,7 @@ export const US_PHONEMES: Phoneme[] = [
       '声带震动，气流从舌头两侧绕出',
       '词尾的 Dark L（如 cool, full）舌后部略微抬高带出浑厚感，舌尖依然上抬！',
     ],
-    cnTrap: '两大痛点：1) 词首与 /ɹ/ 混淆（light/right）；2) 词尾 Dark L 直接丢掉或发成“欧”（把 feel 念成 fio、world 漏掉 l）。',
+    cnTrap: '两大痛点：1) 词首与 /r/ 混淆（light/right）；2) 词尾 Dark L 直接丢掉或发成“欧”（把 feel 念成 fio、world 漏掉 l）。',
     graphemes: [
       { pattern: 'l / ll', frequency: 'core', examples: ['light', 'lead', 'feel', 'full', 'call'] },
       { pattern: '-le', frequency: 'common', examples: ['table', 'apple', 'little'] },
@@ -1567,7 +1567,7 @@ export const US_PHONEMES: Phoneme[] = [
   {
     id: 'r',
     accent: 'us',
-    ipa: '/ɹ/',
+    ipa: '/r/',
     label: 'American R',
     group: 'consonant_approximant',
     isVowel: false,
@@ -1577,7 +1577,7 @@ export const US_PHONEMES: Phoneme[] = [
     consonantCoord: { col: 4, row: 4 },
     confusableWith: 'l',
     anchorWord: 'right',
-    anchorIpa: '/ɹaɪt/',
+    anchorIpa: '/raɪt/',
     anchorZh: '右边 / 正确',
     shortDesc: '双唇微撅、舌尖悬空后缩的美式 R',
     articulationSteps: [

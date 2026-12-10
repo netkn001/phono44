@@ -29,12 +29,12 @@ const ONSETS: AlchemyPart[] = [
   { grapheme: 'sh', phonemes: ['sh'], ipa: 'ʃ', note: '清嘘 sh' },
   { grapheme: 'ch', phonemes: ['ch'], ipa: 'tʃ', note: '清破擦 ch' },
   { grapheme: 'kn', phonemes: ['n'], ipa: 'n', note: '静音 k 组合 kn' },
-  { grapheme: 'wr', phonemes: ['r'], ipa: 'ɹ', note: '静音 w 组合 wr' },
+  { grapheme: 'wr', phonemes: ['r'], ipa: 'r', note: '静音 w 组合 wr' },
   { grapheme: 'ph', phonemes: ['f'], ipa: 'f', note: '希腊组合 ph' },
   { grapheme: 'v', phonemes: ['v'], ipa: 'v', note: '咬下唇 v' },
-  { grapheme: 'br', phonemes: ['b', 'r'], ipa: 'bɹ', note: '辅音丛 br' },
+  { grapheme: 'br', phonemes: ['b', 'r'], ipa: 'br', note: '辅音丛 br' },
   { grapheme: 'pl', phonemes: ['p', 'l'], ipa: 'pl', note: '辅音丛 pl' },
-  { grapheme: 'str', phonemes: ['s', 't', 'r'], ipa: 'stɹ', note: '三辅音丛 str' },
+  { grapheme: 'str', phonemes: ['s', 't', 'r'], ipa: 'str', note: '三辅音丛 str' },
 ];
 
 const NUCLEI: AlchemyPart[] = [
